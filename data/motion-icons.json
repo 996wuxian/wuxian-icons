@@ -1162,29 +1162,5 @@
     "css": ".wxm-messages-message-dots-wave-solid-part-0{transform-origin:12px 11.5px;animation:wxm-messages-message-dots-wave-solid-tick 1.5s ease-in-out 0.00s infinite}.wxm-messages-message-dots-wave-solid-part-1{transform-origin:12px 11.5px;animation:wxm-messages-message-dots-wave-solid-tick 1.5s ease-in-out 0.13s infinite}.wxm-messages-message-dots-wave-solid-part-2{transform-origin:12px 11.5px;animation:wxm-messages-message-dots-wave-solid-tick 1.5s ease-in-out 0.26s infinite}@keyframes wxm-messages-message-dots-wave-solid-tick{0%,62%,100%{transform:translateY(0)}25%{transform:translateY(-1.5px)}}",
     "origin": "original+paired-motion",
     "staticFile": "icons/variants/messages/dialog-typing-solid.svg"
-  },
-  {
-    "id": "messages-unread-dot-pulse",
-    "zh": "未读轻跳",
-    "description": "未读圆点轻跳，圆尾与气泡固定。",
-    "category": "messages",
-    "baseSlug": "message-unread-dot-gap",
-    "style": "line",
-    "body": "<path d=\"M20.75 9.15c.32.79.5 1.65.5 2.58 0 4.75-3.74 8.11-9.1 8.11-1.23 0-2.33-.2-3.41-.58c-.42-.15-.8-.11-1.17.02l-1.96.71c-.83.3-1.46-.27-1.2-1.11l.52-1.72c.13-.43.06-.83-.2-1.19C3.59 15.14 3 13.38 3 11.48 3 6.71 6.76 3.4 12.15 3.4c1.53 0 2.98.28 4.16.83\"/><circle class=\"wxm-messages-unread-dot-pulse-part-0\" cx=\"19.25\" cy=\"5.65\" r=\"1.44\"/>",
-    "css": ".wxm-messages-unread-dot-pulse-part-0{transform-origin:19.25px 5.65px;animation:wxm-messages-unread-dot-pulse-pulse 2s ease-in-out infinite}@keyframes wxm-messages-unread-dot-pulse-pulse{0%,58%,100%{transform:scale(1)}22%{transform:scale(.66)}36%{transform:scale(1.1)}}",
-    "origin": "original+paired-motion",
-    "staticFile": "icons/variants/messages/message-unread-dot-gap.svg"
-  },
-  {
-    "id": "messages-unread-dot-pulse-solid",
-    "zh": "未读轻跳",
-    "description": "未读圆点轻跳，圆尾与气泡固定。",
-    "category": "messages",
-    "baseSlug": "message-unread-dot-gap-solid",
-    "style": "solid",
-    "body": "<path d=\"M12.15 3.4c1.42 0 2.84.26 4 .76a3.32 3.32 0 0 0-.29 1.36 3.39 3.39 0 0 0 3.4 3.4c.49 0 .91-.12 1.31-.29.45.89.68 1.87.68 3.1 0 4.75-3.74 8.11-9.1 8.11-1.23 0-2.33-.2-3.41-.58c-.42-.15-.8-.11-1.17.02l-1.96.71c-.83.3-1.46-.27-1.2-1.11l.52-1.72c.13-.43.06-.83-.2-1.19C3.59 15.14 3 13.38 3 11.48 3 6.71 6.76 3.4 12.15 3.4Z\"/><circle class=\"wxm-messages-unread-dot-pulse-solid-part-0\" cx=\"19.25\" cy=\"5.65\" r=\"1.62\"/>",
-    "css": ".wxm-messages-unread-dot-pulse-solid-part-0{transform-origin:19.25px 5.65px;animation:wxm-messages-unread-dot-pulse-solid-pulse 2s ease-in-out infinite}@keyframes wxm-messages-unread-dot-pulse-solid-pulse{0%,58%,100%{transform:scale(1)}22%{transform:scale(.66)}36%{transform:scale(1.1)}}",
-    "origin": "original+paired-motion",
-    "staticFile": "icons/variants/messages/message-unread-dot-gap-solid.svg"
   }
 ]

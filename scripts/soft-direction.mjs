@@ -1,3 +1,4 @@
+import {wxRoundVariantSVG} from './round-svg.mjs';
 // Geometry for small directional controls: keep the aperture and round the
 // centerline itself, rather than relying on the join at an acute corner.
 // All coordinates are in the same 24-grid as the established SVG exports.
@@ -92,5 +93,5 @@ export function wxSoftDirectionVariant(slug,svg){
  if(slug==='clip-play')return svg.replace('m10 9 5 3-5 3Z',sdSolidPlay(11.83,12,6.8,8.1,1.26));
  if(slug==='slate-play')return svg.replace('m10 12 5 3-5 3Z',sdSolidPlay(11.95,14.95,7.2,7.6,1.38));
  if(slug==='dialog-play'||slug==='dialog-play-solid')return svg.replace(/M10\.872 8\.329[^"Z]+Z|M10 7\.8l6\.1 3\.7-6\.1 3\.7Z/,sdSolidPlay(12.35,11.5,7.5,8.8,1.52));
- return svg;
+ return wxRoundVariantSVG(svg,slug);
 }

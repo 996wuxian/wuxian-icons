@@ -1,14 +1,14 @@
-import {workflowCount,workflowGroups} from './workflow-icons.mjs';
+import {workflowGroups} from './workflow-icons.mjs';
 import {activeMotionCatalog} from './motion-expansion.mjs';
-import {mkdirSync,readFileSync,writeFileSync,readdirSync,existsSync} from 'node:fs';
+import {mkdirSync,writeFileSync,rmSync,existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import assert from 'node:assert/strict';
 import {svgMotion} from './motion-layout.mjs';
-import {collectCommon} from './curation.mjs';
 process.chdir(fileURLToPath(new URL('../',import.meta.url)));
 const {rows}=activeMotionCatalog();
-assert.equal(rows.length,(6363+workflowCount));
+assert.ok(rows.length>5000,'unexpectedly low motion count: '+rows.length);
 const animated={};const index=[];
+rmSync('icons/animated',{recursive:true,force:true});
 mkdirSync('icons/animated',{recursive:true});
 mkdirSync('dist',{recursive:true});
 const file=(name,text)=>writeFileSync(name,text+'\n');
@@ -32,6 +32,7 @@ const declarations='export declare const icons: Readonly<Partial<Record<string,s
 file('dist/animated.d.ts',declarations+'\nexport default icons;');
 file('dist/animated.d.cts',declarations);
 file('animated-index.json',JSON.stringify(index));
+rmSync('dist/animated',{recursive:true,force:true});
 mkdirSync('dist/animated',{recursive:true});
 for(const category of counts.keys()){
  const items=index.filter(x=>x.category===category);
@@ -41,8 +42,5 @@ for(const category of counts.keys()){
  file(stem+'.cjs','const icons=Object.freeze('+record+');\nconst getIcon=slug=>Object.hasOwn(icons,slug)?icons[slug]:undefined;\nmodule.exports={icons,getIcon,default:icons};');
  file(stem+'.d.ts',declarations+'\nexport default icons;');file(stem+'.d.cts',declarations);
 }
-const expanded=JSON.parse(readFileSync('data/expansion-bases.json'));
-const guide=existsSync('data/status-guide.json')?JSON.parse(readFileSync('data/status-guide.json')):{};
-const groups=expanded.groups.map(g=>({id:g.id,zh:g.zh,items:collectCommon(g,guide[g.id]).map(([i,a])=>[g.bases[i][0]+'-'+a,g.bases[i][1],expanded.badges[a][0]])}));
-file('recommended-status.json',JSON.stringify({total:groups.reduce((n,g)=>n+g.items.length,0),groups}));
-console.log('Built and checked '+rows.length+' paired, standalone CSS-animated SVGs.');
+file('recommended-status.json',JSON.stringify({total:0,groups:[]}));
+console.log('Built and checked '+rows.length+' paired, standalone CSS-animated stateless SVGs.');

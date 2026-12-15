@@ -1,11 +1,12 @@
 import {withWorkflowVariants,workflowGroups} from './workflow-icons.mjs';
+import {withPlainExtensions} from './plain-extensions.mjs';
 import {wxSoftDirectionVariant} from './soft-direction.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {fileURLToPath} from 'node:url';
 process.chdir(fileURLToPath(new URL('../',import.meta.url)));
 const read=f=>JSON.parse(fs.readFileSync(f,'utf8'));
-const variants=withWorkflowVariants(read('data/variants-data.json'));
+const variants=withPlainExtensions(withWorkflowVariants(read('data/variants-data.json')));
 const groups=[...read('data/expansion-bases.json').groups,...workflowGroups];
 const put=(path,value)=>fs.writeFileSync(path,value+'\n');
 fs.mkdirSync('dist/variants',{recursive:true});
@@ -13,13 +14,14 @@ const index=[];
 const declarations='export declare const icons: Readonly<Partial<Record<string,string>>>;\nexport declare function getIcon(slug:string):string|undefined;\nexport default icons;';
 for(const {id,en,zh} of groups){
  const rows=variants[id],icons=Object.create(null),items=[];
- assert.ok(rows?.length>=12,id);
+ assert.ok(rows?.length>=16,id);
  const folder='icons/variants/'+id;
+ fs.rmSync(folder,{recursive:true,force:true});
  fs.mkdirSync(folder,{recursive:true});
  for(const [slug,label,style,kind,svg] of rows){
   const finalSvg=wxSoftDirectionVariant(slug,svg);
   assert.match(slug,/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
-  assert.ok(label&&['line','solid'].includes(style)&&['plain','status'].includes(kind));
+  assert.ok(label&&['line','solid'].includes(style)&&kind==='plain',id+'/'+slug);
   assert.ok(!Object.hasOwn(icons,slug),id+'/'+slug);
   assert.match(svg,/^<svg [\s\S]+<\/svg>$/);
   assert.ok(!/<(?:script|foreignObject|iframe|image|style|a|use|animate|set)\b|\bon[a-z]+\s*=|\bhref\s*=/i.test(svg),slug);
@@ -40,4 +42,4 @@ for(const {id,en,zh} of groups){
 }
 assert.equal(index.length,37+workflowGroups.length);
 put('variants-index.json',JSON.stringify(index,null,2));
-console.log('Built '+index.reduce((n,g)=>n+g.items.length,0)+' useful variants in '+index.length+' existing groups.');
+console.log('Built '+index.reduce((n,g)=>n+g.items.length,0)+' stateless variants across '+index.length+' groups.');

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 import {readFileSync as read} from 'node:fs';
 import {withWorkflowVariants,workflowCount,workflowGroups} from '../scripts/workflow-icons.mjs';
+import {wxSoftDirectionVariant} from '../scripts/soft-direction.mjs';
 const pkg='wuxian-outline-icons',rq=createRequire(import.meta.url);
 const idx=rq(pkg+'/animated-index.json');
 const pairs=new Map(idx.filter(x=>x.staticFile).map(x=>[x.staticFile,x]));
@@ -15,9 +16,10 @@ for(const [id,rows] of Object.entries(all)){
  assert.equal(rows.filter(x=>x[2]==='line').length,rows.filter(x=>x[2]==='solid').length);
  for(const [slug,title,style,kind,svg] of rows){
   const key='icons/variants/'+id+'/'+slug+'.svg';
-  assert.equal(statics.getIcon(slug),svg,key);
-  assert.equal(staticCjs.getIcon(slug),svg,key);
-  assert.equal(read(rq.resolve(pkg+'/'+key),'utf8').trim(),svg);
+  const expectedSvg=wxSoftDirectionVariant(slug,svg);
+  assert.equal(statics.getIcon(slug),expectedSvg,key);
+  assert.equal(staticCjs.getIcon(slug),expectedSvg,key);
+  assert.equal(read(rq.resolve(pkg+'/'+key),'utf8').trim(),expectedSvg);
   assert.equal(style==='solid',svg.slice(0,svg.indexOf('>')).includes('fill="currentColor" stroke="none"'));
   const hit=pairs.get(key);
   assert.ok(hit?.finite,key);

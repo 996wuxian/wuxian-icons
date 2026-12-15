@@ -806,21 +806,5 @@
     "title": "对方输入中",
     "style": "solid",
     "extra": false
-  },
-  "messages-unread-dot-pulse": {
-    "category": "messages",
-    "key": "variants/messages/message-unread-dot-gap",
-    "file": "icons/variants/messages/message-unread-dot-gap.svg",
-    "title": "未读消息",
-    "style": "line",
-    "extra": false
-  },
-  "messages-unread-dot-pulse-solid": {
-    "category": "messages",
-    "key": "variants/messages/message-unread-dot-gap-solid",
-    "file": "icons/variants/messages/message-unread-dot-gap-solid.svg",
-    "title": "未读消息",
-    "style": "solid",
-    "extra": false
   }
 }

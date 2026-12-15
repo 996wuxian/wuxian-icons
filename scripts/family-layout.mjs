@@ -9,7 +9,7 @@ function shape(f,style){return style==='line'?'<g fill="none" stroke="currentCol
 export function familyVariants(f,style,part){
  const styles=style&&style!=='all'?[style]:familyStyles;
  return styles.flatMap(s=>{
-  const available=(part==='motion'?[familyModes[0],...f.states.slice(0,7)]:[...familyModes,...f.states]);
+  const available=(part==='motion'?[familyModes[0]]:familyModes);
   return available.map(([state,label])=>({group:f.id,style:s,state,label,motion:part==='motion'}));
  });
 }

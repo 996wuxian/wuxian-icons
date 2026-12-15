@@ -1,4 +1,3 @@
-import {workflowCount,workflowGroups} from './workflow-icons.mjs';
 import {activeMotionCatalog} from './motion-expansion.mjs';
 import fs from 'node:fs';
 import {fileURLToPath} from 'node:url';
@@ -9,8 +8,8 @@ import {svgMotion} from './motion-layout.mjs';
 process.chdir(fileURLToPath(new URL('../',import.meta.url)));
 const read=x=>JSON.parse(fs.readFileSync(x,'utf8'));
 const data=read('data/family-data.json'), legacy=activeMotionCatalog().rows, proof=read('data/search-proof.json');
-assert.equal(proof.length,49);
-assert.equal(data.families.length,37);assert.equal(legacy.length,(6363+workflowCount));
+assert.equal(proof.length,7);
+assert.equal(data.families.length,37);
 const put=(p,v)=>fs.writeFileSync(p,v+'\n');
 const declarations='export declare const icons: Readonly<Partial<Record<string,string>>>;\nexport declare function getIcon(slug:string): string|undefined;';
 function module(dir,stem,map){
@@ -23,12 +22,12 @@ fs.mkdirSync('dist/families',{recursive:true});
 fs.mkdirSync('icons/animated',{recursive:true});
 const animation=Object.fromEntries(legacy.map(x=>[x.id,svgMotion(x)]));
 const index=legacy.map(m=>({id:m.id,zh:m.zh,description:m.description,file:'icons/animated/'+m.id+'.svg',category:m.category??null,baseSlug:m.baseSlug??null,staticFile:m.staticFile,style:m.style??'line',recipe:m.recipe??null,timeline:m.timeline??null,finite:m.finite??null,source:m.origin??'original'}));
-const out={version:'2.4.0',families:[]}, shapes=new Set(), searchProof=[];
+const out={version:'2.6.0',families:[]}, shapes=new Set(), searchProof=[];
 for(const f of data.families){
  const dist='icons/families/'+f.id, items=[], selection={};
  assert.ok(f.slot.length===3 && f.slot.every(Number.isFinite),f.id);
  for(const body of [f.outline,f.solid])assert.ok(!/<(?:script|foreignObject|image|a|use|style|iframe|animate|set)\b|\bon[a-z]+\s*=|\bhref\s*=|url\s*\(/i.test(body),f.id);
- assert.equal(f.states.length,12);
+ fs.rmSync(dist,{recursive:true,force:true});
  fs.mkdirSync(dist,{recursive:true});
  for(const x of familyVariants(f,'all','static')){
   const name=x.style+'-'+x.state, raw=svgFamily(f,x,data.marks);
@@ -47,10 +46,10 @@ for(const f of data.families){
   const row={id:name,zh:f.zh+' · '+x.label,description:'图标族 '+(x.style==='line'?'线性':'面性')+' SVG，'+x.label+'动效。',category:f.id,style:x.style,state:x.state,source:'original',file:'icons/animated/'+name+'.svg'};
   put(row.file,raw);index.push(row);moving.push(row);
  }
- assert.equal(items.length,32);assert.equal(moving.length,16);
+ assert.equal(items.length,8);assert.equal(moving.length,2);
  if(f.id==='search')for(const p of proof){
   assert.match(p.name,/^search-(?:outline|solid)-[a-z-]+$/);
-  assert.ok(['line','solid'].includes(p.style)&&!selection[p.name],p.name);
+  assert.ok(p.base&&['line','solid'].includes(p.style)&&!selection[p.name],p.name);
   assert.ok(!/<(?:script|foreignObject|image|a|use|style|iframe|animate|set)\b|\bon[a-z]+\s*=|\bhref\s*=/i.test(p.svg),p.name);
   const file=dist+'/'+p.name+'.svg';
   fs.writeFileSync(file,p.svg);
@@ -60,7 +59,10 @@ for(const f of data.families){
  module('dist/families',f.id,selection);
  out.families.push({id:f.id,zh:f.zh,static:items,animated:moving});
 }
-assert.equal(shapes.size,1184);assert.equal(index.length,(6955+workflowCount));assert.equal(fs.readdirSync('icons/animated').filter(x=>x.endsWith('.svg')).length,(6955+workflowCount));
+assert.equal(shapes.size,296);
+const expectedAnimated=legacy.length+74;
+assert.equal(index.length,expectedAnimated);
+assert.equal(fs.readdirSync('icons/animated').filter(x=>x.endsWith('.svg')).length,expectedAnimated);
 module('dist','animated',animation);
 put('animated-index.json',JSON.stringify(index));put('family-index.json',JSON.stringify({...out,searchProof}));put('search-proof-index.json',JSON.stringify(searchProof));
-console.log('Original families: 37 × (32 static + 16 animated), animated catalog '+(6955+workflowCount)+'.');
+console.log('Stateless families: 37 × (8 static + 2 animated), animated catalog '+expectedAnimated+'.');

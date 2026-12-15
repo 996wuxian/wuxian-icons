@@ -136,6 +136,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/arrows/arrow-split-pill-solid.svg"
+      },
+      {
+        "slug": "arrow-capsule-right",
+        "label": "胶囊右箭头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-capsule-right.svg"
+      },
+      {
+        "slug": "arrow-capsule-right-solid",
+        "label": "胶囊右箭头",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-capsule-right-solid.svg"
+      },
+      {
+        "slug": "arrow-capsule-left",
+        "label": "胶囊左箭头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-capsule-left.svg"
+      },
+      {
+        "slug": "arrow-capsule-left-solid",
+        "label": "胶囊左箭头",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-capsule-left-solid.svg"
+      },
+      {
+        "slug": "arrow-capsule-up",
+        "label": "胶囊上箭头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-capsule-up.svg"
+      },
+      {
+        "slug": "arrow-capsule-up-solid",
+        "label": "胶囊上箭头",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-capsule-up-solid.svg"
+      },
+      {
+        "slug": "arrow-capsule-down",
+        "label": "胶囊下箭头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-capsule-down.svg"
+      },
+      {
+        "slug": "arrow-capsule-down-solid",
+        "label": "胶囊下箭头",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-capsule-down-solid.svg"
+      },
+      {
+        "slug": "arrow-diagonal-ne",
+        "label": "右上斜箭头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-diagonal-ne.svg"
+      },
+      {
+        "slug": "arrow-diagonal-ne-solid",
+        "label": "右上斜箭头",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-diagonal-ne-solid.svg"
+      },
+      {
+        "slug": "arrow-diagonal-sw",
+        "label": "左下斜箭头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-diagonal-sw.svg"
+      },
+      {
+        "slug": "arrow-diagonal-sw-solid",
+        "label": "左下斜箭头",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-diagonal-sw-solid.svg"
       }
     ]
   },
@@ -241,6 +325,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/arrows-action/raise-from-pocket-solid.svg"
+      },
+      {
+        "slug": "flow-orbit-swap",
+        "label": "双向环换",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-orbit-swap.svg"
+      },
+      {
+        "slug": "flow-orbit-swap-solid",
+        "label": "双向环换",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-orbit-swap-solid.svg"
+      },
+      {
+        "slug": "flow-expand-corners",
+        "label": "四角外扩",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-expand-corners.svg"
+      },
+      {
+        "slug": "flow-expand-corners-solid",
+        "label": "四角外扩",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-expand-corners-solid.svg"
+      },
+      {
+        "slug": "flow-collapse-corners",
+        "label": "四角内收",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-collapse-corners.svg"
+      },
+      {
+        "slug": "flow-collapse-corners-solid",
+        "label": "四角内收",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-collapse-corners-solid.svg"
+      },
+      {
+        "slug": "flow-shuffle-lanes",
+        "label": "交错切换",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-shuffle-lanes.svg"
+      },
+      {
+        "slug": "flow-shuffle-lanes-solid",
+        "label": "交错切换",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-shuffle-lanes-solid.svg"
+      },
+      {
+        "slug": "flow-bounce-back",
+        "label": "折返跳转",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-bounce-back.svg"
+      },
+      {
+        "slug": "flow-bounce-back-solid",
+        "label": "折返跳转",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-bounce-back-solid.svg"
+      },
+      {
+        "slug": "flow-cascade-steps",
+        "label": "阶梯流转",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-cascade-steps.svg"
+      },
+      {
+        "slug": "flow-cascade-steps-solid",
+        "label": "阶梯流转",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/flow-cascade-steps-solid.svg"
       }
     ]
   },
@@ -360,6 +528,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/astronomy/constellation-path.svg"
+      },
+      {
+        "slug": "astro-telescope-tripod",
+        "label": "天文望远镜",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-telescope-tripod.svg"
+      },
+      {
+        "slug": "astro-telescope-tripod-solid",
+        "label": "天文望远镜",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-telescope-tripod-solid.svg"
+      },
+      {
+        "slug": "astro-rocket-launch",
+        "label": "航天火箭",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-rocket-launch.svg"
+      },
+      {
+        "slug": "astro-rocket-launch-solid",
+        "label": "航天火箭",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-rocket-launch-solid.svg"
+      },
+      {
+        "slug": "astro-satellite-dish",
+        "label": "空间卫星",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-satellite-dish.svg"
+      },
+      {
+        "slug": "astro-satellite-dish-solid",
+        "label": "空间卫星",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-satellite-dish-solid.svg"
+      },
+      {
+        "slug": "astro-constellation-dipper",
+        "label": "星座连线",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-constellation-dipper.svg"
+      },
+      {
+        "slug": "astro-constellation-dipper-solid",
+        "label": "星座连线",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-constellation-dipper-solid.svg"
+      },
+      {
+        "slug": "astro-comet-tail",
+        "label": "拖尾彗星",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-comet-tail.svg"
+      },
+      {
+        "slug": "astro-comet-tail-solid",
+        "label": "拖尾彗星",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-comet-tail-solid.svg"
+      },
+      {
+        "slug": "astro-blackhole-spiral",
+        "label": "旋涡星系",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-blackhole-spiral.svg"
+      },
+      {
+        "slug": "astro-blackhole-spiral-solid",
+        "label": "旋涡星系",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/astro-blackhole-spiral-solid.svg"
       }
     ]
   },
@@ -465,6 +717,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/building/city-skyline.svg"
+      },
+      {
+        "slug": "place-library-hall",
+        "label": "图书馆",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/place-library-hall.svg"
+      },
+      {
+        "slug": "place-library-hall-solid",
+        "label": "图书馆",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/building/place-library-hall-solid.svg"
+      },
+      {
+        "slug": "place-museum-pillars",
+        "label": "博物馆",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/place-museum-pillars.svg"
+      },
+      {
+        "slug": "place-museum-pillars-solid",
+        "label": "博物馆",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/building/place-museum-pillars-solid.svg"
+      },
+      {
+        "slug": "place-bridge-arch",
+        "label": "拱桥地标",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/place-bridge-arch.svg"
+      },
+      {
+        "slug": "place-bridge-arch-solid",
+        "label": "拱桥地标",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/building/place-bridge-arch-solid.svg"
+      },
+      {
+        "slug": "place-lighthouse-beam",
+        "label": "海滨灯塔",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/place-lighthouse-beam.svg"
+      },
+      {
+        "slug": "place-lighthouse-beam-solid",
+        "label": "海滨灯塔",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/building/place-lighthouse-beam-solid.svg"
+      },
+      {
+        "slug": "place-stadium-dome",
+        "label": "体育场馆",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/place-stadium-dome.svg"
+      },
+      {
+        "slug": "place-stadium-dome-solid",
+        "label": "体育场馆",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/building/place-stadium-dome-solid.svg"
+      },
+      {
+        "slug": "place-factory-roof",
+        "label": "工业厂房",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/place-factory-roof.svg"
+      },
+      {
+        "slug": "place-factory-roof-solid",
+        "label": "工业厂房",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/building/place-factory-roof-solid.svg"
       }
     ]
   },
@@ -738,6 +1074,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/business/dashboard-cohort-grid-solid.svg"
+      },
+      {
+        "slug": "biz-okr-target",
+        "label": "目标靶心",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-okr-target.svg"
+      },
+      {
+        "slug": "biz-okr-target-solid",
+        "label": "目标靶心",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-okr-target-solid.svg"
+      },
+      {
+        "slug": "biz-org-pyramid",
+        "label": "战略金字塔",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-org-pyramid.svg"
+      },
+      {
+        "slug": "biz-org-pyramid-solid",
+        "label": "战略金字塔",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-org-pyramid-solid.svg"
+      },
+      {
+        "slug": "biz-roadmap-lanes",
+        "label": "产品路线图",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-roadmap-lanes.svg"
+      },
+      {
+        "slug": "biz-roadmap-lanes-solid",
+        "label": "产品路线图",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-roadmap-lanes-solid.svg"
+      },
+      {
+        "slug": "biz-meeting-desk",
+        "label": "会议圆桌",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-meeting-desk.svg"
+      },
+      {
+        "slug": "biz-meeting-desk-solid",
+        "label": "会议圆桌",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-meeting-desk-solid.svg"
+      },
+      {
+        "slug": "biz-stamp-seal",
+        "label": "印章签批",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-stamp-seal.svg"
+      },
+      {
+        "slug": "biz-stamp-seal-solid",
+        "label": "印章签批",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-stamp-seal-solid.svg"
+      },
+      {
+        "slug": "biz-podium-speech",
+        "label": "演讲讲台",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-podium-speech.svg"
+      },
+      {
+        "slug": "biz-podium-speech-solid",
+        "label": "演讲讲台",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/biz-podium-speech-solid.svg"
       }
     ]
   },
@@ -796,13 +1216,6 @@
         "file": "icons/variants/call/hangup-reject.svg"
       },
       {
-        "slug": "hangup-missed",
-        "label": "未接来电",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/call/hangup-missed.svg"
-      },
-      {
         "slug": "hangup-wait",
         "label": "等待接听",
         "style": "line",
@@ -831,18 +1244,95 @@
         "file": "icons/variants/call/headset-voip.svg"
       },
       {
-        "slug": "call-pause-handset-solid",
-        "label": "保持通话",
-        "style": "solid",
-        "kind": "status",
-        "file": "icons/variants/call/call-pause-handset-solid.svg"
-      },
-      {
         "slug": "call-voice-monitor-solid",
         "label": "通话声波",
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/call/call-voice-monitor-solid.svg"
+      },
+      {
+        "slug": "dial-keypad-grid",
+        "label": "拨号键盘",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-keypad-grid.svg"
+      },
+      {
+        "slug": "dial-keypad-grid-solid",
+        "label": "拨号键盘",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-keypad-grid-solid.svg"
+      },
+      {
+        "slug": "dial-speaker-phone",
+        "label": "免提扬声",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-speaker-phone.svg"
+      },
+      {
+        "slug": "dial-speaker-phone-solid",
+        "label": "免提扬声",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-speaker-phone-solid.svg"
+      },
+      {
+        "slug": "dial-headset-mic",
+        "label": "耳麦通话",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-headset-mic.svg"
+      },
+      {
+        "slug": "dial-headset-mic-solid",
+        "label": "耳麦通话",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-headset-mic-solid.svg"
+      },
+      {
+        "slug": "dial-conference-hub",
+        "label": "多方会谈",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-conference-hub.svg"
+      },
+      {
+        "slug": "dial-conference-hub-solid",
+        "label": "多方会谈",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-conference-hub-solid.svg"
+      },
+      {
+        "slug": "dial-voicemail-reel",
+        "label": "语音信箱",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-voicemail-reel.svg"
+      },
+      {
+        "slug": "dial-voicemail-reel-solid",
+        "label": "语音信箱",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-voicemail-reel-solid.svg"
+      },
+      {
+        "slug": "dial-sim-card",
+        "label": "通讯电话卡",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-sim-card.svg"
+      },
+      {
+        "slug": "dial-sim-card-solid",
+        "label": "通讯电话卡",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/call/dial-sim-card-solid.svg"
       }
     ]
   },
@@ -962,6 +1452,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/devices/wrist-alert.svg"
+      },
+      {
+        "slug": "dev-tablet-stylus",
+        "label": "平板手写",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-tablet-stylus.svg"
+      },
+      {
+        "slug": "dev-tablet-stylus-solid",
+        "label": "平板手写",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-tablet-stylus-solid.svg"
+      },
+      {
+        "slug": "dev-smartwatch-band",
+        "label": "智能手表",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-smartwatch-band.svg"
+      },
+      {
+        "slug": "dev-smartwatch-band-solid",
+        "label": "智能手表",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-smartwatch-band-solid.svg"
+      },
+      {
+        "slug": "dev-earbuds-case",
+        "label": "无线耳机盒",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-earbuds-case.svg"
+      },
+      {
+        "slug": "dev-earbuds-case-solid",
+        "label": "无线耳机盒",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-earbuds-case-solid.svg"
+      },
+      {
+        "slug": "dev-router-mesh",
+        "label": "双频路由器",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-router-mesh.svg"
+      },
+      {
+        "slug": "dev-router-mesh-solid",
+        "label": "双频路由器",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-router-mesh-solid.svg"
+      },
+      {
+        "slug": "dev-gamepad-stick",
+        "label": "游戏手柄",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-gamepad-stick.svg"
+      },
+      {
+        "slug": "dev-gamepad-stick-solid",
+        "label": "游戏手柄",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-gamepad-stick-solid.svg"
+      },
+      {
+        "slug": "dev-projector-lens",
+        "label": "投影设备",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-projector-lens.svg"
+      },
+      {
+        "slug": "dev-projector-lens-solid",
+        "label": "投影设备",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/devices/dev-projector-lens-solid.svg"
       }
     ]
   },
@@ -1111,11 +1685,88 @@
         "file": "icons/variants/faces/robot-thinking.svg"
       },
       {
-        "slug": "robot-offline",
-        "label": "机器人休眠",
+        "slug": "face-calm-zen",
+        "label": "平和淡定",
         "style": "line",
-        "kind": "status",
-        "file": "icons/variants/faces/robot-offline.svg"
+        "kind": "plain",
+        "file": "icons/variants/faces/face-calm-zen.svg"
+      },
+      {
+        "slug": "face-calm-zen-solid",
+        "label": "平和淡定",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/face-calm-zen-solid.svg"
+      },
+      {
+        "slug": "face-curious-tilt",
+        "label": "好奇歪头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/face-curious-tilt.svg"
+      },
+      {
+        "slug": "face-curious-tilt-solid",
+        "label": "好奇歪头",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/face-curious-tilt-solid.svg"
+      },
+      {
+        "slug": "face-starry-eyes",
+        "label": "星星眼",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/face-starry-eyes.svg"
+      },
+      {
+        "slug": "face-starry-eyes-solid",
+        "label": "星星眼",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/face-starry-eyes-solid.svg"
+      },
+      {
+        "slug": "face-cool-shades",
+        "label": "墨镜酷脸",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/face-cool-shades.svg"
+      },
+      {
+        "slug": "face-cool-shades-solid",
+        "label": "墨镜酷脸",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/face-cool-shades-solid.svg"
+      },
+      {
+        "slug": "face-thinking-chin",
+        "label": "托腮思考",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/face-thinking-chin.svg"
+      },
+      {
+        "slug": "face-thinking-chin-solid",
+        "label": "托腮思考",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/face-thinking-chin-solid.svg"
+      },
+      {
+        "slug": "face-sleepy-moon",
+        "label": "困倦打盹",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/face-sleepy-moon.svg"
+      },
+      {
+        "slug": "face-sleepy-moon-solid",
+        "label": "困倦打盹",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/face-sleepy-moon-solid.svg"
       }
     ]
   },
@@ -1228,6 +1879,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/files/slip-barcode-solid.svg"
+      },
+      {
+        "slug": "doc-markdown-sheet",
+        "label": "Markdown 文档",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-markdown-sheet.svg"
+      },
+      {
+        "slug": "doc-markdown-sheet-solid",
+        "label": "Markdown 文档",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-markdown-sheet-solid.svg"
+      },
+      {
+        "slug": "doc-archive-zip",
+        "label": "压缩归档包",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-archive-zip.svg"
+      },
+      {
+        "slug": "doc-archive-zip-solid",
+        "label": "压缩归档包",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-archive-zip-solid.svg"
+      },
+      {
+        "slug": "doc-slide-deck",
+        "label": "演示文稿",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-slide-deck.svg"
+      },
+      {
+        "slug": "doc-slide-deck-solid",
+        "label": "演示文稿",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-slide-deck-solid.svg"
+      },
+      {
+        "slug": "doc-blueprint-plan",
+        "label": "图纸文档",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-blueprint-plan.svg"
+      },
+      {
+        "slug": "doc-blueprint-plan-solid",
+        "label": "图纸文档",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-blueprint-plan-solid.svg"
+      },
+      {
+        "slug": "doc-invoice-slip",
+        "label": "单据凭证",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-invoice-slip.svg"
+      },
+      {
+        "slug": "doc-invoice-slip-solid",
+        "label": "单据凭证",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-invoice-slip-solid.svg"
+      },
+      {
+        "slug": "doc-book-manual",
+        "label": "手册指南",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-book-manual.svg"
+      },
+      {
+        "slug": "doc-book-manual-solid",
+        "label": "手册指南",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/files/doc-book-manual-solid.svg"
       }
     ]
   },
@@ -1368,6 +2103,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/folders/archive-store.svg"
+      },
+      {
+        "slug": "folder-archive-box",
+        "label": "归档资料箱",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-archive-box.svg"
+      },
+      {
+        "slug": "folder-archive-box-solid",
+        "label": "归档资料箱",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-archive-box-solid.svg"
+      },
+      {
+        "slug": "folder-tree-nested",
+        "label": "多级目录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-tree-nested.svg"
+      },
+      {
+        "slug": "folder-tree-nested-solid",
+        "label": "多级目录",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-tree-nested-solid.svg"
+      },
+      {
+        "slug": "folder-cloud-cabinet",
+        "label": "云端目录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-cloud-cabinet.svg"
+      },
+      {
+        "slug": "folder-cloud-cabinet-solid",
+        "label": "云端目录",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-cloud-cabinet-solid.svg"
+      },
+      {
+        "slug": "folder-project-case",
+        "label": "项目文件夹",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-project-case.svg"
+      },
+      {
+        "slug": "folder-project-case-solid",
+        "label": "项目文件夹",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-project-case-solid.svg"
+      },
+      {
+        "slug": "folder-tab-divider",
+        "label": "索引隔页",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-tab-divider.svg"
+      },
+      {
+        "slug": "folder-tab-divider-solid",
+        "label": "索引隔页",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-tab-divider-solid.svg"
+      },
+      {
+        "slug": "folder-drawer-tray",
+        "label": "桌面文件柜",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-drawer-tray.svg"
+      },
+      {
+        "slug": "folder-drawer-tray-solid",
+        "label": "桌面文件柜",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/folder-drawer-tray-solid.svg"
       }
     ]
   },
@@ -1473,6 +2292,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/food/food-drink-lid-solid.svg"
+      },
+      {
+        "slug": "dish-bento-box",
+        "label": "便当餐盒",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-bento-box.svg"
+      },
+      {
+        "slug": "dish-bento-box-solid",
+        "label": "便当餐盒",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-bento-box-solid.svg"
+      },
+      {
+        "slug": "dish-dumpling-plate",
+        "label": "饺子餐盘",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-dumpling-plate.svg"
+      },
+      {
+        "slug": "dish-dumpling-plate-solid",
+        "label": "饺子餐盘",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-dumpling-plate-solid.svg"
+      },
+      {
+        "slug": "dish-croissant-roll",
+        "label": "可颂面包",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-croissant-roll.svg"
+      },
+      {
+        "slug": "dish-croissant-roll-solid",
+        "label": "可颂面包",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-croissant-roll-solid.svg"
+      },
+      {
+        "slug": "dish-cake-slice",
+        "label": "切片蛋糕",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-cake-slice.svg"
+      },
+      {
+        "slug": "dish-cake-slice-solid",
+        "label": "切片蛋糕",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-cake-slice-solid.svg"
+      },
+      {
+        "slug": "dish-teapot-brew",
+        "label": "功夫茶壶",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-teapot-brew.svg"
+      },
+      {
+        "slug": "dish-teapot-brew-solid",
+        "label": "功夫茶壶",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-teapot-brew-solid.svg"
+      },
+      {
+        "slug": "dish-icecream-cone",
+        "label": "甜筒雪糕",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-icecream-cone.svg"
+      },
+      {
+        "slug": "dish-icecream-cone-solid",
+        "label": "甜筒雪糕",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/food/dish-icecream-cone-solid.svg"
       }
     ]
   },
@@ -1578,6 +2481,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/hands/hand-point-select-solid.svg"
+      },
+      {
+        "slug": "gesture-pinch-zoom",
+        "label": "双指缩放",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-pinch-zoom.svg"
+      },
+      {
+        "slug": "gesture-pinch-zoom-solid",
+        "label": "双指缩放",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-pinch-zoom-solid.svg"
+      },
+      {
+        "slug": "gesture-drag-grab",
+        "label": "抓手拖拽",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-drag-grab.svg"
+      },
+      {
+        "slug": "gesture-drag-grab-solid",
+        "label": "抓手拖拽",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-drag-grab-solid.svg"
+      },
+      {
+        "slug": "gesture-point-up",
+        "label": "单指上点",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-point-up.svg"
+      },
+      {
+        "slug": "gesture-point-up-solid",
+        "label": "单指上点",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-point-up-solid.svg"
+      },
+      {
+        "slug": "gesture-wave-hello",
+        "label": "挥手致意",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-wave-hello.svg"
+      },
+      {
+        "slug": "gesture-wave-hello-solid",
+        "label": "挥手致意",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-wave-hello-solid.svg"
+      },
+      {
+        "slug": "gesture-clap-cheer",
+        "label": "鼓掌喝彩",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-clap-cheer.svg"
+      },
+      {
+        "slug": "gesture-clap-cheer-solid",
+        "label": "鼓掌喝彩",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-clap-cheer-solid.svg"
+      },
+      {
+        "slug": "gesture-open-palm",
+        "label": "张开手掌",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-open-palm.svg"
+      },
+      {
+        "slug": "gesture-open-palm-solid",
+        "label": "张开手掌",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/hands/gesture-open-palm-solid.svg"
       }
     ]
   },
@@ -1683,6 +2670,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/home/home-living-sofa-solid.svg"
+      },
+      {
+        "slug": "home-armchair-cozy",
+        "label": "休闲单椅",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/home-armchair-cozy.svg"
+      },
+      {
+        "slug": "home-armchair-cozy-solid",
+        "label": "休闲单椅",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/home/home-armchair-cozy-solid.svg"
+      },
+      {
+        "slug": "home-bookshelf-tall",
+        "label": "置物书架",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/home-bookshelf-tall.svg"
+      },
+      {
+        "slug": "home-bookshelf-tall-solid",
+        "label": "置物书架",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/home/home-bookshelf-tall-solid.svg"
+      },
+      {
+        "slug": "home-curtain-window",
+        "label": "落地窗帘",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/home-curtain-window.svg"
+      },
+      {
+        "slug": "home-curtain-window-solid",
+        "label": "落地窗帘",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/home/home-curtain-window-solid.svg"
+      },
+      {
+        "slug": "home-plant-pot",
+        "label": "室内盆栽",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/home-plant-pot.svg"
+      },
+      {
+        "slug": "home-plant-pot-solid",
+        "label": "室内盆栽",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/home/home-plant-pot-solid.svg"
+      },
+      {
+        "slug": "home-table-lamp",
+        "label": "暖光台灯",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/home-table-lamp.svg"
+      },
+      {
+        "slug": "home-table-lamp-solid",
+        "label": "暖光台灯",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/home/home-table-lamp-solid.svg"
+      },
+      {
+        "slug": "home-wardrobe-door",
+        "label": "双门衣柜",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/home-wardrobe-door.svg"
+      },
+      {
+        "slug": "home-wardrobe-door-solid",
+        "label": "双门衣柜",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/home/home-wardrobe-door-solid.svg"
       }
     ]
   },
@@ -1807,42 +2878,42 @@
         "slug": "dev-review-draft",
         "label": "草稿合并请求",
         "style": "line",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/it/dev-review-draft.svg"
       },
       {
         "slug": "dev-review-draft-solid",
         "label": "草稿合并请求",
         "style": "solid",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/it/dev-review-draft-solid.svg"
       },
       {
         "slug": "dev-merge-conflict",
         "label": "合并冲突",
         "style": "line",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/it/dev-merge-conflict.svg"
       },
       {
         "slug": "dev-merge-conflict-solid",
         "label": "合并冲突",
         "style": "solid",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/it/dev-merge-conflict-solid.svg"
       },
       {
         "slug": "dev-review-approved",
         "label": "代码审查通过",
         "style": "line",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/it/dev-review-approved.svg"
       },
       {
         "slug": "dev-review-approved-solid",
         "label": "代码审查通过",
         "style": "solid",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/it/dev-review-approved-solid.svg"
       },
       {
@@ -1863,28 +2934,28 @@
         "slug": "dev-pipeline-passed",
         "label": "流水线通过",
         "style": "line",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/it/dev-pipeline-passed.svg"
       },
       {
         "slug": "dev-pipeline-passed-solid",
         "label": "流水线通过",
         "style": "solid",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/it/dev-pipeline-passed-solid.svg"
       },
       {
         "slug": "dev-deploy-rollback",
         "label": "部署回滚",
         "style": "line",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/it/dev-deploy-rollback.svg"
       },
       {
         "slug": "dev-deploy-rollback-solid",
         "label": "部署回滚",
         "style": "solid",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/it/dev-deploy-rollback-solid.svg"
       },
       {
@@ -1956,6 +3027,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/it/dev-service-health-solid.svg"
+      },
+      {
+        "slug": "tech-container-box",
+        "label": "容器实例",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-container-box.svg"
+      },
+      {
+        "slug": "tech-container-box-solid",
+        "label": "容器实例",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-container-box-solid.svg"
+      },
+      {
+        "slug": "tech-webhook-arc",
+        "label": "事件钩子",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-webhook-arc.svg"
+      },
+      {
+        "slug": "tech-webhook-arc-solid",
+        "label": "事件钩子",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-webhook-arc-solid.svg"
+      },
+      {
+        "slug": "tech-database-cluster",
+        "label": "数据库集群",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-database-cluster.svg"
+      },
+      {
+        "slug": "tech-database-cluster-solid",
+        "label": "数据库集群",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-database-cluster-solid.svg"
+      },
+      {
+        "slug": "tech-sandbox-cube",
+        "label": "沙箱环境",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-sandbox-cube.svg"
+      },
+      {
+        "slug": "tech-sandbox-cube-solid",
+        "label": "沙箱环境",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-sandbox-cube-solid.svg"
+      },
+      {
+        "slug": "tech-regex-pattern",
+        "label": "正则匹配",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-regex-pattern.svg"
+      },
+      {
+        "slug": "tech-regex-pattern-solid",
+        "label": "正则匹配",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-regex-pattern-solid.svg"
+      },
+      {
+        "slug": "tech-sdk-blocks",
+        "label": "模块组件包",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-sdk-blocks.svg"
+      },
+      {
+        "slug": "tech-sdk-blocks-solid",
+        "label": "模块组件包",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/tech-sdk-blocks-solid.svg"
       }
     ]
   },
@@ -2082,6 +3237,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/like/kudos-bouquet.svg"
+      },
+      {
+        "slug": "react-sparkle-star",
+        "label": "闪耀星标",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/react-sparkle-star.svg"
+      },
+      {
+        "slug": "react-sparkle-star-solid",
+        "label": "闪耀星标",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/like/react-sparkle-star-solid.svg"
+      },
+      {
+        "slug": "react-bookmark-ribbon",
+        "label": "丝带收藏",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/react-bookmark-ribbon.svg"
+      },
+      {
+        "slug": "react-bookmark-ribbon-solid",
+        "label": "丝带收藏",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/like/react-bookmark-ribbon-solid.svg"
+      },
+      {
+        "slug": "react-trophy-podium",
+        "label": "领奖台",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/react-trophy-podium.svg"
+      },
+      {
+        "slug": "react-trophy-podium-solid",
+        "label": "领奖台",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/like/react-trophy-podium-solid.svg"
+      },
+      {
+        "slug": "react-gift-ribbon",
+        "label": "心意礼盒",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/react-gift-ribbon.svg"
+      },
+      {
+        "slug": "react-gift-ribbon-solid",
+        "label": "心意礼盒",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/like/react-gift-ribbon-solid.svg"
+      },
+      {
+        "slug": "react-confetti-pop",
+        "label": "庆祝彩带",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/react-confetti-pop.svg"
+      },
+      {
+        "slug": "react-confetti-pop-solid",
+        "label": "庆祝彩带",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/like/react-confetti-pop-solid.svg"
+      },
+      {
+        "slug": "react-medal-rosette",
+        "label": "荣誉徽章",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/react-medal-rosette.svg"
+      },
+      {
+        "slug": "react-medal-rosette-solid",
+        "label": "荣誉徽章",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/like/react-medal-rosette-solid.svg"
       }
     ]
   },
@@ -2187,6 +3426,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/list/list-row-columns-solid.svg"
+      },
+      {
+        "slug": "list-kanban-board",
+        "label": "三列看板",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/list-kanban-board.svg"
+      },
+      {
+        "slug": "list-kanban-board-solid",
+        "label": "三列看板",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/list/list-kanban-board-solid.svg"
+      },
+      {
+        "slug": "list-tree-outline",
+        "label": "树形大纲",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/list-tree-outline.svg"
+      },
+      {
+        "slug": "list-tree-outline-solid",
+        "label": "树形大纲",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/list/list-tree-outline-solid.svg"
+      },
+      {
+        "slug": "list-grouped-cards",
+        "label": "分组卡片",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/list-grouped-cards.svg"
+      },
+      {
+        "slug": "list-grouped-cards-solid",
+        "label": "分组卡片",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/list/list-grouped-cards-solid.svg"
+      },
+      {
+        "slug": "list-compact-rows",
+        "label": "紧凑列表",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/list-compact-rows.svg"
+      },
+      {
+        "slug": "list-compact-rows-solid",
+        "label": "紧凑列表",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/list/list-compact-rows-solid.svg"
+      },
+      {
+        "slug": "list-numbered-steps",
+        "label": "编号步骤",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/list-numbered-steps.svg"
+      },
+      {
+        "slug": "list-numbered-steps-solid",
+        "label": "编号步骤",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/list/list-numbered-steps-solid.svg"
+      },
+      {
+        "slug": "list-gallery-strip",
+        "label": "图文条列",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/list-gallery-strip.svg"
+      },
+      {
+        "slug": "list-gallery-strip-solid",
+        "label": "图文条列",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/list/list-gallery-strip-solid.svg"
       }
     ]
   },
@@ -2327,6 +3650,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/map/waypoint-folded.svg"
+      },
+      {
+        "slug": "geo-folded-map",
+        "label": "折叠地图",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-folded-map.svg"
+      },
+      {
+        "slug": "geo-folded-map-solid",
+        "label": "折叠地图",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-folded-map-solid.svg"
+      },
+      {
+        "slug": "geo-route-curve",
+        "label": "蜿蜒路线",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-route-curve.svg"
+      },
+      {
+        "slug": "geo-route-curve-solid",
+        "label": "蜿蜒路线",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-route-curve-solid.svg"
+      },
+      {
+        "slug": "geo-radar-rings",
+        "label": "定位雷达",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-radar-rings.svg"
+      },
+      {
+        "slug": "geo-radar-rings-solid",
+        "label": "定位雷达",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-radar-rings-solid.svg"
+      },
+      {
+        "slug": "geo-globe-meridian",
+        "label": "经纬地球",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-globe-meridian.svg"
+      },
+      {
+        "slug": "geo-globe-meridian-solid",
+        "label": "经纬地球",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-globe-meridian-solid.svg"
+      },
+      {
+        "slug": "geo-signpost-split",
+        "label": "分岔路标",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-signpost-split.svg"
+      },
+      {
+        "slug": "geo-signpost-split-solid",
+        "label": "分岔路标",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-signpost-split-solid.svg"
+      },
+      {
+        "slug": "geo-metro-line",
+        "label": "轨道交通",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-metro-line.svg"
+      },
+      {
+        "slug": "geo-metro-line-solid",
+        "label": "轨道交通",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/geo-metro-line-solid.svg"
       }
     ]
   },
@@ -2432,6 +3839,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/medicine/care-kit-test.svg"
+      },
+      {
+        "slug": "med-stethoscope-loop",
+        "label": "听诊器",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-stethoscope-loop.svg"
+      },
+      {
+        "slug": "med-stethoscope-loop-solid",
+        "label": "听诊器",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-stethoscope-loop-solid.svg"
+      },
+      {
+        "slug": "med-dna-helix",
+        "label": "基因双链",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-dna-helix.svg"
+      },
+      {
+        "slug": "med-dna-helix-solid",
+        "label": "基因双链",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-dna-helix-solid.svg"
+      },
+      {
+        "slug": "med-syringe-dose",
+        "label": "注射器",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-syringe-dose.svg"
+      },
+      {
+        "slug": "med-syringe-dose-solid",
+        "label": "注射器",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-syringe-dose-solid.svg"
+      },
+      {
+        "slug": "med-bandaid-cross",
+        "label": "创可贴",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-bandaid-cross.svg"
+      },
+      {
+        "slug": "med-bandaid-cross-solid",
+        "label": "创可贴",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-bandaid-cross-solid.svg"
+      },
+      {
+        "slug": "med-prescription-pad",
+        "label": "处方单",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-prescription-pad.svg"
+      },
+      {
+        "slug": "med-prescription-pad-solid",
+        "label": "处方单",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-prescription-pad-solid.svg"
+      },
+      {
+        "slug": "med-microscope-lab",
+        "label": "显微镜",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-microscope-lab.svg"
+      },
+      {
+        "slug": "med-microscope-lab-solid",
+        "label": "显微镜",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/medicine/med-microscope-lab-solid.svg"
       }
     ]
   },
@@ -2495,20 +3986,6 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/messages/dialog-lines-solid.svg"
-      },
-      {
-        "slug": "dialog-seen",
-        "label": "消息已读",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/messages/dialog-seen.svg"
-      },
-      {
-        "slug": "dialog-seen-solid",
-        "label": "消息已读",
-        "style": "solid",
-        "kind": "status",
-        "file": "icons/variants/messages/dialog-seen-solid.svg"
       },
       {
         "slug": "dialog-receipts",
@@ -2917,13 +4394,6 @@
         "file": "icons/variants/messages/dialog-translate-solid.svg"
       },
       {
-        "slug": "dialog-mute",
-        "label": "消息免打扰",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/messages/dialog-mute.svg"
-      },
-      {
         "slug": "dialog-forward-all",
         "label": "群发通知",
         "style": "line",
@@ -2943,27 +4413,6 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/messages/dialog-seen-by.svg"
-      },
-      {
-        "slug": "message-unread-dot-gap",
-        "label": "未读消息",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/messages/message-unread-dot-gap.svg"
-      },
-      {
-        "slug": "message-send-delivered",
-        "label": "消息已送达",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/messages/message-send-delivered.svg"
-      },
-      {
-        "slug": "message-send-delivered-solid",
-        "label": "消息已送达",
-        "style": "solid",
-        "kind": "status",
-        "file": "icons/variants/messages/message-send-delivered-solid.svg"
       },
       {
         "slug": "message-round-plain",
@@ -3113,20 +4562,6 @@
         "file": "icons/variants/messages/message-approval-card.svg"
       },
       {
-        "slug": "message-failed-delivery",
-        "label": "送达失败",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/messages/message-failed-delivery.svg"
-      },
-      {
-        "slug": "message-failed-delivery-solid",
-        "label": "送达失败",
-        "style": "solid",
-        "kind": "status",
-        "file": "icons/variants/messages/message-failed-delivery-solid.svg"
-      },
-      {
         "slug": "message-workspace-panel",
         "label": "工作消息面板",
         "style": "line",
@@ -3253,18 +4688,88 @@
         "file": "icons/variants/messages/message-layered-note.svg"
       },
       {
-        "slug": "message-unread-dot-gap-solid",
-        "label": "未读消息",
-        "style": "solid",
-        "kind": "status",
-        "file": "icons/variants/messages/message-unread-dot-gap-solid.svg"
+        "slug": "chat-thread-stack",
+        "label": "话题串聊",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-thread-stack.svg"
       },
       {
-        "slug": "dialog-mute-solid",
-        "label": "消息免打扰",
+        "slug": "chat-thread-stack-solid",
+        "label": "话题串聊",
         "style": "solid",
-        "kind": "status",
-        "file": "icons/variants/messages/dialog-mute-solid.svg"
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-thread-stack-solid.svg"
+      },
+      {
+        "slug": "chat-channel-hash",
+        "label": "频道讨论",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-channel-hash.svg"
+      },
+      {
+        "slug": "chat-channel-hash-solid",
+        "label": "频道讨论",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-channel-hash-solid.svg"
+      },
+      {
+        "slug": "chat-quote-reply",
+        "label": "引用回复",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-quote-reply.svg"
+      },
+      {
+        "slug": "chat-quote-reply-solid",
+        "label": "引用回复",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-quote-reply-solid.svg"
+      },
+      {
+        "slug": "chat-broadcast-cone",
+        "label": "群发广播",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-broadcast-cone.svg"
+      },
+      {
+        "slug": "chat-broadcast-cone-solid",
+        "label": "群发广播",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-broadcast-cone-solid.svg"
+      },
+      {
+        "slug": "chat-mention-at",
+        "label": "提及消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-mention-at.svg"
+      },
+      {
+        "slug": "chat-mention-at-solid",
+        "label": "提及消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-mention-at-solid.svg"
+      },
+      {
+        "slug": "chat-direct-plane",
+        "label": "即时直发",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-direct-plane.svg"
+      },
+      {
+        "slug": "chat-direct-plane-solid",
+        "label": "即时直发",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/chat-direct-plane-solid.svg"
       }
     ]
   },
@@ -3391,6 +4896,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/money/pocket-coins-stack.svg"
+      },
+      {
+        "slug": "fin-coin-stack",
+        "label": "金币堆叠",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-coin-stack.svg"
+      },
+      {
+        "slug": "fin-coin-stack-solid",
+        "label": "金币堆叠",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-coin-stack-solid.svg"
+      },
+      {
+        "slug": "fin-bank-card",
+        "label": "银行卡",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-bank-card.svg"
+      },
+      {
+        "slug": "fin-bank-card-solid",
+        "label": "银行卡",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-bank-card-solid.svg"
+      },
+      {
+        "slug": "fin-wallet-fold",
+        "label": "折叠钱包",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-wallet-fold.svg"
+      },
+      {
+        "slug": "fin-wallet-fold-solid",
+        "label": "折叠钱包",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-wallet-fold-solid.svg"
+      },
+      {
+        "slug": "fin-piggy-bank",
+        "label": "储蓄罐",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-piggy-bank.svg"
+      },
+      {
+        "slug": "fin-piggy-bank-solid",
+        "label": "储蓄罐",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-piggy-bank-solid.svg"
+      },
+      {
+        "slug": "fin-ledger-book",
+        "label": "财务账本",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-ledger-book.svg"
+      },
+      {
+        "slug": "fin-ledger-book-solid",
+        "label": "财务账本",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-ledger-book-solid.svg"
+      },
+      {
+        "slug": "fin-exchange-rate",
+        "label": "汇率兑换",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-exchange-rate.svg"
+      },
+      {
+        "slug": "fin-exchange-rate-solid",
+        "label": "汇率兑换",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/money/fin-exchange-rate-solid.svg"
       }
     ]
   },
@@ -3496,6 +5085,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/nature/nature-mushroom-cap-solid.svg"
+      },
+      {
+        "slug": "eco-pine-forest",
+        "label": "针叶松林",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-pine-forest.svg"
+      },
+      {
+        "slug": "eco-pine-forest-solid",
+        "label": "针叶松林",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-pine-forest-solid.svg"
+      },
+      {
+        "slug": "eco-mountain-peaks",
+        "label": "连绵山峰",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-mountain-peaks.svg"
+      },
+      {
+        "slug": "eco-mountain-peaks-solid",
+        "label": "连绵山峰",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-mountain-peaks-solid.svg"
+      },
+      {
+        "slug": "eco-lotus-bloom",
+        "label": "盛开莲花",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-lotus-bloom.svg"
+      },
+      {
+        "slug": "eco-lotus-bloom-solid",
+        "label": "盛开莲花",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-lotus-bloom-solid.svg"
+      },
+      {
+        "slug": "eco-ocean-wave",
+        "label": "海浪波纹",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-ocean-wave.svg"
+      },
+      {
+        "slug": "eco-ocean-wave-solid",
+        "label": "海浪波纹",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-ocean-wave-solid.svg"
+      },
+      {
+        "slug": "eco-feather-quill",
+        "label": "轻盈羽毛",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-feather-quill.svg"
+      },
+      {
+        "slug": "eco-feather-quill-solid",
+        "label": "轻盈羽毛",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-feather-quill-solid.svg"
+      },
+      {
+        "slug": "eco-acorn-oak",
+        "label": "橡果种子",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-acorn-oak.svg"
+      },
+      {
+        "slug": "eco-acorn-oak-solid",
+        "label": "橡果种子",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/nature/eco-acorn-oak-solid.svg"
       }
     ]
   },
@@ -3601,6 +5274,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/notes/notes-journal-lines-solid.svg"
+      },
+      {
+        "slug": "note-sticky-grid",
+        "label": "便签墙",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-sticky-grid.svg"
+      },
+      {
+        "slug": "note-sticky-grid-solid",
+        "label": "便签墙",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-sticky-grid-solid.svg"
+      },
+      {
+        "slug": "note-journal-ring",
+        "label": "线圈手账",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-journal-ring.svg"
+      },
+      {
+        "slug": "note-journal-ring-solid",
+        "label": "线圈手账",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-journal-ring-solid.svg"
+      },
+      {
+        "slug": "note-mindmap-nodes",
+        "label": "思维导图",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-mindmap-nodes.svg"
+      },
+      {
+        "slug": "note-mindmap-nodes-solid",
+        "label": "思维导图",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-mindmap-nodes-solid.svg"
+      },
+      {
+        "slug": "note-outline-cards",
+        "label": "大纲卡片",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-outline-cards.svg"
+      },
+      {
+        "slug": "note-outline-cards-solid",
+        "label": "大纲卡片",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-outline-cards-solid.svg"
+      },
+      {
+        "slug": "note-fountain-nib",
+        "label": "钢笔笔尖",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-fountain-nib.svg"
+      },
+      {
+        "slug": "note-fountain-nib-solid",
+        "label": "钢笔笔尖",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-fountain-nib-solid.svg"
+      },
+      {
+        "slug": "note-highlighter-bar",
+        "label": "荧光标记",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-highlighter-bar.svg"
+      },
+      {
+        "slug": "note-highlighter-bar-solid",
+        "label": "荧光标记",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notes/note-highlighter-bar-solid.svg"
       }
     ]
   },
@@ -3615,13 +5372,6 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/notifications/chime-ring.svg"
-      },
-      {
-        "slug": "chime-sleep",
-        "label": "夜间免打扰",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/notifications/chime-sleep.svg"
       },
       {
         "slug": "chime-urgent",
@@ -3643,13 +5393,6 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/notifications/chime-new.svg"
-      },
-      {
-        "slug": "chime-silent",
-        "label": "静音通知",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/notifications/chime-silent.svg"
       },
       {
         "slug": "chime-wake",
@@ -3694,18 +5437,95 @@
         "file": "icons/variants/notifications/chime-inbox.svg"
       },
       {
-        "slug": "notifications-bell-reading-solid",
-        "label": "铃声已读",
-        "style": "solid",
-        "kind": "status",
-        "file": "icons/variants/notifications/notifications-bell-reading-solid.svg"
-      },
-      {
         "slug": "notifications-center-tray-solid",
         "label": "通知中心",
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/notifications/notifications-center-tray-solid.svg"
+      },
+      {
+        "slug": "notify-inbox-tray",
+        "label": "通知收件盒",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-inbox-tray.svg"
+      },
+      {
+        "slug": "notify-inbox-tray-solid",
+        "label": "通知收件盒",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-inbox-tray-solid.svg"
+      },
+      {
+        "slug": "notify-digest-card",
+        "label": "摘要卡片",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-digest-card.svg"
+      },
+      {
+        "slug": "notify-digest-card-solid",
+        "label": "摘要卡片",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-digest-card-solid.svg"
+      },
+      {
+        "slug": "notify-banner-bar",
+        "label": "顶部横幅",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-banner-bar.svg"
+      },
+      {
+        "slug": "notify-banner-bar-solid",
+        "label": "顶部横幅",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-banner-bar-solid.svg"
+      },
+      {
+        "slug": "notify-toast-popup",
+        "label": "轻提示浮窗",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-toast-popup.svg"
+      },
+      {
+        "slug": "notify-toast-popup-solid",
+        "label": "轻提示浮窗",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-toast-popup-solid.svg"
+      },
+      {
+        "slug": "notify-megaphone-wave",
+        "label": "扩音通告",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-megaphone-wave.svg"
+      },
+      {
+        "slug": "notify-megaphone-wave-solid",
+        "label": "扩音通告",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-megaphone-wave-solid.svg"
+      },
+      {
+        "slug": "notify-radar-beacon",
+        "label": "提醒信标",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-radar-beacon.svg"
+      },
+      {
+        "slug": "notify-radar-beacon-solid",
+        "label": "提醒信标",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notify-radar-beacon-solid.svg"
       }
     ]
   },
@@ -3825,6 +5645,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/parts/workshop-resistor.svg"
+      },
+      {
+        "slug": "part-pcb-circuit",
+        "label": "电路主板",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-pcb-circuit.svg"
+      },
+      {
+        "slug": "part-pcb-circuit-solid",
+        "label": "电路主板",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-pcb-circuit-solid.svg"
+      },
+      {
+        "slug": "part-microchip-pins",
+        "label": "微处理器",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-microchip-pins.svg"
+      },
+      {
+        "slug": "part-microchip-pins-solid",
+        "label": "微处理器",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-microchip-pins-solid.svg"
+      },
+      {
+        "slug": "part-battery-pack",
+        "label": "电池模组",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-battery-pack.svg"
+      },
+      {
+        "slug": "part-battery-pack-solid",
+        "label": "电池模组",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-battery-pack-solid.svg"
+      },
+      {
+        "slug": "part-piston-valve",
+        "label": "机械活塞",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-piston-valve.svg"
+      },
+      {
+        "slug": "part-piston-valve-solid",
+        "label": "机械活塞",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-piston-valve-solid.svg"
+      },
+      {
+        "slug": "part-pulley-belt",
+        "label": "皮带滑轮",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-pulley-belt.svg"
+      },
+      {
+        "slug": "part-pulley-belt-solid",
+        "label": "皮带滑轮",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-pulley-belt-solid.svg"
+      },
+      {
+        "slug": "part-connector-plug",
+        "label": "接插端子",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-connector-plug.svg"
+      },
+      {
+        "slug": "part-connector-plug-solid",
+        "label": "接插端子",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/parts/part-connector-plug-solid.svg"
       }
     ]
   },
@@ -3930,6 +5834,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/school/school-reading-pages-solid.svg"
+      },
+      {
+        "slug": "edu-graduation-cap",
+        "label": "学位帽",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-graduation-cap.svg"
+      },
+      {
+        "slug": "edu-graduation-cap-solid",
+        "label": "学位帽",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-graduation-cap-solid.svg"
+      },
+      {
+        "slug": "edu-blackboard-easel",
+        "label": "教学黑板",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-blackboard-easel.svg"
+      },
+      {
+        "slug": "edu-blackboard-easel-solid",
+        "label": "教学黑板",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-blackboard-easel-solid.svg"
+      },
+      {
+        "slug": "edu-notebook-open",
+        "label": "摊开课本",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-notebook-open.svg"
+      },
+      {
+        "slug": "edu-notebook-open-solid",
+        "label": "摊开课本",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-notebook-open-solid.svg"
+      },
+      {
+        "slug": "edu-flask-chemistry",
+        "label": "实验烧瓶",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-flask-chemistry.svg"
+      },
+      {
+        "slug": "edu-flask-chemistry-solid",
+        "label": "实验烧瓶",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-flask-chemistry-solid.svg"
+      },
+      {
+        "slug": "edu-backpack-pack",
+        "label": "双肩书包",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-backpack-pack.svg"
+      },
+      {
+        "slug": "edu-backpack-pack-solid",
+        "label": "双肩书包",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-backpack-pack-solid.svg"
+      },
+      {
+        "slug": "edu-abacus-beads",
+        "label": "算盘珠算",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-abacus-beads.svg"
+      },
+      {
+        "slug": "edu-abacus-beads-solid",
+        "label": "算盘珠算",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/school/edu-abacus-beads-solid.svg"
       }
     ]
   },
@@ -3944,20 +5932,6 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/search/query-caret.svg"
-      },
-      {
-        "slug": "query-clear",
-        "label": "清除查询",
-        "style": "line",
-        "kind": "plain",
-        "file": "icons/variants/search/query-clear.svg"
-      },
-      {
-        "slug": "query-clear-solid",
-        "label": "清除查询",
-        "style": "solid",
-        "kind": "plain",
-        "file": "icons/variants/search/query-clear-solid.svg"
       },
       {
         "slug": "query-voice",
@@ -4016,25 +5990,88 @@
         "file": "icons/variants/search/matches-images.svg"
       },
       {
-        "slug": "matches-ranked",
-        "label": "按相关度排序",
+        "slug": "lookup-spotlight",
+        "label": "聚焦搜索栏",
         "style": "line",
         "kind": "plain",
-        "file": "icons/variants/search/matches-ranked.svg"
+        "file": "icons/variants/search/lookup-spotlight.svg"
       },
       {
-        "slug": "matches-suggest",
-        "label": "相关搜索建议",
-        "style": "line",
-        "kind": "plain",
-        "file": "icons/variants/search/matches-suggest.svg"
-      },
-      {
-        "slug": "search-filtered-spot-solid",
-        "label": "搜索过滤结果",
+        "slug": "lookup-spotlight-solid",
+        "label": "聚焦搜索栏",
         "style": "solid",
         "kind": "plain",
-        "file": "icons/variants/search/search-filtered-spot-solid.svg"
+        "file": "icons/variants/search/lookup-spotlight-solid.svg"
+      },
+      {
+        "slug": "lookup-binoculars",
+        "label": "双筒望远镜",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/lookup-binoculars.svg"
+      },
+      {
+        "slug": "lookup-binoculars-solid",
+        "label": "双筒望远镜",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/search/lookup-binoculars-solid.svg"
+      },
+      {
+        "slug": "lookup-prism-lens",
+        "label": "双环放大镜",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/lookup-prism-lens.svg"
+      },
+      {
+        "slug": "lookup-prism-lens-solid",
+        "label": "双环放大镜",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/search/lookup-prism-lens-solid.svg"
+      },
+      {
+        "slug": "lookup-scope-frame",
+        "label": "取景焦框",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/lookup-scope-frame.svg"
+      },
+      {
+        "slug": "lookup-scope-frame-solid",
+        "label": "取景焦框",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/search/lookup-scope-frame-solid.svg"
+      },
+      {
+        "slug": "lookup-radar-sweep",
+        "label": "探索雷达",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/lookup-radar-sweep.svg"
+      },
+      {
+        "slug": "lookup-radar-sweep-solid",
+        "label": "探索雷达",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/search/lookup-radar-sweep-solid.svg"
+      },
+      {
+        "slug": "lookup-beacon-eye",
+        "label": "全局视野",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/lookup-beacon-eye.svg"
+      },
+      {
+        "slug": "lookup-beacon-eye-solid",
+        "label": "全局视野",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/search/lookup-beacon-eye-solid.svg"
       }
     ]
   },
@@ -4079,13 +6116,6 @@
         "file": "icons/variants/security/entry-checkpoint.svg"
       },
       {
-        "slug": "entry-locked",
-        "label": "门禁锁定",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/security/entry-locked.svg"
-      },
-      {
         "slug": "entry-staff",
         "label": "员工通道",
         "style": "line",
@@ -4128,18 +6158,95 @@
         "file": "icons/variants/security/credential-prompt.svg"
       },
       {
-        "slug": "security-shield-approval-solid",
-        "label": "安全验证",
-        "style": "solid",
-        "kind": "status",
-        "file": "icons/variants/security/security-shield-approval-solid.svg"
-      },
-      {
         "slug": "security-key-vault-solid",
         "label": "密钥保险箱",
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/security/security-key-vault-solid.svg"
+      },
+      {
+        "slug": "sec-passkey-chip",
+        "label": "通行密钥",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-passkey-chip.svg"
+      },
+      {
+        "slug": "sec-passkey-chip-solid",
+        "label": "通行密钥",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-passkey-chip-solid.svg"
+      },
+      {
+        "slug": "sec-biometric-scan",
+        "label": "生物识别",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-biometric-scan.svg"
+      },
+      {
+        "slug": "sec-biometric-scan-solid",
+        "label": "生物识别",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-biometric-scan-solid.svg"
+      },
+      {
+        "slug": "sec-vault-door",
+        "label": "金库大门",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-vault-door.svg"
+      },
+      {
+        "slug": "sec-vault-door-solid",
+        "label": "金库大门",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-vault-door-solid.svg"
+      },
+      {
+        "slug": "sec-firewall-wall",
+        "label": "防火墙",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-firewall-wall.svg"
+      },
+      {
+        "slug": "sec-firewall-wall-solid",
+        "label": "防火墙",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-firewall-wall-solid.svg"
+      },
+      {
+        "slug": "sec-certificate-ribbon",
+        "label": "数字证书",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-certificate-ribbon.svg"
+      },
+      {
+        "slug": "sec-certificate-ribbon-solid",
+        "label": "数字证书",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-certificate-ribbon-solid.svg"
+      },
+      {
+        "slug": "sec-privacy-mask",
+        "label": "隐私遮罩",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-privacy-mask.svg"
+      },
+      {
+        "slug": "sec-privacy-mask-solid",
+        "label": "隐私遮罩",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/security/sec-privacy-mask-solid.svg"
       }
     ]
   },
@@ -4247,18 +6354,95 @@
         "file": "icons/variants/settings/switch-enabled.svg"
       },
       {
-        "slug": "switch-disabled",
-        "label": "全部关闭",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/settings/switch-disabled.svg"
-      },
-      {
         "slug": "switch-priority-lanes",
         "label": "优先启用",
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/settings/switch-priority-lanes.svg"
+      },
+      {
+        "slug": "config-sliders-deck",
+        "label": "三轨滑块",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-sliders-deck.svg"
+      },
+      {
+        "slug": "config-sliders-deck-solid",
+        "label": "三轨滑块",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-sliders-deck-solid.svg"
+      },
+      {
+        "slug": "config-toggle-pair",
+        "label": "双排开关",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-toggle-pair.svg"
+      },
+      {
+        "slug": "config-toggle-pair-solid",
+        "label": "双排开关",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-toggle-pair-solid.svg"
+      },
+      {
+        "slug": "config-equalizer-bars",
+        "label": "均衡调节",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-equalizer-bars.svg"
+      },
+      {
+        "slug": "config-equalizer-bars-solid",
+        "label": "均衡调节",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-equalizer-bars-solid.svg"
+      },
+      {
+        "slug": "config-theme-palette",
+        "label": "主题外观",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-theme-palette.svg"
+      },
+      {
+        "slug": "config-theme-palette-solid",
+        "label": "主题外观",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-theme-palette-solid.svg"
+      },
+      {
+        "slug": "config-shortcut-key",
+        "label": "快捷键位",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-shortcut-key.svg"
+      },
+      {
+        "slug": "config-shortcut-key-solid",
+        "label": "快捷键位",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-shortcut-key-solid.svg"
+      },
+      {
+        "slug": "config-module-plug",
+        "label": "插件配置",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-module-plug.svg"
+      },
+      {
+        "slug": "config-module-plug-solid",
+        "label": "插件配置",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/settings/config-module-plug-solid.svg"
       }
     ]
   },
@@ -4378,6 +6562,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/shopping/box-sealed.svg"
+      },
+      {
+        "slug": "shop-tote-bag",
+        "label": "手提购物袋",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-tote-bag.svg"
+      },
+      {
+        "slug": "shop-tote-bag-solid",
+        "label": "手提购物袋",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-tote-bag-solid.svg"
+      },
+      {
+        "slug": "shop-price-tag",
+        "label": "商品吊牌",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-price-tag.svg"
+      },
+      {
+        "slug": "shop-price-tag-solid",
+        "label": "商品吊牌",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-price-tag-solid.svg"
+      },
+      {
+        "slug": "shop-barcode-box",
+        "label": "快递包裹",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-barcode-box.svg"
+      },
+      {
+        "slug": "shop-barcode-box-solid",
+        "label": "快递包裹",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-barcode-box-solid.svg"
+      },
+      {
+        "slug": "shop-shelf-aisle",
+        "label": "货架陈列",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-shelf-aisle.svg"
+      },
+      {
+        "slug": "shop-shelf-aisle-solid",
+        "label": "货架陈列",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-shelf-aisle-solid.svg"
+      },
+      {
+        "slug": "shop-pos-receipt",
+        "label": "购物小票",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-pos-receipt.svg"
+      },
+      {
+        "slug": "shop-pos-receipt-solid",
+        "label": "购物小票",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-pos-receipt-solid.svg"
+      },
+      {
+        "slug": "shop-hanger-rack",
+        "label": "服装衣架",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-hanger-rack.svg"
+      },
+      {
+        "slug": "shop-hanger-rack-solid",
+        "label": "服装衣架",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/shopping/shop-hanger-rack-solid.svg"
       }
     ]
   },
@@ -4483,6 +6751,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/sports/sports-finish-flag-solid.svg"
+      },
+      {
+        "slug": "sport-dumbbell-bar",
+        "label": "健身哑铃",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-dumbbell-bar.svg"
+      },
+      {
+        "slug": "sport-dumbbell-bar-solid",
+        "label": "健身哑铃",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-dumbbell-bar-solid.svg"
+      },
+      {
+        "slug": "sport-bicycle-road",
+        "label": "公路单车",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-bicycle-road.svg"
+      },
+      {
+        "slug": "sport-bicycle-road-solid",
+        "label": "公路单车",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-bicycle-road-solid.svg"
+      },
+      {
+        "slug": "sport-swim-waves",
+        "label": "游泳波浪",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-swim-waves.svg"
+      },
+      {
+        "slug": "sport-swim-waves-solid",
+        "label": "游泳波浪",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-swim-waves-solid.svg"
+      },
+      {
+        "slug": "sport-badminton-shuttle",
+        "label": "羽毛球",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-badminton-shuttle.svg"
+      },
+      {
+        "slug": "sport-badminton-shuttle-solid",
+        "label": "羽毛球",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-badminton-shuttle-solid.svg"
+      },
+      {
+        "slug": "sport-ski-slope",
+        "label": "滑雪运动",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-ski-slope.svg"
+      },
+      {
+        "slug": "sport-ski-slope-solid",
+        "label": "滑雪运动",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-ski-slope-solid.svg"
+      },
+      {
+        "slug": "sport-whistle-ref",
+        "label": "裁判哨子",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-whistle-ref.svg"
+      },
+      {
+        "slug": "sport-whistle-ref-solid",
+        "label": "裁判哨子",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/sports/sport-whistle-ref-solid.svg"
       }
     ]
   },
@@ -4595,6 +6947,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/text-formatting/format-glyph-cap-solid.svg"
+      },
+      {
+        "slug": "type-heading-card",
+        "label": "标题层级",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-heading-card.svg"
+      },
+      {
+        "slug": "type-heading-card-solid",
+        "label": "标题层级",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-heading-card-solid.svg"
+      },
+      {
+        "slug": "type-quote-block",
+        "label": "引用段落",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-quote-block.svg"
+      },
+      {
+        "slug": "type-quote-block-solid",
+        "label": "引用段落",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-quote-block-solid.svg"
+      },
+      {
+        "slug": "type-two-columns",
+        "label": "双栏排版",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-two-columns.svg"
+      },
+      {
+        "slug": "type-two-columns-solid",
+        "label": "双栏排版",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-two-columns-solid.svg"
+      },
+      {
+        "slug": "type-line-spacing",
+        "label": "行距调节",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-line-spacing.svg"
+      },
+      {
+        "slug": "type-line-spacing-solid",
+        "label": "行距调节",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-line-spacing-solid.svg"
+      },
+      {
+        "slug": "type-drop-cap",
+        "label": "首字下沉",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-drop-cap.svg"
+      },
+      {
+        "slug": "type-drop-cap-solid",
+        "label": "首字下沉",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-drop-cap-solid.svg"
+      },
+      {
+        "slug": "type-code-fence",
+        "label": "代码块排",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-code-fence.svg"
+      },
+      {
+        "slug": "type-code-fence-solid",
+        "label": "代码块排",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-code-fence-solid.svg"
       }
     ]
   },
@@ -4700,6 +7136,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/time/time-calendar-reminder-solid.svg"
+      },
+      {
+        "slug": "chrono-world-dial",
+        "label": "世界时钟",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-world-dial.svg"
+      },
+      {
+        "slug": "chrono-world-dial-solid",
+        "label": "世界时钟",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-world-dial-solid.svg"
+      },
+      {
+        "slug": "chrono-day-night",
+        "label": "昼夜节律",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-day-night.svg"
+      },
+      {
+        "slug": "chrono-day-night-solid",
+        "label": "昼夜节律",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-day-night-solid.svg"
+      },
+      {
+        "slug": "chrono-week-strip",
+        "label": "周视图历",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-week-strip.svg"
+      },
+      {
+        "slug": "chrono-week-strip-solid",
+        "label": "周视图历",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-week-strip-solid.svg"
+      },
+      {
+        "slug": "chrono-month-blocks",
+        "label": "月历格子",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-month-blocks.svg"
+      },
+      {
+        "slug": "chrono-month-blocks-solid",
+        "label": "月历格子",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-month-blocks-solid.svg"
+      },
+      {
+        "slug": "chrono-hourglass-sand",
+        "label": "沙漏计时",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-hourglass-sand.svg"
+      },
+      {
+        "slug": "chrono-hourglass-sand-solid",
+        "label": "沙漏计时",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-hourglass-sand-solid.svg"
+      },
+      {
+        "slug": "chrono-schedule-slot",
+        "label": "日程时段",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-schedule-slot.svg"
+      },
+      {
+        "slug": "chrono-schedule-slot-solid",
+        "label": "日程时段",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/time/chrono-schedule-slot-solid.svg"
       }
     ]
   },
@@ -4805,6 +7325,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/tools/repair-ring-key.svg"
+      },
+      {
+        "slug": "tool-caliper-gauge",
+        "label": "游标卡尺",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-caliper-gauge.svg"
+      },
+      {
+        "slug": "tool-caliper-gauge-solid",
+        "label": "游标卡尺",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-caliper-gauge-solid.svg"
+      },
+      {
+        "slug": "tool-screwdriver-bit",
+        "label": "精密螺丝刀",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-screwdriver-bit.svg"
+      },
+      {
+        "slug": "tool-screwdriver-bit-solid",
+        "label": "精密螺丝刀",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-screwdriver-bit-solid.svg"
+      },
+      {
+        "slug": "tool-pliers-grip",
+        "label": "尖嘴钳",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-pliers-grip.svg"
+      },
+      {
+        "slug": "tool-pliers-grip-solid",
+        "label": "尖嘴钳",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-pliers-grip-solid.svg"
+      },
+      {
+        "slug": "tool-toolbox-case",
+        "label": "工具箱",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-toolbox-case.svg"
+      },
+      {
+        "slug": "tool-toolbox-case-solid",
+        "label": "工具箱",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-toolbox-case-solid.svg"
+      },
+      {
+        "slug": "tool-compass-divider",
+        "label": "绘图圆规",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-compass-divider.svg"
+      },
+      {
+        "slug": "tool-compass-divider-solid",
+        "label": "绘图圆规",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-compass-divider-solid.svg"
+      },
+      {
+        "slug": "tool-laser-level",
+        "label": "激光水平",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-laser-level.svg"
+      },
+      {
+        "slug": "tool-laser-level-solid",
+        "label": "激光水平",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tools/tool-laser-level-solid.svg"
       }
     ]
   },
@@ -4905,11 +7509,88 @@
         "file": "icons/variants/ui/ui-workspace-grid-solid.svg"
       },
       {
-        "slug": "ui-toggle-checked-solid",
-        "label": "已启用开关",
+        "slug": "ui-command-bar",
+        "label": "命令面板",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-command-bar.svg"
+      },
+      {
+        "slug": "ui-command-bar-solid",
+        "label": "命令面板",
         "style": "solid",
-        "kind": "status",
-        "file": "icons/variants/ui/ui-toggle-checked-solid.svg"
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-command-bar-solid.svg"
+      },
+      {
+        "slug": "ui-floating-dock",
+        "label": "悬浮底座",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-floating-dock.svg"
+      },
+      {
+        "slug": "ui-floating-dock-solid",
+        "label": "悬浮底座",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-floating-dock-solid.svg"
+      },
+      {
+        "slug": "ui-card-stack",
+        "label": "叠层卡片",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-card-stack.svg"
+      },
+      {
+        "slug": "ui-card-stack-solid",
+        "label": "叠层卡片",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-card-stack-solid.svg"
+      },
+      {
+        "slug": "ui-popover-bubble",
+        "label": "气泡浮层",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-popover-bubble.svg"
+      },
+      {
+        "slug": "ui-popover-bubble-solid",
+        "label": "气泡浮层",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-popover-bubble-solid.svg"
+      },
+      {
+        "slug": "ui-accordion-panel",
+        "label": "折叠面板",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-accordion-panel.svg"
+      },
+      {
+        "slug": "ui-accordion-panel-solid",
+        "label": "折叠面板",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-accordion-panel-solid.svg"
+      },
+      {
+        "slug": "ui-segmented-tabs",
+        "label": "分段切换栏",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-segmented-tabs.svg"
+      },
+      {
+        "slug": "ui-segmented-tabs-solid",
+        "label": "分段切换栏",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-segmented-tabs-solid.svg"
       }
     ]
   },
@@ -4989,20 +7670,6 @@
         "file": "icons/variants/users/contact-lines-solid.svg"
       },
       {
-        "slug": "contact-approved",
-        "label": "认证名片",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/users/contact-approved.svg"
-      },
-      {
-        "slug": "contact-approved-solid",
-        "label": "认证名片",
-        "style": "solid",
-        "kind": "status",
-        "file": "icons/variants/users/contact-approved-solid.svg"
-      },
-      {
         "slug": "group-mentoring",
         "label": "一对一辅导",
         "style": "line",
@@ -5029,6 +7696,90 @@
         "style": "line",
         "kind": "plain",
         "file": "icons/variants/users/group-lead.svg"
+      },
+      {
+        "slug": "member-badge-lanyard",
+        "label": "工牌挂绳",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/member-badge-lanyard.svg"
+      },
+      {
+        "slug": "member-badge-lanyard-solid",
+        "label": "工牌挂绳",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/users/member-badge-lanyard-solid.svg"
+      },
+      {
+        "slug": "member-team-circle",
+        "label": "团队成员",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/member-team-circle.svg"
+      },
+      {
+        "slug": "member-team-circle-solid",
+        "label": "团队成员",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/users/member-team-circle-solid.svg"
+      },
+      {
+        "slug": "member-org-tree",
+        "label": "组织架构",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/member-org-tree.svg"
+      },
+      {
+        "slug": "member-org-tree-solid",
+        "label": "组织架构",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/users/member-org-tree-solid.svg"
+      },
+      {
+        "slug": "member-speaker-stage",
+        "label": "主讲人",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/member-speaker-stage.svg"
+      },
+      {
+        "slug": "member-speaker-stage-solid",
+        "label": "主讲人",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/users/member-speaker-stage-solid.svg"
+      },
+      {
+        "slug": "member-crown-admin",
+        "label": "管理员角色",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/member-crown-admin.svg"
+      },
+      {
+        "slug": "member-crown-admin-solid",
+        "label": "管理员角色",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/users/member-crown-admin-solid.svg"
+      },
+      {
+        "slug": "member-guest-pass",
+        "label": "访客通行",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/member-guest-pass.svg"
+      },
+      {
+        "slug": "member-guest-pass-solid",
+        "label": "访客通行",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/users/member-guest-pass-solid.svg"
       }
     ]
   },
@@ -5087,13 +7838,6 @@
         "file": "icons/variants/video/slate-audio.svg"
       },
       {
-        "slug": "slate-approved",
-        "label": "镜头通过",
-        "style": "line",
-        "kind": "status",
-        "file": "icons/variants/video/slate-approved.svg"
-      },
-      {
         "slug": "timeline-in",
         "label": "设置入点",
         "style": "line",
@@ -5134,6 +7878,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/video/video-clip-timeline-solid.svg"
+      },
+      {
+        "slug": "media-cinema-reel",
+        "label": "电影胶片",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/media-cinema-reel.svg"
+      },
+      {
+        "slug": "media-cinema-reel-solid",
+        "label": "电影胶片",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/video/media-cinema-reel-solid.svg"
+      },
+      {
+        "slug": "media-camera-rig",
+        "label": "摄像机",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/media-camera-rig.svg"
+      },
+      {
+        "slug": "media-camera-rig-solid",
+        "label": "摄像机",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/video/media-camera-rig-solid.svg"
+      },
+      {
+        "slug": "media-subtitle-track",
+        "label": "多轨剪辑",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/media-subtitle-track.svg"
+      },
+      {
+        "slug": "media-subtitle-track-solid",
+        "label": "多轨剪辑",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/video/media-subtitle-track-solid.svg"
+      },
+      {
+        "slug": "media-pip-window",
+        "label": "画中画",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/media-pip-window.svg"
+      },
+      {
+        "slug": "media-pip-window-solid",
+        "label": "画中画",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/video/media-pip-window-solid.svg"
+      },
+      {
+        "slug": "media-equalizer-wave",
+        "label": "声波音轨",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/media-equalizer-wave.svg"
+      },
+      {
+        "slug": "media-equalizer-wave-solid",
+        "label": "声波音轨",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/video/media-equalizer-wave-solid.svg"
+      },
+      {
+        "slug": "media-live-studio",
+        "label": "直播演播",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/media-live-studio.svg"
+      },
+      {
+        "slug": "media-live-studio-solid",
+        "label": "直播演播",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/video/media-live-studio-solid.svg"
       }
     ]
   },
@@ -5239,6 +8067,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/weather/weather-clearing-sun-solid.svg"
+      },
+      {
+        "slug": "sky-rainbow-arch",
+        "label": "雨后彩虹",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-rainbow-arch.svg"
+      },
+      {
+        "slug": "sky-rainbow-arch-solid",
+        "label": "雨后彩虹",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-rainbow-arch-solid.svg"
+      },
+      {
+        "slug": "sky-snowflake-crystal",
+        "label": "六角雪花",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-snowflake-crystal.svg"
+      },
+      {
+        "slug": "sky-snowflake-crystal-solid",
+        "label": "六角雪花",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-snowflake-crystal-solid.svg"
+      },
+      {
+        "slug": "sky-wind-gust",
+        "label": "阵风气流",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-wind-gust.svg"
+      },
+      {
+        "slug": "sky-wind-gust-solid",
+        "label": "阵风气流",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-wind-gust-solid.svg"
+      },
+      {
+        "slug": "sky-tornado-funnel",
+        "label": "龙卷风",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-tornado-funnel.svg"
+      },
+      {
+        "slug": "sky-tornado-funnel-solid",
+        "label": "龙卷风",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-tornado-funnel-solid.svg"
+      },
+      {
+        "slug": "sky-thermo-scale",
+        "label": "温度刻度",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-thermo-scale.svg"
+      },
+      {
+        "slug": "sky-thermo-scale-solid",
+        "label": "温度刻度",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-thermo-scale-solid.svg"
+      },
+      {
+        "slug": "sky-umbrella-rain",
+        "label": "防雨折伞",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-umbrella-rain.svg"
+      },
+      {
+        "slug": "sky-umbrella-rain-solid",
+        "label": "防雨折伞",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/weather/sky-umbrella-rain-solid.svg"
       }
     ]
   },
@@ -5559,29 +8471,113 @@
         "slug": "grid-csv-export",
         "label": "导出表格 CSV",
         "style": "line",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/tables/grid-csv-export.svg"
       },
       {
         "slug": "grid-csv-export-solid",
         "label": "导出表格 CSV",
         "style": "solid",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/tables/grid-csv-export-solid.svg"
       },
       {
         "slug": "grid-csv-import",
         "label": "导入表格 CSV",
         "style": "line",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/tables/grid-csv-import.svg"
       },
       {
         "slug": "grid-csv-import-solid",
         "label": "导入表格 CSV",
         "style": "solid",
-        "kind": "status",
+        "kind": "plain",
         "file": "icons/variants/tables/grid-csv-import-solid.svg"
+      },
+      {
+        "slug": "table-schema-cards",
+        "label": "数据表结构",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-schema-cards.svg"
+      },
+      {
+        "slug": "table-schema-cards-solid",
+        "label": "数据表结构",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-schema-cards-solid.svg"
+      },
+      {
+        "slug": "table-formula-fx",
+        "label": "公式函数",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-formula-fx.svg"
+      },
+      {
+        "slug": "table-formula-fx-solid",
+        "label": "公式函数",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-formula-fx-solid.svg"
+      },
+      {
+        "slug": "table-chart-sheet",
+        "label": "图表工作表",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-chart-sheet.svg"
+      },
+      {
+        "slug": "table-chart-sheet-solid",
+        "label": "图表工作表",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-chart-sheet-solid.svg"
+      },
+      {
+        "slug": "table-crosstab-grid",
+        "label": "交叉矩阵",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-crosstab-grid.svg"
+      },
+      {
+        "slug": "table-crosstab-grid-solid",
+        "label": "交叉矩阵",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-crosstab-grid-solid.svg"
+      },
+      {
+        "slug": "table-column-pin",
+        "label": "固定视窗",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-column-pin.svg"
+      },
+      {
+        "slug": "table-column-pin-solid",
+        "label": "固定视窗",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-column-pin-solid.svg"
+      },
+      {
+        "slug": "table-card-gallery",
+        "label": "卡片视图",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-card-gallery.svg"
+      },
+      {
+        "slug": "table-card-gallery-solid",
+        "label": "卡片视图",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/table-card-gallery-solid.svg"
       }
     ]
   },
@@ -5813,6 +8809,90 @@
         "style": "solid",
         "kind": "plain",
         "file": "icons/variants/accessibility/access-reading-guide-solid.svg"
+      },
+      {
+        "slug": "a11y-voice-command",
+        "label": "语音控制",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-voice-command.svg"
+      },
+      {
+        "slug": "a11y-voice-command-solid",
+        "label": "语音控制",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-voice-command-solid.svg"
+      },
+      {
+        "slug": "a11y-braille-cells",
+        "label": "盲文点阵",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-braille-cells.svg"
+      },
+      {
+        "slug": "a11y-braille-cells-solid",
+        "label": "盲文点阵",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-braille-cells-solid.svg"
+      },
+      {
+        "slug": "a11y-color-filter",
+        "label": "色彩滤镜",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-color-filter.svg"
+      },
+      {
+        "slug": "a11y-color-filter-solid",
+        "label": "色彩滤镜",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-color-filter-solid.svg"
+      },
+      {
+        "slug": "a11y-dyslexia-ruler",
+        "label": "聚光阅读尺",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-dyslexia-ruler.svg"
+      },
+      {
+        "slug": "a11y-dyslexia-ruler-solid",
+        "label": "聚光阅读尺",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-dyslexia-ruler-solid.svg"
+      },
+      {
+        "slug": "a11y-mono-audio",
+        "label": "单声道平衡",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-mono-audio.svg"
+      },
+      {
+        "slug": "a11y-mono-audio-solid",
+        "label": "单声道平衡",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-mono-audio-solid.svg"
+      },
+      {
+        "slug": "a11y-switch-access",
+        "label": "单键切换",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-switch-access.svg"
+      },
+      {
+        "slug": "a11y-switch-access-solid",
+        "label": "单键切换",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/a11y-switch-access-solid.svg"
       }
     ]
   }
