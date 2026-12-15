@@ -1,0 +1,25 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+process.chdir(fileURLToPath(new URL('../',import.meta.url)));
+const rows=JSON.parse(fs.readFileSync('data/rounded-picks.json','utf8'));
+const put=(n,x)=>fs.writeFileSync(n,x+'\n');
+assert.equal(rows.length,24);
+assert.equal(new Set(rows.map(x=>x.id)).size,24);
+fs.mkdirSync('icons/rounded',{recursive:true});
+fs.mkdirSync('dist',{recursive:true});
+const icons={};
+const index=rows.map(({id,svg,...meta})=>{
+ assert.match(id,/^[a-z]+-(line|solid)$/);
+ assert.ok(svg.startsWith('<svg ')&&svg.endsWith('</svg>'));
+ assert.ok(!/<(?:script|foreignObject|image|a|use|style|iframe|animate|set)\b|\bon[a-z]+\s*=|\bhref\s*=/i.test(svg));
+ const file='icons/rounded/'+id+'.svg';put(file,svg);icons[id]=svg;
+ return {id,file,...meta};
+});
+const api=JSON.stringify(icons);
+put('dist/rounded.js','export const icons=Object.freeze('+api+');\nexport const getIcon=id=>Object.hasOwn(icons,id)?icons[id]:undefined;\nexport default icons;');
+put('dist/rounded.cjs','const icons=Object.freeze('+api+');\nconst getIcon=id=>Object.hasOwn(icons,id)?icons[id]:undefined;\nmodule.exports={icons,getIcon,default:icons};');
+const types='export declare const icons: Readonly<Partial<Record<string,string>>>;\nexport declare function getIcon(id:string): string|undefined;\nexport default icons;';
+for(const suffix of ['ts','cts'])put('dist/rounded.d.'+suffix,types);
+put('rounded-index.json',JSON.stringify(index,null,2));
+console.log('24 hand-drawn rounded SVGs built.');

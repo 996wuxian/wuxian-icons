@@ -1,0 +1,11 @@
+* text=auto
+*.mjs text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.tpl text eol=lf
+*.svg text eol=lf
+*.ico binary
+LICENSE text eol=lf
+LICENSE-TABLER text eol=lf
+*.md text eol=lf
