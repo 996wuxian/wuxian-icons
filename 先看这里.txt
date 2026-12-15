@@ -1,0 +1,11 @@
+wuxian icons / 形库 2.5.6
+
+双击「打开图标库.html」即可离线浏览。页眉及浏览器标签使用新版 WI 标志：白色 W 代表 Wuxian，浅紫色 I 代表 Icons。图库和浏览交互不变。
+
+品牌素材/
+  wuxian-icons-logo.svg    横版 WI + 品牌名
+  wuxian-icons-mark.svg    方形 WI 标志
+  favicon.ico              16 / 24 / 32 / 48 / 64 / 128 / 256 px
+
+现有独立 SVG 和 npm 导入路径未变。
+安装：npm install ./wuxian-outline-icons-2.5.6.tgz

@@ -1,0 +1,170 @@
+[
+ {
+  "id": "loader",
+  "zh": "转圈加载",
+  "description": "八段短线逐级明亮，适合按钮或列表的加载占位。",
+  "body": "<g class=\"wxm-loader-spin\"><path d=\"M12 2.2v4\"/><path d=\"m18.93 5.07-2.83 2.83\" opacity=\".22\"/><path d=\"M21.8 12h-4\" opacity=\".3\"/><path d=\"m18.93 18.93-2.83-2.83\" opacity=\".4\"/><path d=\"M12 21.8v-4\" opacity=\".5\"/><path d=\"m5.07 18.93 2.83-2.83\" opacity=\".62\"/><path d=\"M2.2 12h4\" opacity=\".75\"/><path d=\"m5.07 5.07 2.83 2.83\" opacity=\".87\"/></g>",
+  "css": ".wxm-loader-spin{transform-box:view-box;transform-origin:12px 12px;animation:wxm-loader-spin .96s steps(8,end) infinite;}@keyframes wxm-loader-spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}"
+ },
+ {
+  "id": "refresh",
+  "zh": "刷新数据",
+  "description": "刷新箭头先轻退再旋转一周，适合下拉刷新或重新获取数据。",
+  "body": "<path class=\"wxm-refresh-turn\" d=\"M19.4 9.2a8 8 0 1 0 .2 5.2M19.4 4.2v5h-5\"/>",
+  "css": ".wxm-refresh-turn{transform-box:view-box;transform-origin:12px 12px;animation:wxm-refresh-turn 1.8s ease-in-out infinite;}@keyframes wxm-refresh-turn{0%,10%{transform:rotate(0deg)}22%{transform:rotate(-20deg)}72%{transform:rotate(366deg)}84%,100%{transform:rotate(360deg)}}"
+ },
+ {
+  "id": "sync",
+  "zh": "双向同步",
+  "description": "两支箭头交错来回，表示本地与云端正在交换数据。",
+  "body": "<path class=\"wxm-sync-send\" d=\"M4.5 8h15L15 3.5\"/><path class=\"wxm-sync-receive\" d=\"M19.5 16h-15l4.5 4.5\"/>",
+  "css": ".wxm-sync-send{animation:wxm-sync-send 1.65s ease-in-out infinite;}@keyframes wxm-sync-send{0%,100%{transform:translateX(0);opacity:1}26%{transform:translateX(1.8px);opacity:1}52%{transform:translateX(-1.6px);opacity:.4}}.wxm-sync-receive{animation:wxm-sync-receive 1.65s ease-in-out infinite;}@keyframes wxm-sync-receive{0%,100%{transform:translateX(0);opacity:1}48%{transform:translateX(-1.8px);opacity:1}76%{transform:translateX(1.6px);opacity:.4}}"
+ },
+ {
+  "id": "bell",
+  "zh": "新消息提醒",
+  "description": "铃身小幅左右摆动，铃舌稍后跟上，适合未读通知。",
+  "body": "<g class=\"wxm-bell-sway\"><path d=\"M12 2v1.7M5.7 10a6.3 6.3 0 0 1 12.6 0c0 3.2 2.1 4.4 2.1 6.2 0 1.3-.9 1.8-2.5 1.8H6.1c-1.6 0-2.5-.5-2.5-1.8 0-1.8 2.1-3 2.1-6.2Z\"/><path class=\"wxm-bell-clapper\" d=\"M9.7 20.3Q12 23 14.3 20.3\"/></g>",
+  "css": ".wxm-bell-sway{transform-box:view-box;transform-origin:12px 4px;animation:wxm-bell-sway 2.8s ease-in-out infinite;}@keyframes wxm-bell-sway{0%,32%,100%{transform:rotate(0deg)}5%{transform:rotate(-12deg)}11%{transform:rotate(11deg)}17%{transform:rotate(-8deg)}22%{transform:rotate(6deg)}27%{transform:rotate(-3deg)}}.wxm-bell-clapper{transform-box:view-box;transform-origin:12px 17px;animation:wxm-bell-clapper 2.8s ease-in-out infinite;}@keyframes wxm-bell-clapper{0%,36%,100%{transform:rotate(0deg)}8%{transform:rotate(16deg)}14%{transform:rotate(-14deg)}20%{transform:rotate(10deg)}26%{transform:rotate(-7deg)}}"
+ },
+ {
+  "id": "downloading",
+  "zh": "下载中",
+  "description": "箭头下落到接收槽，适合文件下载或离线保存。",
+  "body": "<path class=\"wxm-downloading-arrow\" d=\"M12 3.5v11.8m-4.8-4.8 4.8 4.8 4.8-4.8\"/><path class=\"wxm-downloading-tray\" d=\"M3 15.5v1.8q0 3.2 3.2 3.2h11.6q3.2 0 3.2-3.2v-1.8\"/>",
+  "css": ".wxm-downloading-arrow{animation:wxm-downloading-arrow 1.55s ease-in-out infinite;}@keyframes wxm-downloading-arrow{0%,90%,100%{transform:translateY(0);opacity:1}20%{transform:translateY(-1.4px);opacity:.65}52%{transform:translateY(2.2px);opacity:1}70%{transform:translateY(-.4px)}}.wxm-downloading-tray{animation:wxm-downloading-tray 1.55s ease-in-out infinite;}@keyframes wxm-downloading-tray{0%,42%,80%,100%{transform:translateY(0)}57%{transform:translateY(.8px)}}"
+ },
+ {
+  "id": "uploading",
+  "zh": "上传中",
+  "description": "箭头从托盘向上送出，适合上传附件或备份。",
+  "body": "<path class=\"wxm-uploading-arrow\" d=\"M12 15.5V4.3M7.2 9.1 12 4.3l4.8 4.8\"/><path class=\"wxm-uploading-tray\" d=\"M3 15.5v1.8q0 3.2 3.2 3.2h11.6q3.2 0 3.2-3.2v-1.8\"/>",
+  "css": ".wxm-uploading-arrow{animation:wxm-uploading-arrow 1.55s ease-in-out infinite;}@keyframes wxm-uploading-arrow{0%,90%,100%{transform:translateY(0);opacity:1}22%{transform:translateY(1.6px)}55%{transform:translateY(-2px);opacity:1}73%{transform:translateY(-1.6px);opacity:.5}}.wxm-uploading-tray{animation:wxm-uploading-tray 1.55s ease-in-out infinite;}@keyframes wxm-uploading-tray{0%,12%,56%,100%{transform:translateY(0)}25%{transform:translateY(.8px)}}"
+ },
+ {
+  "id": "live-dot",
+  "zh": "正在直播",
+  "description": "中心亮点向外发出两圈波纹，适合直播和实时状态。",
+  "body": "<circle cx=\"12\" cy=\"12\" r=\"2.7\" fill=\"currentColor\" stroke=\"none\"/><circle class=\"wxm-live-dot-near\" cx=\"12\" cy=\"12\" r=\"6.2\"/><circle class=\"wxm-live-dot-far\" cx=\"12\" cy=\"12\" r=\"9.8\" opacity=\".45\"/>",
+  "css": ".wxm-live-dot-near{transform-box:view-box;transform-origin:12px 12px;animation:wxm-live-dot-near 1.8s ease-out infinite;}@keyframes wxm-live-dot-near{0%{transform:scale(.54);opacity:0}18%{opacity:1}72%,100%{transform:scale(1.33);opacity:0}}.wxm-live-dot-far{transform-box:view-box;transform-origin:12px 12px;animation:wxm-live-dot-far 1.8s ease-out infinite;}@keyframes wxm-live-dot-far{0%,20%{transform:scale(.46);opacity:0}45%{opacity:.7}100%{transform:scale(1.05);opacity:0}}"
+ },
+ {
+  "id": "checking",
+  "zh": "安全验证",
+  "description": "扫描线在盾牌内往返，表示正在核验身份或检查风险。",
+  "body": "<path d=\"M12 2c2.7 1.9 5.3 2.8 8 3.5v5.2q0 6.6-8 11.3-8-4.7-8-11.3V5.5C6.7 4.8 9.3 3.9 12 2Z\"/><path class=\"wxm-checking-scan\" d=\"M7.5 11.6h9\"/>",
+  "css": ".wxm-checking-scan{transform-box:view-box;transform-origin:12px 11.6px;animation:wxm-checking-scan 1.8s ease-in-out infinite;}@keyframes wxm-checking-scan{0%,100%{transform:translateY(-4px) scaleX(.8);opacity:.5}25%,75%{transform:translateY(0) scaleX(1.12);opacity:1}50%{transform:translateY(4px) scaleX(.66);opacity:.5}}"
+ },
+ {
+  "id": "check-success",
+  "zh": "验证成功",
+  "description": "勾号轻弹后停留，适合提交成功、验证通过。",
+  "body": "<circle class=\"wxm-check-success-ring\" cx=\"12\" cy=\"12\" r=\"9.2\"/><path class=\"wxm-check-success-tick\" d=\"m7.6 12.4 3 3 5.9-6.4\"/>",
+  "css": ".wxm-check-success-ring{transform-box:view-box;transform-origin:12px 12px;animation:wxm-check-success-ring 2.65s ease-in-out infinite;}@keyframes wxm-check-success-ring{0%,38%,100%{transform:scale(1)}10%{transform:scale(.96)}23%{transform:scale(1.05)}}.wxm-check-success-tick{transform-box:view-box;transform-origin:12px 12px;animation:wxm-check-success-tick 2.65s ease-out infinite;}@keyframes wxm-check-success-tick{0%,100%{transform:scale(.64);opacity:0}5%{transform:scale(.6);opacity:0}18%{transform:scale(1.2);opacity:1}28%,85%{transform:scale(1);opacity:1}}"
+ },
+ {
+  "id": "error-nudge",
+  "zh": "输入有误",
+  "description": "警示符号轻轻左右摇动，适合表单校验或操作失败。",
+  "body": "<g class=\"wxm-error-nudge-shake\"><path d=\"M10.2 4.4q1.8-3.1 3.6 0l7.1 12.7q1.8 3.1-1.8 3.1H4.9q-3.6 0-1.8-3.1Z\"/><path d=\"M12 9v4.3M12 16.6v.1\"/></g>",
+  "css": ".wxm-error-nudge-shake{animation:wxm-error-nudge-shake 2.7s ease-in-out infinite;}@keyframes wxm-error-nudge-shake{0%,26%,100%{transform:translateX(0)}4%{transform:translateX(-1.25px)}9%{transform:translateX(1.25px)}14%{transform:translateX(-.9px)}19%{transform:translateX(.65px)}}"
+ },
+ {
+  "id": "retry",
+  "zh": "重试任务",
+  "description": "回转箭头短暂蓄力后重启，中间的播放键保持不动。",
+  "body": "<path class=\"wxm-retry-restart\" d=\"M3.5 9a9 9 0 1 1-.1 5.8M3.5 4.2V9h4.8\"/><path d=\"M10.5 8.8v6.4l5-3.2Z\"/>",
+  "css": ".wxm-retry-restart{transform-box:view-box;transform-origin:12px 12px;animation:wxm-retry-restart 2.4s ease-in-out infinite;}@keyframes wxm-retry-restart{0%,12%,100%{transform:rotate(0deg)}22%{transform:rotate(18deg)}45%{transform:rotate(-37deg)}58%{transform:rotate(7deg)}69%{transform:rotate(0deg)}}"
+ },
+ {
+  "id": "connecting",
+  "zh": "正在连接",
+  "description": "无线信号由内到外依次亮起，适合网络重连或设备配对。",
+  "body": "<path class=\"wxm-connecting-outer\" d=\"M2 8.4a15.6 15.6 0 0 1 20 0\"/><path class=\"wxm-connecting-mid\" d=\"M5 12a10.9 10.9 0 0 1 14 0\"/><path class=\"wxm-connecting-inner\" d=\"M8.3 15.5a5.8 5.8 0 0 1 7.4 0\"/><circle cx=\"12\" cy=\"19.4\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>",
+  "css": ".wxm-connecting-inner{animation:wxm-connecting-inner 1.8s ease-in-out infinite;}@keyframes wxm-connecting-inner{0%,100%{opacity:.24}18%,73%{opacity:1}}.wxm-connecting-mid{animation:wxm-connecting-mid 1.8s ease-in-out infinite;}@keyframes wxm-connecting-mid{0%,15%,100%{opacity:.24}34%,73%{opacity:1}}.wxm-connecting-outer{animation:wxm-connecting-outer 1.8s ease-in-out infinite;}@keyframes wxm-connecting-outer{0%,31%,100%{opacity:.24}52%,73%{opacity:1}}"
+ },
+ {
+  "id": "search-focus",
+  "zh": "搜索聚焦",
+  "description": "放大镜轻扫并收回，用于搜索入口。",
+  "body": "<g class=\"wxm-search-focus-lens\"><circle cx=\"10.5\" cy=\"10.5\" r=\"5.7\"/><path d=\"m15 15 4.5 4.5\"/></g><path class=\"wxm-search-focus-spark\" d=\"M18 4v4m-2-2h4\"/>",
+  "css": ".wxm-search-focus-lens{transform-origin:12px 12px;animation:wxm-search-focus-scan 2.8s ease-in-out infinite}.wxm-search-focus-spark{animation:wxm-search-focus-glint 2.8s ease-in-out infinite}@keyframes wxm-search-focus-scan{0%,55%,100%{transform:translate(0,0)}18%{transform:translate(-1px,1px)}35%{transform:translate(1px,-.7px)}}@keyframes wxm-search-focus-glint{0%,52%,100%{opacity:.22}24%{opacity:1}}"
+ },
+ {
+  "id": "favorite-pop",
+  "zh": "收藏弹跳",
+  "description": "点亮收藏或点赞后的轻微弹跳。",
+  "body": "<path class=\"wxm-favorite-pop-heart\" d=\"M12 20 5 13a4.6 4.6 0 0 1 6.5-6.5l.5.5.5-.5A4.6 4.6 0 0 1 19 13z\"/>",
+  "css": ".wxm-favorite-pop-heart{transform-origin:12px 12px;animation:wxm-favorite-pop 2.7s ease-in-out infinite}@keyframes wxm-favorite-pop{0%,44%,100%{transform:scale(1)}14%{transform:scale(1.13)}25%{transform:scale(.95)}34%{transform:scale(1.03)}}"
+ },
+ {
+  "id": "folder-peek",
+  "zh": "文件夹展开",
+  "description": "封面轻轻下移，露出里面的文档。",
+  "body": "<path d=\"M3 7V6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v1.5\"/><path class=\"wxm-folder-peek-sheet\" d=\"M8 10V6.5h7l2 2v1.5\"/><path class=\"wxm-folder-peek-flap\" d=\"M5 9h15a1 1 0 0 1 1 1.2l-1.4 7.2A2 2 0 0 1 17.7 19H5.2a2 2 0 0 1-2-2l-.1-6.2A1.8 1.8 0 0 1 5 9Z\"/>",
+  "css": ".wxm-folder-peek-sheet{animation:wxm-folder-peek-paper 3.1s ease-in-out infinite}.wxm-folder-peek-flap{animation:wxm-folder-peek-cover 3.1s ease-in-out infinite}@keyframes wxm-folder-peek-paper{0%,60%,100%{transform:translateY(1.8px);opacity:0}22%,41%{transform:translateY(0);opacity:1}}@keyframes wxm-folder-peek-cover{0%,62%,100%{transform:translateY(0)}22%,41%{transform:translateY(1.2px)}}"
+ },
+ {
+  "id": "eye-blink",
+  "zh": "眨眼预览",
+  "description": "在预览入口轻轻眨眼。",
+  "body": "<g class=\"wxm-eye-blink-eye\"><path d=\"M2.5 12C7.5 5 16.5 5 21.5 12c-5 7-14 7-19 0Z\"/><circle cx=\"12\" cy=\"12\" r=\"2.9\"/></g>",
+  "css": ".wxm-eye-blink-eye{transform-origin:12px 12px;animation:wxm-eye-blink 4.2s ease-in-out infinite}@keyframes wxm-eye-blink{0%,44%,56%,100%{transform:scaleY(1)}49%,51%{transform:scaleY(.16)}}"
+ },
+ {
+  "id": "play-pulse",
+  "zh": "播放脉冲",
+  "description": "播放按钮的外圈短暂扩散。",
+  "body": "<circle cx=\"12\" cy=\"12\" r=\"7.2\"/><path d=\"m10 9 5 3-5 3z\"/><circle class=\"wxm-play-pulse-ring\" cx=\"12\" cy=\"12\" r=\"7.8\"/>",
+  "css": ".wxm-play-pulse-ring{transform-origin:12px 12px;animation:wxm-play-pulse 2.8s cubic-bezier(.25,.64,.35,1) infinite}@keyframes wxm-play-pulse{0%{transform:scale(1);opacity:.72}49%,100%{transform:scale(1.24);opacity:0}}"
+ },
+ {
+  "id": "trash-flip",
+  "zh": "垃圾桶开盖",
+  "description": "删除前提示垃圾桶与可移除操作。",
+  "body": "<path d=\"m6 9 .9 11h10.2L18 9m-8 3v5m4-5v5\"/><path class=\"wxm-trash-flip-lid\" d=\"M4.5 7h15m-11 0V5h7v2\"/>",
+  "css": ".wxm-trash-flip-lid{transform-origin:5px 7px;animation:wxm-trash-flip 2.8s ease-in-out infinite}@keyframes wxm-trash-flip{0%,49%,100%{transform:rotate(0)}16%,28%{transform:rotate(-13deg)}38%{transform:rotate(3deg)}}"
+ },
+ {
+  "id": "cart-drop",
+  "zh": "加入购物车",
+  "description": "小包裹落进车篮，车篮轻压一下。",
+  "body": "<g class=\"wxm-cart-drop-cart\"><path d=\"M3 6h2.7L8 16h10l2-6H7\"/><circle cx=\"9\" cy=\"19.5\" r=\"1\"/><circle cx=\"17\" cy=\"19.5\" r=\"1\"/></g><path class=\"wxm-cart-drop-box\" d=\"M10.5 3h4v3.6h-4z\"/>",
+  "css": ".wxm-cart-drop-box{animation:wxm-cart-drop 2.7s ease-in infinite}.wxm-cart-drop-cart{transform-origin:13px 20px;animation:wxm-cart-drop-bounce 2.7s ease-out infinite}@keyframes wxm-cart-drop{0%,8%{transform:translateY(0);opacity:1}30%{transform:translateY(8px);opacity:1}34%,78%{transform:translateY(8px);opacity:0}92%,100%{transform:translateY(0);opacity:1}}@keyframes wxm-cart-drop-bounce{0%,28%,58%,100%{transform:translateY(0)}36%{transform:translateY(.8px)}46%{transform:translateY(-.4px)}}"
+ },
+ {
+  "id": "pencil-write",
+  "zh": "铅笔书写",
+  "description": "笔尖移动，短横线逐渐出现。",
+  "body": "<path class=\"wxm-pencil-write-mark\" d=\"M4 20h14\"/><path class=\"wxm-pencil-write-pencil\" d=\"M6 14 15.5 4.5a1.5 1.5 0 0 1 2 0l2 2a1.5 1.5 0 0 1 0 2L10 18H6zM14 6l4 4\"/>",
+  "css": ".wxm-pencil-write-mark{stroke-dasharray:14;animation:wxm-pencil-write-draw 3s ease-in-out infinite}.wxm-pencil-write-pencil{animation:wxm-pencil-write-shift 3s ease-in-out infinite}@keyframes wxm-pencil-write-draw{0%,10%{stroke-dashoffset:14}43%,82%{stroke-dashoffset:0}100%{stroke-dashoffset:14}}@keyframes wxm-pencil-write-shift{0%,10%,100%{transform:translate(-1px,0)}43%,82%{transform:translate(1px,0)}}"
+ },
+ {
+  "id": "pin-hop",
+  "zh": "定位落针",
+  "description": "位置图标轻落，地面线给出落点反馈。",
+  "body": "<g class=\"wxm-pin-hop-pin\"><path d=\"M18.5 9.5c0 4-6.5 9-6.5 9s-6.5-5-6.5-9a6.5 6.5 0 1 1 13 0Z\"/><circle cx=\"12\" cy=\"9.6\" r=\"2.15\"/></g><path class=\"wxm-pin-hop-base\" d=\"M8 21h8\"/>",
+  "css": ".wxm-pin-hop-pin{animation:wxm-pin-hop 2.8s ease-in-out infinite}.wxm-pin-hop-base{transform-origin:12px 21px;animation:wxm-pin-hop-impact 2.8s ease-in-out infinite}@keyframes wxm-pin-hop{0%,65%,100%{transform:translateY(0)}18%{transform:translateY(-2px)}33%{transform:translateY(.8px)}45%{transform:translateY(-.7px)}}@keyframes wxm-pin-hop-impact{0%,20%,63%,100%{transform:scaleX(.7);opacity:.45}36%{transform:scaleX(1.22);opacity:1}}"
+ },
+ {
+  "id": "plane-send",
+  "zh": "纸飞机发出",
+  "description": "纸飞机短距滑出，虚线表示发送方向。",
+  "body": "<path class=\"wxm-plane-send-trail\" d=\"m3 19 1.5-1.5m0-3L2.5 16\"/><path class=\"wxm-plane-send-plane\" d=\"m5 10 14-5-5 14-2.5-6.5L5 10Zm6.5 2.5 4-4\"/>",
+  "css": ".wxm-plane-send-plane{animation:wxm-plane-send-go 2.9s ease-in-out infinite}.wxm-plane-send-trail{animation:wxm-plane-send-trace 2.9s ease-in-out infinite}@keyframes wxm-plane-send-go{0%,65%,100%{transform:translate(0,0)}29%{transform:translate(2px,-2px)}}@keyframes wxm-plane-send-trace{0%,59%,100%{opacity:.28}21%,40%{opacity:1}}"
+ },
+ {
+  "id": "expand-corners",
+  "zh": "展开视图",
+  "description": "四角向外舒张，表示放大画布。",
+  "body": "<path class=\"wxm-expand-corners-b\" d=\"M9 5H5v4\"/><path class=\"wxm-expand-corners-c\" d=\"M15 5h4v4\"/><path class=\"wxm-expand-corners-d\" d=\"M19 15v4h-4\"/><path class=\"wxm-expand-corners-e\" d=\"M9 19H5v-4\"/>",
+  "css": ".wxm-expand-corners-b{animation:wxm-ex-nw 2.65s ease-in-out infinite}.wxm-expand-corners-c{animation:wxm-ex-ne 2.65s ease-in-out infinite}.wxm-expand-corners-d{animation:wxm-ex-se 2.65s ease-in-out infinite}.wxm-expand-corners-e{animation:wxm-ex-sw 2.65s ease-in-out infinite}@keyframes wxm-ex-nw{0%,62%,100%{transform:translate(0,0)}27%{transform:translate(-1.6px,-1.6px)}}@keyframes wxm-ex-ne{0%,62%,100%{transform:translate(0,0)}27%{transform:translate(1.6px,-1.6px)}}@keyframes wxm-ex-se{0%,62%,100%{transform:translate(0,0)}27%{transform:translate(1.6px,1.6px)}}@keyframes wxm-ex-sw{0%,62%,100%{transform:translate(0,0)}27%{transform:translate(-1.6px,1.6px)}}"
+ },
+ {
+  "id": "copy-stack",
+  "zh": "复制叠页",
+  "description": "上层纸张轻移，提示复制完成。",
+  "body": "<path d=\"M8 15H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v2\"/><rect class=\"wxm-copy-stack-sheet\" x=\"8\" y=\"8\" width=\"11\" height=\"11\" rx=\"2\"/>",
+  "css": ".wxm-copy-stack-sheet{animation:wxm-copy-stack 2.7s ease-in-out infinite}@keyframes wxm-copy-stack{0%,67%,100%{transform:translate(0,0)}26%,47%{transform:translate(1.5px,1.5px)}}"
+ }
+]

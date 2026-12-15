@@ -1,0 +1,5819 @@
+[
+  {
+    "id": "arrows",
+    "en": "Arrows",
+    "zh": "箭头方向",
+    "items": [
+      {
+        "slug": "ribbon-arrow-right",
+        "label": "向右宽箭头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/ribbon-arrow-right.svg"
+      },
+      {
+        "slug": "ribbon-arrow-right-solid",
+        "label": "向右宽箭头",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/ribbon-arrow-right-solid.svg"
+      },
+      {
+        "slug": "ribbon-arrow-down",
+        "label": "向下宽箭头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/ribbon-arrow-down.svg"
+      },
+      {
+        "slug": "ribbon-arrow-down-solid",
+        "label": "向下宽箭头",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/ribbon-arrow-down-solid.svg"
+      },
+      {
+        "slug": "ribbon-arrow-left",
+        "label": "向左宽箭头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/ribbon-arrow-left.svg"
+      },
+      {
+        "slug": "ribbon-arrow-left-solid",
+        "label": "向左宽箭头",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/ribbon-arrow-left-solid.svg"
+      },
+      {
+        "slug": "ribbon-arrow-up",
+        "label": "向上宽箭头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/ribbon-arrow-up.svg"
+      },
+      {
+        "slug": "ribbon-arrow-up-solid",
+        "label": "向上宽箭头",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/ribbon-arrow-up-solid.svg"
+      },
+      {
+        "slug": "double-fold-right",
+        "label": "向右连续翻页",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/double-fold-right.svg"
+      },
+      {
+        "slug": "double-fold-down",
+        "label": "向下连续翻页",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/double-fold-down.svg"
+      },
+      {
+        "slug": "double-fold-left",
+        "label": "向左连续翻页",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/double-fold-left.svg"
+      },
+      {
+        "slug": "double-fold-up",
+        "label": "向上连续翻页",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/double-fold-up.svg"
+      },
+      {
+        "slug": "waypoint-arrow-right",
+        "label": "向右从起点出发",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/waypoint-arrow-right.svg"
+      },
+      {
+        "slug": "waypoint-arrow-down",
+        "label": "向下从起点出发",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/waypoint-arrow-down.svg"
+      },
+      {
+        "slug": "waypoint-arrow-left",
+        "label": "向左从起点出发",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/waypoint-arrow-left.svg"
+      },
+      {
+        "slug": "waypoint-arrow-up",
+        "label": "向上从起点出发",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows/waypoint-arrow-up.svg"
+      },
+      {
+        "slug": "arrow-corner-soft-solid",
+        "label": "圆角左转",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-corner-soft-solid.svg"
+      },
+      {
+        "slug": "arrow-pointer-lift-solid",
+        "label": "抬升方向",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-pointer-lift-solid.svg"
+      },
+      {
+        "slug": "arrow-split-pill-solid",
+        "label": "分叉方向",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows/arrow-split-pill-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "arrows-action",
+    "en": "Arrows Action",
+    "zh": "动作箭头",
+    "items": [
+      {
+        "slug": "return-curve-left",
+        "label": "撤销操作",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/return-curve-left.svg"
+      },
+      {
+        "slug": "return-curve-right",
+        "label": "重做操作",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/return-curve-right.svg"
+      },
+      {
+        "slug": "u-bend-left",
+        "label": "向左掉头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/u-bend-left.svg"
+      },
+      {
+        "slug": "u-bend-right",
+        "label": "向右掉头",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/u-bend-right.svg"
+      },
+      {
+        "slug": "pull-apart",
+        "label": "拆分路径",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/pull-apart.svg"
+      },
+      {
+        "slug": "join-streams",
+        "label": "合并路径",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/join-streams.svg"
+      },
+      {
+        "slug": "tray-receive",
+        "label": "下载到本地",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/tray-receive.svg"
+      },
+      {
+        "slug": "tray-release",
+        "label": "从本地上传",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/tray-release.svg"
+      },
+      {
+        "slug": "swap-lanes",
+        "label": "双向交换",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/swap-lanes.svg"
+      },
+      {
+        "slug": "shuffle-lanes",
+        "label": "随机换序",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/shuffle-lanes.svg"
+      },
+      {
+        "slug": "unfold-corners",
+        "label": "对角展开",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/unfold-corners.svg"
+      },
+      {
+        "slug": "fold-corners",
+        "label": "对角收拢",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/fold-corners.svg"
+      },
+      {
+        "slug": "move-into-tray-solid",
+        "label": "移入托盘",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/move-into-tray-solid.svg"
+      },
+      {
+        "slug": "raise-from-pocket-solid",
+        "label": "移出面板",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/arrows-action/raise-from-pocket-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "astronomy",
+    "en": "Astronomy",
+    "zh": "天文星空",
+    "items": [
+      {
+        "slug": "sun-corona",
+        "label": "太阳日冕",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/sun-corona.svg"
+      },
+      {
+        "slug": "solar-eclipse",
+        "label": "日环食",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/solar-eclipse.svg"
+      },
+      {
+        "slug": "solar-eclipse-solid",
+        "label": "日环食",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/solar-eclipse-solid.svg"
+      },
+      {
+        "slug": "lunar-sea",
+        "label": "月球环形山",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/lunar-sea.svg"
+      },
+      {
+        "slug": "lunar-sea-solid",
+        "label": "月球环形山",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/lunar-sea-solid.svg"
+      },
+      {
+        "slug": "waxing-crescent",
+        "label": "娥眉月",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/waxing-crescent.svg"
+      },
+      {
+        "slug": "waxing-crescent-solid",
+        "label": "娥眉月",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/waxing-crescent-solid.svg"
+      },
+      {
+        "slug": "moon-terminator",
+        "label": "半月明暗线",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/moon-terminator.svg"
+      },
+      {
+        "slug": "banded-planet",
+        "label": "条纹行星",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/banded-planet.svg"
+      },
+      {
+        "slug": "tilted-rings",
+        "label": "行星光环",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/tilted-rings.svg"
+      },
+      {
+        "slug": "twin-orbit",
+        "label": "双星系统",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/twin-orbit.svg"
+      },
+      {
+        "slug": "guiding-star",
+        "label": "北极星",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/guiding-star.svg"
+      },
+      {
+        "slug": "star-trail",
+        "label": "流星轨迹",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/star-trail.svg"
+      },
+      {
+        "slug": "comet-tail",
+        "label": "彗尾",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/comet-tail.svg"
+      },
+      {
+        "slug": "comet-tail-solid",
+        "label": "彗尾",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/comet-tail-solid.svg"
+      },
+      {
+        "slug": "constellation-path",
+        "label": "星座连线",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/astronomy/constellation-path.svg"
+      }
+    ]
+  },
+  {
+    "id": "building",
+    "en": "Building",
+    "zh": "建筑场所",
+    "items": [
+      {
+        "slug": "gable-door",
+        "label": "独栋住宅",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/gable-door.svg"
+      },
+      {
+        "slug": "garage-shutter",
+        "label": "卷帘车库",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/garage-shutter.svg"
+      },
+      {
+        "slug": "garden-house",
+        "label": "温室花房",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/garden-house.svg"
+      },
+      {
+        "slug": "garden-house-solid",
+        "label": "温室花房",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/building/garden-house-solid.svg"
+      },
+      {
+        "slug": "cabin-bunk",
+        "label": "民宿客房",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/cabin-bunk.svg"
+      },
+      {
+        "slug": "cabin-bunk-solid",
+        "label": "民宿客房",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/building/cabin-bunk-solid.svg"
+      },
+      {
+        "slug": "office-lobby",
+        "label": "办公楼入口",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/office-lobby.svg"
+      },
+      {
+        "slug": "hospital-wing",
+        "label": "门诊楼",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/hospital-wing.svg"
+      },
+      {
+        "slug": "apartment-balcony",
+        "label": "公寓阳台",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/apartment-balcony.svg"
+      },
+      {
+        "slug": "hotel-front",
+        "label": "酒店大楼",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/hotel-front.svg"
+      },
+      {
+        "slug": "marble-hall",
+        "label": "柱廊大厅",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/marble-hall.svg"
+      },
+      {
+        "slug": "museum-arch",
+        "label": "博物馆拱门",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/museum-arch.svg"
+      },
+      {
+        "slug": "chapel-bell",
+        "label": "礼堂钟楼",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/chapel-bell.svg"
+      },
+      {
+        "slug": "city-skyline",
+        "label": "城市楼群",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/building/city-skyline.svg"
+      }
+    ]
+  },
+  {
+    "id": "business",
+    "en": "Business",
+    "zh": "商务办公",
+    "items": [
+      {
+        "slug": "brief-clasp",
+        "label": "商务公文包",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/brief-clasp.svg"
+      },
+      {
+        "slug": "brief-sales",
+        "label": "销售业务",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/brief-sales.svg"
+      },
+      {
+        "slug": "brief-contract",
+        "label": "签约完成",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/brief-contract.svg"
+      },
+      {
+        "slug": "brief-openings",
+        "label": "招聘职位",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/brief-openings.svg"
+      },
+      {
+        "slug": "brief-expansion",
+        "label": "拓展业务",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/brief-expansion.svg"
+      },
+      {
+        "slug": "pitch-growth",
+        "label": "增长演示",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/pitch-growth.svg"
+      },
+      {
+        "slug": "pitch-market",
+        "label": "市场份额",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/pitch-market.svg"
+      },
+      {
+        "slug": "pitch-forecast",
+        "label": "业绩走势",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/pitch-forecast.svg"
+      },
+      {
+        "slug": "pitch-bullets",
+        "label": "演讲提纲",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/pitch-bullets.svg"
+      },
+      {
+        "slug": "staff-id",
+        "label": "员工工牌",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/staff-id.svg"
+      },
+      {
+        "slug": "staff-entry",
+        "label": "门禁卡",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/staff-entry.svg"
+      },
+      {
+        "slug": "visitor-pass",
+        "label": "访客通行证",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/visitor-pass.svg"
+      },
+      {
+        "slug": "business-sales-case-solid",
+        "label": "销售公文包",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/business-sales-case-solid.svg"
+      },
+      {
+        "slug": "business-contact-pass-solid",
+        "label": "来访通行证",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/business-contact-pass-solid.svg"
+      },
+      {
+        "slug": "dashboard-gantt-lanes",
+        "label": "甘特时间轴",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-gantt-lanes.svg"
+      },
+      {
+        "slug": "dashboard-gantt-lanes-solid",
+        "label": "甘特时间轴",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-gantt-lanes-solid.svg"
+      },
+      {
+        "slug": "dashboard-treemap",
+        "label": "矩形树图",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-treemap.svg"
+      },
+      {
+        "slug": "dashboard-treemap-solid",
+        "label": "矩形树图",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-treemap-solid.svg"
+      },
+      {
+        "slug": "dashboard-sankey-flow",
+        "label": "桑基流向",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-sankey-flow.svg"
+      },
+      {
+        "slug": "dashboard-sankey-flow-solid",
+        "label": "桑基流向",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-sankey-flow-solid.svg"
+      },
+      {
+        "slug": "dashboard-conversion-funnel",
+        "label": "转化漏斗",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-conversion-funnel.svg"
+      },
+      {
+        "slug": "dashboard-conversion-funnel-solid",
+        "label": "转化漏斗",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-conversion-funnel-solid.svg"
+      },
+      {
+        "slug": "dashboard-waterfall",
+        "label": "瀑布图",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-waterfall.svg"
+      },
+      {
+        "slug": "dashboard-waterfall-solid",
+        "label": "瀑布图",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-waterfall-solid.svg"
+      },
+      {
+        "slug": "dashboard-kpi-target",
+        "label": "指标达标盘",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-kpi-target.svg"
+      },
+      {
+        "slug": "dashboard-kpi-target-solid",
+        "label": "指标达标盘",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-kpi-target-solid.svg"
+      },
+      {
+        "slug": "dashboard-heatmap",
+        "label": "热力矩阵",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-heatmap.svg"
+      },
+      {
+        "slug": "dashboard-heatmap-solid",
+        "label": "热力矩阵",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-heatmap-solid.svg"
+      },
+      {
+        "slug": "dashboard-benchmark",
+        "label": "基准对比",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-benchmark.svg"
+      },
+      {
+        "slug": "dashboard-benchmark-solid",
+        "label": "基准对比",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-benchmark-solid.svg"
+      },
+      {
+        "slug": "dashboard-scenario-forecast",
+        "label": "趋势预测",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-scenario-forecast.svg"
+      },
+      {
+        "slug": "dashboard-scenario-forecast-solid",
+        "label": "趋势预测",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-scenario-forecast-solid.svg"
+      },
+      {
+        "slug": "dashboard-metric-compare",
+        "label": "多指标对比",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-metric-compare.svg"
+      },
+      {
+        "slug": "dashboard-metric-compare-solid",
+        "label": "多指标对比",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-metric-compare-solid.svg"
+      },
+      {
+        "slug": "dashboard-milestone",
+        "label": "里程碑时间线",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-milestone.svg"
+      },
+      {
+        "slug": "dashboard-milestone-solid",
+        "label": "里程碑时间线",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-milestone-solid.svg"
+      },
+      {
+        "slug": "dashboard-cohort-grid",
+        "label": "同期群留存",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-cohort-grid.svg"
+      },
+      {
+        "slug": "dashboard-cohort-grid-solid",
+        "label": "同期群留存",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/business/dashboard-cohort-grid-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "call",
+    "en": "Call",
+    "zh": "电话通话",
+    "items": [
+      {
+        "slug": "receiver-in",
+        "label": "来电接入",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/receiver-in.svg"
+      },
+      {
+        "slug": "receiver-out",
+        "label": "拨出电话",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/receiver-out.svg"
+      },
+      {
+        "slug": "receiver-ring",
+        "label": "电话响铃",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/receiver-ring.svg"
+      },
+      {
+        "slug": "receiver-hold",
+        "label": "通话保持",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/receiver-hold.svg"
+      },
+      {
+        "slug": "receiver-live",
+        "label": "通话中",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/receiver-live.svg"
+      },
+      {
+        "slug": "receiver-record",
+        "label": "通话录音",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/receiver-record.svg"
+      },
+      {
+        "slug": "hangup-reject",
+        "label": "拒绝来电",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/hangup-reject.svg"
+      },
+      {
+        "slug": "hangup-missed",
+        "label": "未接来电",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/call/hangup-missed.svg"
+      },
+      {
+        "slug": "hangup-wait",
+        "label": "等待接听",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/hangup-wait.svg"
+      },
+      {
+        "slug": "headset-support",
+        "label": "客服通话",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/headset-support.svg"
+      },
+      {
+        "slug": "headset-monitor",
+        "label": "语音监听",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/headset-monitor.svg"
+      },
+      {
+        "slug": "headset-voip",
+        "label": "网络通话",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/call/headset-voip.svg"
+      },
+      {
+        "slug": "call-pause-handset-solid",
+        "label": "保持通话",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/call/call-pause-handset-solid.svg"
+      },
+      {
+        "slug": "call-voice-monitor-solid",
+        "label": "通话声波",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/call/call-voice-monitor-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "devices",
+    "en": "Devices",
+    "zh": "电子设备",
+    "items": [
+      {
+        "slug": "monitor-prompt",
+        "label": "终端显示器",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/monitor-prompt.svg"
+      },
+      {
+        "slug": "monitor-movie",
+        "label": "视频播放屏",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/monitor-movie.svg"
+      },
+      {
+        "slug": "monitor-wake",
+        "label": "唤醒屏幕",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/monitor-wake.svg"
+      },
+      {
+        "slug": "monitor-window",
+        "label": "桌面窗口",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/monitor-window.svg"
+      },
+      {
+        "slug": "handset-charge",
+        "label": "手机充电",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/handset-charge.svg"
+      },
+      {
+        "slug": "handset-charge-solid",
+        "label": "手机充电",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/devices/handset-charge-solid.svg"
+      },
+      {
+        "slug": "handset-signal",
+        "label": "手机信号",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/handset-signal.svg"
+      },
+      {
+        "slug": "handset-signal-solid",
+        "label": "手机信号",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/devices/handset-signal-solid.svg"
+      },
+      {
+        "slug": "handset-unlock",
+        "label": "手机解锁",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/handset-unlock.svg"
+      },
+      {
+        "slug": "handset-unlock-solid",
+        "label": "手机解锁",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/devices/handset-unlock-solid.svg"
+      },
+      {
+        "slug": "handset-scan",
+        "label": "手机扫码",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/handset-scan.svg"
+      },
+      {
+        "slug": "handset-scan-solid",
+        "label": "手机扫码",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/devices/handset-scan-solid.svg"
+      },
+      {
+        "slug": "wrist-clock",
+        "label": "腕表时间",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/wrist-clock.svg"
+      },
+      {
+        "slug": "wrist-rhythm",
+        "label": "腕表心率",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/wrist-rhythm.svg"
+      },
+      {
+        "slug": "wrist-steps",
+        "label": "腕表步数",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/wrist-steps.svg"
+      },
+      {
+        "slug": "wrist-alert",
+        "label": "腕表震动",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/devices/wrist-alert.svg"
+      }
+    ]
+  },
+  {
+    "id": "faces",
+    "en": "Faces",
+    "zh": "表情脸谱",
+    "items": [
+      {
+        "slug": "mood-peaceful",
+        "label": "安心微笑",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-peaceful.svg"
+      },
+      {
+        "slug": "mood-peaceful-solid",
+        "label": "安心微笑",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-peaceful-solid.svg"
+      },
+      {
+        "slug": "mood-beaming",
+        "label": "开怀大笑",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-beaming.svg"
+      },
+      {
+        "slug": "mood-beaming-solid",
+        "label": "开怀大笑",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-beaming-solid.svg"
+      },
+      {
+        "slug": "mood-playful",
+        "label": "调皮眨眼",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-playful.svg"
+      },
+      {
+        "slug": "mood-playful-solid",
+        "label": "调皮眨眼",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-playful-solid.svg"
+      },
+      {
+        "slug": "mood-frozen",
+        "label": "目瞪口呆",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-frozen.svg"
+      },
+      {
+        "slug": "mood-frozen-solid",
+        "label": "目瞪口呆",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-frozen-solid.svg"
+      },
+      {
+        "slug": "mood-blue",
+        "label": "闷闷不乐",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-blue.svg"
+      },
+      {
+        "slug": "mood-blue-solid",
+        "label": "闷闷不乐",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-blue-solid.svg"
+      },
+      {
+        "slug": "mood-irritated",
+        "label": "生气皱眉",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-irritated.svg"
+      },
+      {
+        "slug": "mood-irritated-solid",
+        "label": "生气皱眉",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/mood-irritated-solid.svg"
+      },
+      {
+        "slug": "kitten-purr",
+        "label": "猫咪满足",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/kitten-purr.svg"
+      },
+      {
+        "slug": "kitten-purr-solid",
+        "label": "猫咪满足",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/kitten-purr-solid.svg"
+      },
+      {
+        "slug": "kitten-meow",
+        "label": "猫咪呼唤",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/kitten-meow.svg"
+      },
+      {
+        "slug": "kitten-meow-solid",
+        "label": "猫咪呼唤",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/kitten-meow-solid.svg"
+      },
+      {
+        "slug": "kitten-drowsy",
+        "label": "猫咪犯困",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/kitten-drowsy.svg"
+      },
+      {
+        "slug": "kitten-drowsy-solid",
+        "label": "猫咪犯困",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/faces/kitten-drowsy-solid.svg"
+      },
+      {
+        "slug": "robot-greeting",
+        "label": "机器人问好",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/robot-greeting.svg"
+      },
+      {
+        "slug": "robot-thinking",
+        "label": "机器人思考",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/faces/robot-thinking.svg"
+      },
+      {
+        "slug": "robot-offline",
+        "label": "机器人休眠",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/faces/robot-offline.svg"
+      }
+    ]
+  },
+  {
+    "id": "files",
+    "en": "Files",
+    "zh": "文件附件",
+    "items": [
+      {
+        "slug": "folio-lines",
+        "label": "文字文稿",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/folio-lines.svg"
+      },
+      {
+        "slug": "folio-source",
+        "label": "源码文件",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/folio-source.svg"
+      },
+      {
+        "slug": "folio-column",
+        "label": "柱状图文件",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/folio-column.svg"
+      },
+      {
+        "slug": "folio-audio",
+        "label": "音轨文件",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/folio-audio.svg"
+      },
+      {
+        "slug": "folio-grid",
+        "label": "表格文件",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/folio-grid.svg"
+      },
+      {
+        "slug": "folio-playback",
+        "label": "影片文件",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/folio-playback.svg"
+      },
+      {
+        "slug": "pile-review",
+        "label": "批量审核",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/pile-review.svg"
+      },
+      {
+        "slug": "pile-text",
+        "label": "多页稿件",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/pile-text.svg"
+      },
+      {
+        "slug": "pile-photo",
+        "label": "多张照片",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/pile-photo.svg"
+      },
+      {
+        "slug": "slip-items",
+        "label": "消费明细",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/slip-items.svg"
+      },
+      {
+        "slug": "slip-items-solid",
+        "label": "消费明细",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/files/slip-items-solid.svg"
+      },
+      {
+        "slug": "slip-redeem",
+        "label": "核销凭单",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/slip-redeem.svg"
+      },
+      {
+        "slug": "slip-redeem-solid",
+        "label": "核销凭单",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/files/slip-redeem-solid.svg"
+      },
+      {
+        "slug": "slip-barcode",
+        "label": "条码凭证",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/files/slip-barcode.svg"
+      },
+      {
+        "slug": "slip-barcode-solid",
+        "label": "条码凭证",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/files/slip-barcode-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "folders",
+    "en": "Folders",
+    "zh": "文件夹",
+    "items": [
+      {
+        "slug": "directory-workspace",
+        "label": "工作目录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-workspace.svg"
+      },
+      {
+        "slug": "directory-workspace-solid",
+        "label": "工作目录",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-workspace-solid.svg"
+      },
+      {
+        "slug": "directory-images",
+        "label": "图片目录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-images.svg"
+      },
+      {
+        "slug": "directory-images-solid",
+        "label": "图片目录",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-images-solid.svg"
+      },
+      {
+        "slug": "directory-songs",
+        "label": "歌曲目录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-songs.svg"
+      },
+      {
+        "slug": "directory-songs-solid",
+        "label": "歌曲目录",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-songs-solid.svg"
+      },
+      {
+        "slug": "directory-video",
+        "label": "影片目录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-video.svg"
+      },
+      {
+        "slug": "directory-video-solid",
+        "label": "影片目录",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-video-solid.svg"
+      },
+      {
+        "slug": "directory-person",
+        "label": "个人目录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-person.svg"
+      },
+      {
+        "slug": "directory-person-solid",
+        "label": "个人目录",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-person-solid.svg"
+      },
+      {
+        "slug": "directory-script",
+        "label": "脚本目录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-script.svg"
+      },
+      {
+        "slug": "directory-script-solid",
+        "label": "脚本目录",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-script-solid.svg"
+      },
+      {
+        "slug": "directory-pinned",
+        "label": "常用目录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-pinned.svg"
+      },
+      {
+        "slug": "directory-pinned-solid",
+        "label": "常用目录",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/folders/directory-pinned-solid.svg"
+      },
+      {
+        "slug": "shelf-chosen",
+        "label": "选中文件夹",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/shelf-chosen.svg"
+      },
+      {
+        "slug": "shelf-move",
+        "label": "移动目录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/shelf-move.svg"
+      },
+      {
+        "slug": "shelf-more",
+        "label": "更多文件夹",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/shelf-more.svg"
+      },
+      {
+        "slug": "archive-label",
+        "label": "归档目录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/archive-label.svg"
+      },
+      {
+        "slug": "archive-store",
+        "label": "移入归档",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/folders/archive-store.svg"
+      }
+    ]
+  },
+  {
+    "id": "food",
+    "en": "Food",
+    "zh": "餐饮美食",
+    "items": [
+      {
+        "slug": "rice-bowl",
+        "label": "米饭",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/rice-bowl.svg"
+      },
+      {
+        "slug": "noodle-bowl",
+        "label": "拉面",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/noodle-bowl.svg"
+      },
+      {
+        "slug": "soup-bowl",
+        "label": "热汤",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/soup-bowl.svg"
+      },
+      {
+        "slug": "salad-bowl",
+        "label": "蔬菜沙拉",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/salad-bowl.svg"
+      },
+      {
+        "slug": "mug-steam",
+        "label": "热咖啡",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/mug-steam.svg"
+      },
+      {
+        "slug": "mug-teabag",
+        "label": "袋泡茶",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/mug-teabag.svg"
+      },
+      {
+        "slug": "mug-love",
+        "label": "爱心拿铁",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/mug-love.svg"
+      },
+      {
+        "slug": "cup-boba",
+        "label": "珍珠奶茶",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/cup-boba.svg"
+      },
+      {
+        "slug": "cup-soda",
+        "label": "气泡饮料",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/cup-soda.svg"
+      },
+      {
+        "slug": "cup-takeout",
+        "label": "外带咖啡",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/cup-takeout.svg"
+      },
+      {
+        "slug": "toast-butter",
+        "label": "黄油吐司",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/toast-butter.svg"
+      },
+      {
+        "slug": "toast-butter-solid",
+        "label": "黄油吐司",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/food/toast-butter-solid.svg"
+      },
+      {
+        "slug": "sandwich-stack",
+        "label": "双层三明治",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/food/sandwich-stack.svg"
+      },
+      {
+        "slug": "food-drink-lid-solid",
+        "label": "带盖饮品",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/food/food-drink-lid-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "hands",
+    "en": "Hands",
+    "zh": "手势与操作",
+    "items": [
+      {
+        "slug": "palm-care",
+        "label": "爱心关怀",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/palm-care.svg"
+      },
+      {
+        "slug": "palm-savings",
+        "label": "托管资金",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/palm-savings.svg"
+      },
+      {
+        "slug": "palm-seedling",
+        "label": "守护幼苗",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/palm-seedling.svg"
+      },
+      {
+        "slug": "palm-home",
+        "label": "住房服务",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/palm-home.svg"
+      },
+      {
+        "slug": "palm-drop",
+        "label": "节约用水",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/palm-drop.svg"
+      },
+      {
+        "slug": "tap-press",
+        "label": "轻触一下",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/tap-press.svg"
+      },
+      {
+        "slug": "tap-hold",
+        "label": "按住不放",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/tap-hold.svg"
+      },
+      {
+        "slug": "tap-swipe",
+        "label": "横向滑动",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/tap-swipe.svg"
+      },
+      {
+        "slug": "tap-drag-up",
+        "label": "向上拖动",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/tap-drag-up.svg"
+      },
+      {
+        "slug": "tap-tick",
+        "label": "点击确认",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/tap-tick.svg"
+      },
+      {
+        "slug": "palm-raised",
+        "label": "举手示意",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/palm-raised.svg"
+      },
+      {
+        "slug": "hand-victory",
+        "label": "胜利手势",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/hands/hand-victory.svg"
+      },
+      {
+        "slug": "hand-palm-raised-solid",
+        "label": "举手",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/hands/hand-palm-raised-solid.svg"
+      },
+      {
+        "slug": "hand-point-select-solid",
+        "label": "点选手势",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/hands/hand-point-select-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "home",
+    "en": "Home",
+    "zh": "家居生活",
+    "items": [
+      {
+        "slug": "nest-cushion",
+        "label": "双人沙发",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-cushion.svg"
+      },
+      {
+        "slug": "nest-bedside",
+        "label": "床头灯",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-bedside.svg"
+      },
+      {
+        "slug": "nest-pendant",
+        "label": "吊灯",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-pendant.svg"
+      },
+      {
+        "slug": "nest-loft",
+        "label": "高低床",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-loft.svg"
+      },
+      {
+        "slug": "nest-kettle",
+        "label": "烧水壶",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-kettle.svg"
+      },
+      {
+        "slug": "nest-soak",
+        "label": "浴缸",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-soak.svg"
+      },
+      {
+        "slug": "nest-towel",
+        "label": "毛巾架",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-towel.svg"
+      },
+      {
+        "slug": "nest-linen",
+        "label": "衣物收纳",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-linen.svg"
+      },
+      {
+        "slug": "nest-shelf",
+        "label": "墙上书架",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-shelf.svg"
+      },
+      {
+        "slug": "nest-curtain",
+        "label": "窗帘",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-curtain.svg"
+      },
+      {
+        "slug": "nest-mirror",
+        "label": "梳妆镜",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-mirror.svg"
+      },
+      {
+        "slug": "nest-laundry",
+        "label": "滚筒洗衣机",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-laundry.svg"
+      },
+      {
+        "slug": "nest-laundry-solid",
+        "label": "滚筒洗衣机",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/home/nest-laundry-solid.svg"
+      },
+      {
+        "slug": "home-living-sofa-solid",
+        "label": "客厅座椅",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/home/home-living-sofa-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "it",
+    "en": "IT",
+    "zh": "开发与技术",
+    "items": [
+      {
+        "slug": "byte-prompt",
+        "label": "命令终端",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-prompt.svg"
+      },
+      {
+        "slug": "byte-source",
+        "label": "网页源码",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-source.svg"
+      },
+      {
+        "slug": "byte-responsive",
+        "label": "响应布局",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-responsive.svg"
+      },
+      {
+        "slug": "byte-chip",
+        "label": "运算芯片",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-chip.svg"
+      },
+      {
+        "slug": "byte-stack",
+        "label": "服务节点",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-stack.svg"
+      },
+      {
+        "slug": "byte-cache",
+        "label": "数据缓存",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-cache.svg"
+      },
+      {
+        "slug": "byte-branch",
+        "label": "分支切换",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-branch.svg"
+      },
+      {
+        "slug": "byte-compile",
+        "label": "编译运行",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-compile.svg"
+      },
+      {
+        "slug": "byte-debug",
+        "label": "调试程序",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-debug.svg"
+      },
+      {
+        "slug": "byte-binary",
+        "label": "二进制",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-binary.svg"
+      },
+      {
+        "slug": "byte-ping",
+        "label": "网络延迟",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-ping.svg"
+      },
+      {
+        "slug": "byte-cluster",
+        "label": "节点集群",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/byte-cluster.svg"
+      },
+      {
+        "slug": "it-terminal-sandbox-solid",
+        "label": "终端沙盒",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/it-terminal-sandbox-solid.svg"
+      },
+      {
+        "slug": "it-data-node-solid",
+        "label": "运算节点",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/it-data-node-solid.svg"
+      },
+      {
+        "slug": "dev-branch-out",
+        "label": "新建代码分支",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-branch-out.svg"
+      },
+      {
+        "slug": "dev-branch-out-solid",
+        "label": "新建代码分支",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-branch-out-solid.svg"
+      },
+      {
+        "slug": "dev-review-draft",
+        "label": "草稿合并请求",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/it/dev-review-draft.svg"
+      },
+      {
+        "slug": "dev-review-draft-solid",
+        "label": "草稿合并请求",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/it/dev-review-draft-solid.svg"
+      },
+      {
+        "slug": "dev-merge-conflict",
+        "label": "合并冲突",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/it/dev-merge-conflict.svg"
+      },
+      {
+        "slug": "dev-merge-conflict-solid",
+        "label": "合并冲突",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/it/dev-merge-conflict-solid.svg"
+      },
+      {
+        "slug": "dev-review-approved",
+        "label": "代码审查通过",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/it/dev-review-approved.svg"
+      },
+      {
+        "slug": "dev-review-approved-solid",
+        "label": "代码审查通过",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/it/dev-review-approved-solid.svg"
+      },
+      {
+        "slug": "dev-build-pipeline",
+        "label": "构建流水线",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-build-pipeline.svg"
+      },
+      {
+        "slug": "dev-build-pipeline-solid",
+        "label": "构建流水线",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-build-pipeline-solid.svg"
+      },
+      {
+        "slug": "dev-pipeline-passed",
+        "label": "流水线通过",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/it/dev-pipeline-passed.svg"
+      },
+      {
+        "slug": "dev-pipeline-passed-solid",
+        "label": "流水线通过",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/it/dev-pipeline-passed-solid.svg"
+      },
+      {
+        "slug": "dev-deploy-rollback",
+        "label": "部署回滚",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/it/dev-deploy-rollback.svg"
+      },
+      {
+        "slug": "dev-deploy-rollback-solid",
+        "label": "部署回滚",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/it/dev-deploy-rollback-solid.svg"
+      },
+      {
+        "slug": "dev-deploy-promote",
+        "label": "环境发布",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-deploy-promote.svg"
+      },
+      {
+        "slug": "dev-deploy-promote-solid",
+        "label": "环境发布",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-deploy-promote-solid.svg"
+      },
+      {
+        "slug": "dev-feature-flag",
+        "label": "功能开关旗标",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-feature-flag.svg"
+      },
+      {
+        "slug": "dev-feature-flag-solid",
+        "label": "功能开关旗标",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-feature-flag-solid.svg"
+      },
+      {
+        "slug": "dev-test-suite",
+        "label": "测试套件",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-test-suite.svg"
+      },
+      {
+        "slug": "dev-test-suite-solid",
+        "label": "测试套件",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-test-suite-solid.svg"
+      },
+      {
+        "slug": "dev-api-public",
+        "label": "开放 API",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-api-public.svg"
+      },
+      {
+        "slug": "dev-api-public-solid",
+        "label": "开放 API",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-api-public-solid.svg"
+      },
+      {
+        "slug": "dev-service-health",
+        "label": "服务健康",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-service-health.svg"
+      },
+      {
+        "slug": "dev-service-health-solid",
+        "label": "服务健康",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/it/dev-service-health-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "like",
+    "en": "Like",
+    "zh": "喜爱与反馈",
+    "items": [
+      {
+        "slug": "kudos-warm",
+        "label": "送出喜欢",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-warm.svg"
+      },
+      {
+        "slug": "kudos-warm-solid",
+        "label": "送出喜欢",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-warm-solid.svg"
+      },
+      {
+        "slug": "kudos-pulse",
+        "label": "心动时刻",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-pulse.svg"
+      },
+      {
+        "slug": "kudos-pulse-solid",
+        "label": "心动时刻",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-pulse-solid.svg"
+      },
+      {
+        "slug": "kudos-promise",
+        "label": "相互喜欢",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-promise.svg"
+      },
+      {
+        "slug": "kudos-promise-solid",
+        "label": "相互喜欢",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-promise-solid.svg"
+      },
+      {
+        "slug": "kudos-smile",
+        "label": "喜悦心情",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-smile.svg"
+      },
+      {
+        "slug": "kudos-smile-solid",
+        "label": "喜悦心情",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-smile-solid.svg"
+      },
+      {
+        "slug": "kudos-mend",
+        "label": "修复关系",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-mend.svg"
+      },
+      {
+        "slug": "kudos-ribbon",
+        "label": "收藏奖章",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-ribbon.svg"
+      },
+      {
+        "slug": "kudos-crown",
+        "label": "荣誉皇冠",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-crown.svg"
+      },
+      {
+        "slug": "kudos-fire",
+        "label": "热度上升",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-fire.svg"
+      },
+      {
+        "slug": "kudos-confetti",
+        "label": "庆祝时刻",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-confetti.svg"
+      },
+      {
+        "slug": "kudos-surprise",
+        "label": "惊喜礼物",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-surprise.svg"
+      },
+      {
+        "slug": "kudos-medallion",
+        "label": "星光纪念",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-medallion.svg"
+      },
+      {
+        "slug": "kudos-medallion-solid",
+        "label": "星光纪念",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-medallion-solid.svg"
+      },
+      {
+        "slug": "kudos-bouquet",
+        "label": "鲜花鼓励",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/like/kudos-bouquet.svg"
+      }
+    ]
+  },
+  {
+    "id": "list",
+    "en": "List",
+    "zh": "列表与清单",
+    "items": [
+      {
+        "slug": "rows-queue",
+        "label": "排队清单",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-queue.svg"
+      },
+      {
+        "slug": "rows-done",
+        "label": "完成清单",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-done.svg"
+      },
+      {
+        "slug": "rows-details",
+        "label": "详情列表",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-details.svg"
+      },
+      {
+        "slug": "rows-drag",
+        "label": "拖动排序",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-drag.svg"
+      },
+      {
+        "slug": "rows-timeline",
+        "label": "时间轴",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-timeline.svg"
+      },
+      {
+        "slug": "rows-nested",
+        "label": "层级清单",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-nested.svg"
+      },
+      {
+        "slug": "rows-tasks",
+        "label": "分组待办",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-tasks.svg"
+      },
+      {
+        "slug": "rows-columns",
+        "label": "双列看板",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-columns.svg"
+      },
+      {
+        "slug": "rows-gallery",
+        "label": "卡片视图",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-gallery.svg"
+      },
+      {
+        "slug": "rows-play",
+        "label": "播放队列",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-play.svg"
+      },
+      {
+        "slug": "rows-rank",
+        "label": "排名榜单",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-rank.svg"
+      },
+      {
+        "slug": "rows-compare",
+        "label": "项目对照",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/list/rows-compare.svg"
+      },
+      {
+        "slug": "list-indexed-board-solid",
+        "label": "索引清单",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/list/list-indexed-board-solid.svg"
+      },
+      {
+        "slug": "list-row-columns-solid",
+        "label": "双列卡片",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/list/list-row-columns-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "map",
+    "en": "Map",
+    "zh": "地图与定位",
+    "items": [
+      {
+        "slug": "waypoint-pin",
+        "label": "目的地",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-pin.svg"
+      },
+      {
+        "slug": "waypoint-pin-solid",
+        "label": "目的地",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-pin-solid.svg"
+      },
+      {
+        "slug": "waypoint-stay",
+        "label": "住宿地点",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-stay.svg"
+      },
+      {
+        "slug": "waypoint-stay-solid",
+        "label": "住宿地点",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-stay-solid.svg"
+      },
+      {
+        "slug": "waypoint-eat",
+        "label": "就餐地点",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-eat.svg"
+      },
+      {
+        "slug": "waypoint-eat-solid",
+        "label": "就餐地点",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-eat-solid.svg"
+      },
+      {
+        "slug": "waypoint-park",
+        "label": "停车位置",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-park.svg"
+      },
+      {
+        "slug": "waypoint-park-solid",
+        "label": "停车位置",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-park-solid.svg"
+      },
+      {
+        "slug": "waypoint-arrive",
+        "label": "到达标记",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-arrive.svg"
+      },
+      {
+        "slug": "waypoint-arrive-solid",
+        "label": "到达标记",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-arrive-solid.svg"
+      },
+      {
+        "slug": "waypoint-compass",
+        "label": "导航罗盘",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-compass.svg"
+      },
+      {
+        "slug": "waypoint-compass-solid",
+        "label": "导航罗盘",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-compass-solid.svg"
+      },
+      {
+        "slug": "waypoint-bearing",
+        "label": "行进方向",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-bearing.svg"
+      },
+      {
+        "slug": "waypoint-bearing-solid",
+        "label": "行进方向",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-bearing-solid.svg"
+      },
+      {
+        "slug": "waypoint-trail",
+        "label": "行程路线",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-trail.svg"
+      },
+      {
+        "slug": "waypoint-north",
+        "label": "方位指引",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-north.svg"
+      },
+      {
+        "slug": "waypoint-crosshair",
+        "label": "当前位置",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-crosshair.svg"
+      },
+      {
+        "slug": "waypoint-highway",
+        "label": "公路导航",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-highway.svg"
+      },
+      {
+        "slug": "waypoint-folded",
+        "label": "景区导览",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/map/waypoint-folded.svg"
+      }
+    ]
+  },
+  {
+    "id": "medicine",
+    "en": "Medicine",
+    "zh": "医疗健康",
+    "items": [
+      {
+        "slug": "care-kit-kit",
+        "label": "急救箱",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-kit.svg"
+      },
+      {
+        "slug": "care-kit-pill",
+        "label": "口服胶囊",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-pill.svg"
+      },
+      {
+        "slug": "care-kit-tablet",
+        "label": "药片剂量",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-tablet.svg"
+      },
+      {
+        "slug": "care-kit-drops",
+        "label": "滴剂药瓶",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-drops.svg"
+      },
+      {
+        "slug": "care-kit-pulse",
+        "label": "心跳监测",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-pulse.svg"
+      },
+      {
+        "slug": "care-kit-clinic",
+        "label": "医务室",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-clinic.svg"
+      },
+      {
+        "slug": "care-kit-temp",
+        "label": "体温检测",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-temp.svg"
+      },
+      {
+        "slug": "care-kit-plaster",
+        "label": "创可贴",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-plaster.svg"
+      },
+      {
+        "slug": "care-kit-shield",
+        "label": "健康保障",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-shield.svg"
+      },
+      {
+        "slug": "care-kit-shield-solid",
+        "label": "健康保障",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-shield-solid.svg"
+      },
+      {
+        "slug": "care-kit-tooth",
+        "label": "牙齿护理",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-tooth.svg"
+      },
+      {
+        "slug": "care-kit-tooth-solid",
+        "label": "牙齿护理",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-tooth-solid.svg"
+      },
+      {
+        "slug": "care-kit-mask",
+        "label": "健康口罩",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-mask.svg"
+      },
+      {
+        "slug": "care-kit-test",
+        "label": "化验样本",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/medicine/care-kit-test.svg"
+      }
+    ]
+  },
+  {
+    "id": "messages",
+    "en": "Messages",
+    "zh": "消息沟通",
+    "items": [
+      {
+        "slug": "dialog-voice",
+        "label": "语音消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-voice.svg"
+      },
+      {
+        "slug": "dialog-voice-solid",
+        "label": "语音消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-voice-solid.svg"
+      },
+      {
+        "slug": "dialog-typing",
+        "label": "对方输入中",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-typing.svg"
+      },
+      {
+        "slug": "dialog-typing-solid",
+        "label": "对方输入中",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-typing-solid.svg"
+      },
+      {
+        "slug": "dialog-text",
+        "label": "文本消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-text.svg"
+      },
+      {
+        "slug": "dialog-text-solid",
+        "label": "文本消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-text-solid.svg"
+      },
+      {
+        "slug": "dialog-lines",
+        "label": "长段落",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-lines.svg"
+      },
+      {
+        "slug": "dialog-lines-solid",
+        "label": "长段落",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-lines-solid.svg"
+      },
+      {
+        "slug": "dialog-seen",
+        "label": "消息已读",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/messages/dialog-seen.svg"
+      },
+      {
+        "slug": "dialog-seen-solid",
+        "label": "消息已读",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/messages/dialog-seen-solid.svg"
+      },
+      {
+        "slug": "dialog-receipts",
+        "label": "双勾回执",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-receipts.svg"
+      },
+      {
+        "slug": "dialog-receipts-solid",
+        "label": "双勾回执",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-receipts-solid.svg"
+      },
+      {
+        "slug": "dialog-snippet",
+        "label": "代码片段",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-snippet.svg"
+      },
+      {
+        "slug": "dialog-snippet-solid",
+        "label": "代码片段",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-snippet-solid.svg"
+      },
+      {
+        "slug": "dialog-reply",
+        "label": "快捷回复",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-reply.svg"
+      },
+      {
+        "slug": "dialog-reply-solid",
+        "label": "快捷回复",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-reply-solid.svg"
+      },
+      {
+        "slug": "dialog-relay",
+        "label": "转发消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-relay.svg"
+      },
+      {
+        "slug": "dialog-relay-solid",
+        "label": "转发消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-relay-solid.svg"
+      },
+      {
+        "slug": "dialog-quote",
+        "label": "引用消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-quote.svg"
+      },
+      {
+        "slug": "dialog-quote-solid",
+        "label": "引用消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-quote-solid.svg"
+      },
+      {
+        "slug": "dialog-clip",
+        "label": "视频消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-clip.svg"
+      },
+      {
+        "slug": "dialog-clip-solid",
+        "label": "视频消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-clip-solid.svg"
+      },
+      {
+        "slug": "dialog-play",
+        "label": "播放语音",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-play.svg"
+      },
+      {
+        "slug": "dialog-play-solid",
+        "label": "播放语音",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-play-solid.svg"
+      },
+      {
+        "slug": "dialog-record",
+        "label": "录制语音",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-record.svg"
+      },
+      {
+        "slug": "dialog-record-solid",
+        "label": "录制语音",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-record-solid.svg"
+      },
+      {
+        "slug": "dialog-photo",
+        "label": "图片消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-photo.svg"
+      },
+      {
+        "slug": "dialog-photo-solid",
+        "label": "图片消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-photo-solid.svg"
+      },
+      {
+        "slug": "dialog-song",
+        "label": "分享歌曲",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-song.svg"
+      },
+      {
+        "slug": "dialog-song-solid",
+        "label": "分享歌曲",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-song-solid.svg"
+      },
+      {
+        "slug": "dialog-address",
+        "label": "留下地址",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-address.svg"
+      },
+      {
+        "slug": "dialog-address-solid",
+        "label": "留下地址",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-address-solid.svg"
+      },
+      {
+        "slug": "dialog-waiting",
+        "label": "等待回应",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-waiting.svg"
+      },
+      {
+        "slug": "dialog-waiting-solid",
+        "label": "等待回应",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-waiting-solid.svg"
+      },
+      {
+        "slug": "dialog-love",
+        "label": "传递心意",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-love.svg"
+      },
+      {
+        "slug": "dialog-love-solid",
+        "label": "传递心意",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-love-solid.svg"
+      },
+      {
+        "slug": "dialog-cheer",
+        "label": "笑脸回应",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-cheer.svg"
+      },
+      {
+        "slug": "dialog-cheer-solid",
+        "label": "笑脸回应",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-cheer-solid.svg"
+      },
+      {
+        "slug": "dialog-ask",
+        "label": "在线咨询",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-ask.svg"
+      },
+      {
+        "slug": "dialog-ask-solid",
+        "label": "在线咨询",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-ask-solid.svg"
+      },
+      {
+        "slug": "dialog-urgent",
+        "label": "紧急消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-urgent.svg"
+      },
+      {
+        "slug": "dialog-urgent-solid",
+        "label": "紧急消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-urgent-solid.svg"
+      },
+      {
+        "slug": "dialog-mention",
+        "label": "互动话题",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-mention.svg"
+      },
+      {
+        "slug": "dialog-mention-solid",
+        "label": "互动话题",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-mention-solid.svg"
+      },
+      {
+        "slug": "dialog-vote",
+        "label": "聊天投票",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-vote.svg"
+      },
+      {
+        "slug": "dialog-vote-solid",
+        "label": "聊天投票",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-vote-solid.svg"
+      },
+      {
+        "slug": "dialog-verify",
+        "label": "私密对话",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-verify.svg"
+      },
+      {
+        "slug": "dialog-verify-solid",
+        "label": "私密对话",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-verify-solid.svg"
+      },
+      {
+        "slug": "dialog-receipt",
+        "label": "消息订单",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-receipt.svg"
+      },
+      {
+        "slug": "dialog-receipt-solid",
+        "label": "消息订单",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-receipt-solid.svg"
+      },
+      {
+        "slug": "dialog-note",
+        "label": "手写留言",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-note.svg"
+      },
+      {
+        "slug": "dialog-note-solid",
+        "label": "手写留言",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-note-solid.svg"
+      },
+      {
+        "slug": "dialog-erase",
+        "label": "撤回消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-erase.svg"
+      },
+      {
+        "slug": "dialog-erase-solid",
+        "label": "撤回消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-erase-solid.svg"
+      },
+      {
+        "slug": "dialog-new",
+        "label": "发起会话",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-new.svg"
+      },
+      {
+        "slug": "dialog-new-solid",
+        "label": "发起会话",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-new-solid.svg"
+      },
+      {
+        "slug": "dialog-contact",
+        "label": "分享名片",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-contact.svg"
+      },
+      {
+        "slug": "dialog-contact-solid",
+        "label": "分享名片",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-contact-solid.svg"
+      },
+      {
+        "slug": "dialog-bot",
+        "label": "智能助手",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-bot.svg"
+      },
+      {
+        "slug": "dialog-bot-solid",
+        "label": "智能助手",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-bot-solid.svg"
+      },
+      {
+        "slug": "dialog-thread",
+        "label": "会话串",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-thread.svg"
+      },
+      {
+        "slug": "dialog-support",
+        "label": "在线客服",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-support.svg"
+      },
+      {
+        "slug": "dialog-input",
+        "label": "消息输入框",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-input.svg"
+      },
+      {
+        "slug": "dialog-input-solid",
+        "label": "消息输入框",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-input-solid.svg"
+      },
+      {
+        "slug": "dialog-send",
+        "label": "发送消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-send.svg"
+      },
+      {
+        "slug": "dialog-respond",
+        "label": "一问一答",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-respond.svg"
+      },
+      {
+        "slug": "dialog-translate",
+        "label": "双语对话",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-translate.svg"
+      },
+      {
+        "slug": "dialog-translate-solid",
+        "label": "双语对话",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-translate-solid.svg"
+      },
+      {
+        "slug": "dialog-mute",
+        "label": "消息免打扰",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/messages/dialog-mute.svg"
+      },
+      {
+        "slug": "dialog-forward-all",
+        "label": "群发通知",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-forward-all.svg"
+      },
+      {
+        "slug": "dialog-listen",
+        "label": "收听语音",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-listen.svg"
+      },
+      {
+        "slug": "dialog-seen-by",
+        "label": "阅读人数",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/dialog-seen-by.svg"
+      },
+      {
+        "slug": "message-unread-dot-gap",
+        "label": "未读消息",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/messages/message-unread-dot-gap.svg"
+      },
+      {
+        "slug": "message-send-delivered",
+        "label": "消息已送达",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/messages/message-send-delivered.svg"
+      },
+      {
+        "slug": "message-send-delivered-solid",
+        "label": "消息已送达",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/messages/message-send-delivered-solid.svg"
+      },
+      {
+        "slug": "message-round-plain",
+        "label": "圆泡对话",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-round-plain.svg"
+      },
+      {
+        "slug": "message-round-plain-solid",
+        "label": "圆泡对话",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-round-plain-solid.svg"
+      },
+      {
+        "slug": "message-rounded-square-plain",
+        "label": "圆角方泡对话",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-rounded-square-plain.svg"
+      },
+      {
+        "slug": "message-rounded-square-plain-solid",
+        "label": "圆角方泡对话",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-rounded-square-plain-solid.svg"
+      },
+      {
+        "slug": "message-bubble-gap",
+        "label": "留口对话泡",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-bubble-gap.svg"
+      },
+      {
+        "slug": "message-transcript",
+        "label": "语音转录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-transcript.svg"
+      },
+      {
+        "slug": "message-transcript-solid",
+        "label": "语音转录",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-transcript-solid.svg"
+      },
+      {
+        "slug": "message-translate-pair",
+        "label": "消息翻译",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-translate-pair.svg"
+      },
+      {
+        "slug": "message-translate-pair-solid",
+        "label": "消息翻译",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-translate-pair-solid.svg"
+      },
+      {
+        "slug": "message-poll-bars",
+        "label": "消息投票",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-poll-bars.svg"
+      },
+      {
+        "slug": "message-poll-bars-solid",
+        "label": "消息投票",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-poll-bars-solid.svg"
+      },
+      {
+        "slug": "message-appointment",
+        "label": "约时消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-appointment.svg"
+      },
+      {
+        "slug": "message-file-share",
+        "label": "文件消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-file-share.svg"
+      },
+      {
+        "slug": "message-file-share-solid",
+        "label": "文件消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-file-share-solid.svg"
+      },
+      {
+        "slug": "message-location-card",
+        "label": "位置消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-location-card.svg"
+      },
+      {
+        "slug": "message-location-card-solid",
+        "label": "位置消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-location-card-solid.svg"
+      },
+      {
+        "slug": "message-auto-expire",
+        "label": "定时消失消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-auto-expire.svg"
+      },
+      {
+        "slug": "message-auto-expire-solid",
+        "label": "定时消失消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-auto-expire-solid.svg"
+      },
+      {
+        "slug": "message-sticker",
+        "label": "贴纸消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-sticker.svg"
+      },
+      {
+        "slug": "message-sticker-solid",
+        "label": "贴纸消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-sticker-solid.svg"
+      },
+      {
+        "slug": "message-approval-card",
+        "label": "消息审批",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-approval-card.svg"
+      },
+      {
+        "slug": "message-failed-delivery",
+        "label": "送达失败",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/messages/message-failed-delivery.svg"
+      },
+      {
+        "slug": "message-failed-delivery-solid",
+        "label": "送达失败",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/messages/message-failed-delivery-solid.svg"
+      },
+      {
+        "slug": "message-workspace-panel",
+        "label": "工作消息面板",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-workspace-panel.svg"
+      },
+      {
+        "slug": "message-workspace-panel-solid",
+        "label": "工作消息面板",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-workspace-panel-solid.svg"
+      },
+      {
+        "slug": "message-channel-pane",
+        "label": "频道分栏",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-channel-pane.svg"
+      },
+      {
+        "slug": "message-saved-reference",
+        "label": "暂存引用",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-saved-reference.svg"
+      },
+      {
+        "slug": "message-saved-reference-solid",
+        "label": "暂存引用",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-saved-reference-solid.svg"
+      },
+      {
+        "slug": "message-queue-panel",
+        "label": "消息队列",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-queue-panel.svg"
+      },
+      {
+        "slug": "message-queue-panel-solid",
+        "label": "消息队列",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-queue-panel-solid.svg"
+      },
+      {
+        "slug": "message-forwarding-rule",
+        "label": "转发规则",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-forwarding-rule.svg"
+      },
+      {
+        "slug": "message-forwarding-rule-solid",
+        "label": "转发规则",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-forwarding-rule-solid.svg"
+      },
+      {
+        "slug": "message-mail-digest",
+        "label": "邮件摘要",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-mail-digest.svg"
+      },
+      {
+        "slug": "message-mail-digest-solid",
+        "label": "邮件摘要",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-mail-digest-solid.svg"
+      },
+      {
+        "slug": "message-scheduled-inbox",
+        "label": "定时收件箱",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-scheduled-inbox.svg"
+      },
+      {
+        "slug": "message-escalation",
+        "label": "升级会话",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-escalation.svg"
+      },
+      {
+        "slug": "message-escalation-solid",
+        "label": "升级会话",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-escalation-solid.svg"
+      },
+      {
+        "slug": "message-privacy-lock",
+        "label": "加密消息",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-privacy-lock.svg"
+      },
+      {
+        "slug": "message-privacy-lock-solid",
+        "label": "加密消息",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-privacy-lock-solid.svg"
+      },
+      {
+        "slug": "message-split-thread",
+        "label": "拆分会话",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-split-thread.svg"
+      },
+      {
+        "slug": "message-layered-note",
+        "label": "会话附注",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/messages/message-layered-note.svg"
+      },
+      {
+        "slug": "message-unread-dot-gap-solid",
+        "label": "未读消息",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/messages/message-unread-dot-gap-solid.svg"
+      },
+      {
+        "slug": "dialog-mute-solid",
+        "label": "消息免打扰",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/messages/dialog-mute-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "money",
+    "en": "Money",
+    "zh": "资金与账务",
+    "items": [
+      {
+        "slug": "pocket-coin",
+        "label": "金币入账",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-coin.svg"
+      },
+      {
+        "slug": "pocket-coin-solid",
+        "label": "金币入账",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-coin-solid.svg"
+      },
+      {
+        "slug": "pocket-save",
+        "label": "储蓄计划",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-save.svg"
+      },
+      {
+        "slug": "pocket-save-solid",
+        "label": "储蓄计划",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-save-solid.svg"
+      },
+      {
+        "slug": "pocket-slice",
+        "label": "预算占比",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-slice.svg"
+      },
+      {
+        "slug": "pocket-rise",
+        "label": "收益走势",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-rise.svg"
+      },
+      {
+        "slug": "pocket-rise-solid",
+        "label": "收益走势",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-rise-solid.svg"
+      },
+      {
+        "slug": "pocket-transfer",
+        "label": "账户互转",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-transfer.svg"
+      },
+      {
+        "slug": "pocket-drawer",
+        "label": "钱箱",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-drawer.svg"
+      },
+      {
+        "slug": "pocket-scan",
+        "label": "扫码付款",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-scan.svg"
+      },
+      {
+        "slug": "pocket-payment",
+        "label": "支付卡",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-payment.svg"
+      },
+      {
+        "slug": "pocket-bill",
+        "label": "小票账单",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-bill.svg"
+      },
+      {
+        "slug": "pocket-bill-solid",
+        "label": "小票账单",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-bill-solid.svg"
+      },
+      {
+        "slug": "pocket-pouch",
+        "label": "钱袋",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-pouch.svg"
+      },
+      {
+        "slug": "pocket-cash",
+        "label": "零用现金",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-cash.svg"
+      },
+      {
+        "slug": "pocket-cash-solid",
+        "label": "零用现金",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-cash-solid.svg"
+      },
+      {
+        "slug": "pocket-coins-stack",
+        "label": "储蓄余额",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/money/pocket-coins-stack.svg"
+      }
+    ]
+  },
+  {
+    "id": "nature",
+    "en": "Nature",
+    "zh": "动植物与自然",
+    "items": [
+      {
+        "slug": "grove-seed",
+        "label": "发芽",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-seed.svg"
+      },
+      {
+        "slug": "grove-leaf",
+        "label": "嫩叶",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-leaf.svg"
+      },
+      {
+        "slug": "grove-sprig",
+        "label": "枝叶",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-sprig.svg"
+      },
+      {
+        "slug": "grove-acorn",
+        "label": "橡果",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-acorn.svg"
+      },
+      {
+        "slug": "grove-pine",
+        "label": "松树",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-pine.svg"
+      },
+      {
+        "slug": "grove-oak",
+        "label": "大树",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-oak.svg"
+      },
+      {
+        "slug": "grove-bud",
+        "label": "含苞待放",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-bud.svg"
+      },
+      {
+        "slug": "grove-fungus",
+        "label": "林间蘑菇",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-fungus.svg"
+      },
+      {
+        "slug": "grove-cactus",
+        "label": "仙人掌",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-cactus.svg"
+      },
+      {
+        "slug": "grove-shell",
+        "label": "小蜗牛",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-shell.svg"
+      },
+      {
+        "slug": "grove-fish",
+        "label": "河鱼",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-fish.svg"
+      },
+      {
+        "slug": "grove-mountain",
+        "label": "远山",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/nature/grove-mountain.svg"
+      },
+      {
+        "slug": "nature-leaf-growth-solid",
+        "label": "蓬勃嫩叶",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/nature/nature-leaf-growth-solid.svg"
+      },
+      {
+        "slug": "nature-mushroom-cap-solid",
+        "label": "林下菌菇",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/nature/nature-mushroom-cap-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "notes",
+    "en": "Notes",
+    "zh": "笔记创作",
+    "items": [
+      {
+        "slug": "memo-journal",
+        "label": "日记本",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-journal.svg"
+      },
+      {
+        "slug": "memo-favourite",
+        "label": "收藏笔记",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-favourite.svg"
+      },
+      {
+        "slug": "memo-thought",
+        "label": "灵感笔记",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-thought.svg"
+      },
+      {
+        "slug": "memo-goal",
+        "label": "目标记录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-goal.svg"
+      },
+      {
+        "slug": "memo-binding",
+        "label": "活页记录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-binding.svg"
+      },
+      {
+        "slug": "memo-post-it",
+        "label": "折角便签",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-post-it.svg"
+      },
+      {
+        "slug": "memo-pen",
+        "label": "墨水笔",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-pen.svg"
+      },
+      {
+        "slug": "memo-pencil",
+        "label": "草稿铅笔",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-pencil.svg"
+      },
+      {
+        "slug": "memo-highlight",
+        "label": "荧光标记",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-highlight.svg"
+      },
+      {
+        "slug": "memo-quote",
+        "label": "语录摘抄",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-quote.svg"
+      },
+      {
+        "slug": "memo-outline",
+        "label": "写作提纲",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-outline.svg"
+      },
+      {
+        "slug": "memo-outline-solid",
+        "label": "写作提纲",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-outline-solid.svg"
+      },
+      {
+        "slug": "memo-page",
+        "label": "手账摊开",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notes/memo-page.svg"
+      },
+      {
+        "slug": "notes-journal-lines-solid",
+        "label": "内页日记",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notes/notes-journal-lines-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "notifications",
+    "en": "Notifications",
+    "zh": "通知提醒",
+    "items": [
+      {
+        "slug": "chime-ring",
+        "label": "来电铃声",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/chime-ring.svg"
+      },
+      {
+        "slug": "chime-sleep",
+        "label": "夜间免打扰",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/notifications/chime-sleep.svg"
+      },
+      {
+        "slug": "chime-urgent",
+        "label": "紧急提醒",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/chime-urgent.svg"
+      },
+      {
+        "slug": "chime-done",
+        "label": "已处理通知",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/chime-done.svg"
+      },
+      {
+        "slug": "chime-new",
+        "label": "订阅提醒",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/chime-new.svg"
+      },
+      {
+        "slug": "chime-silent",
+        "label": "静音通知",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/notifications/chime-silent.svg"
+      },
+      {
+        "slug": "chime-wake",
+        "label": "早起闹钟",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/chime-wake.svg"
+      },
+      {
+        "slug": "chime-announce",
+        "label": "广播公告",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/chime-announce.svg"
+      },
+      {
+        "slug": "chime-feed",
+        "label": "消息订阅",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/chime-feed.svg"
+      },
+      {
+        "slug": "chime-air",
+        "label": "实时播报",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/chime-air.svg"
+      },
+      {
+        "slug": "chime-countdown",
+        "label": "倒计时提醒",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/chime-countdown.svg"
+      },
+      {
+        "slug": "chime-inbox",
+        "label": "消息中心",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/notifications/chime-inbox.svg"
+      },
+      {
+        "slug": "notifications-bell-reading-solid",
+        "label": "铃声已读",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/notifications/notifications-bell-reading-solid.svg"
+      },
+      {
+        "slug": "notifications-center-tray-solid",
+        "label": "通知中心",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/notifications/notifications-center-tray-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "parts",
+    "en": "Parts",
+    "zh": "零件与部件",
+    "items": [
+      {
+        "slug": "workshop-cog",
+        "label": "机械齿轮",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-cog.svg"
+      },
+      {
+        "slug": "workshop-cog-solid",
+        "label": "机械齿轮",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-cog-solid.svg"
+      },
+      {
+        "slug": "workshop-nut",
+        "label": "六角螺母",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-nut.svg"
+      },
+      {
+        "slug": "workshop-nut-solid",
+        "label": "六角螺母",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-nut-solid.svg"
+      },
+      {
+        "slug": "workshop-screw",
+        "label": "螺丝钉",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-screw.svg"
+      },
+      {
+        "slug": "workshop-spanner",
+        "label": "维修扳手",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-spanner.svg"
+      },
+      {
+        "slug": "workshop-spanner-solid",
+        "label": "维修扳手",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-spanner-solid.svg"
+      },
+      {
+        "slug": "workshop-bearing",
+        "label": "滚珠轴承",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-bearing.svg"
+      },
+      {
+        "slug": "workshop-bearing-solid",
+        "label": "滚珠轴承",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-bearing-solid.svg"
+      },
+      {
+        "slug": "workshop-fan",
+        "label": "散热风扇",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-fan.svg"
+      },
+      {
+        "slug": "workshop-spring",
+        "label": "弹簧",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-spring.svg"
+      },
+      {
+        "slug": "workshop-magnet",
+        "label": "马蹄磁铁",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-magnet.svg"
+      },
+      {
+        "slug": "workshop-connector",
+        "label": "插头组件",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-connector.svg"
+      },
+      {
+        "slug": "workshop-relay",
+        "label": "电路开关",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-relay.svg"
+      },
+      {
+        "slug": "workshop-capacitor",
+        "label": "电容元件",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-capacitor.svg"
+      },
+      {
+        "slug": "workshop-resistor",
+        "label": "电阻元件",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/parts/workshop-resistor.svg"
+      }
+    ]
+  },
+  {
+    "id": "school",
+    "en": "School",
+    "zh": "学校与学习",
+    "items": [
+      {
+        "slug": "lesson-geometry",
+        "label": "几何课",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/lesson-geometry.svg"
+      },
+      {
+        "slug": "lesson-arithmetic",
+        "label": "口算课",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/lesson-arithmetic.svg"
+      },
+      {
+        "slug": "lesson-trends",
+        "label": "数据分析课",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/lesson-trends.svg"
+      },
+      {
+        "slug": "lesson-reading",
+        "label": "阅读课",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/lesson-reading.svg"
+      },
+      {
+        "slug": "exercise-handwriting",
+        "label": "习字练习",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/exercise-handwriting.svg"
+      },
+      {
+        "slug": "exercise-music",
+        "label": "乐理练习",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/exercise-music.svg"
+      },
+      {
+        "slug": "exercise-vocabulary",
+        "label": "生词本",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/exercise-vocabulary.svg"
+      },
+      {
+        "slug": "exercise-code",
+        "label": "编程练习",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/exercise-code.svg"
+      },
+      {
+        "slug": "exam-choices",
+        "label": "选择题",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/exam-choices.svg"
+      },
+      {
+        "slug": "exam-written",
+        "label": "简答题",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/exam-written.svg"
+      },
+      {
+        "slug": "exam-passed",
+        "label": "考试通过",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/exam-passed.svg"
+      },
+      {
+        "slug": "exam-scoring",
+        "label": "评分表",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/school/exam-scoring.svg"
+      },
+      {
+        "slug": "classroom-board-notes-solid",
+        "label": "课堂演示板",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/school/classroom-board-notes-solid.svg"
+      },
+      {
+        "slug": "school-reading-pages-solid",
+        "label": "翻开课本",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/school/school-reading-pages-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "search",
+    "en": "Search",
+    "zh": "搜索与查找",
+    "items": [
+      {
+        "slug": "query-caret",
+        "label": "输入关键词",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/query-caret.svg"
+      },
+      {
+        "slug": "query-clear",
+        "label": "清除查询",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/query-clear.svg"
+      },
+      {
+        "slug": "query-clear-solid",
+        "label": "清除查询",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/search/query-clear-solid.svg"
+      },
+      {
+        "slug": "query-voice",
+        "label": "语音查找",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/query-voice.svg"
+      },
+      {
+        "slug": "query-submit",
+        "label": "提交查询",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/query-submit.svg"
+      },
+      {
+        "slug": "scan-product-code",
+        "label": "扫条码查商品",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/scan-product-code.svg"
+      },
+      {
+        "slug": "scan-selection",
+        "label": "框选搜索",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/scan-selection.svg"
+      },
+      {
+        "slug": "scan-paragraph",
+        "label": "截图搜文字",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/scan-paragraph.svg"
+      },
+      {
+        "slug": "scan-scenery",
+        "label": "识别场景",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/scan-scenery.svg"
+      },
+      {
+        "slug": "matches-list",
+        "label": "结果列表",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/matches-list.svg"
+      },
+      {
+        "slug": "matches-images",
+        "label": "图片结果",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/matches-images.svg"
+      },
+      {
+        "slug": "matches-ranked",
+        "label": "按相关度排序",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/matches-ranked.svg"
+      },
+      {
+        "slug": "matches-suggest",
+        "label": "相关搜索建议",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/search/matches-suggest.svg"
+      },
+      {
+        "slug": "search-filtered-spot-solid",
+        "label": "搜索过滤结果",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/search/search-filtered-spot-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "security",
+    "en": "Security",
+    "zh": "安全权限",
+    "items": [
+      {
+        "slug": "safe-tumbler",
+        "label": "保险柜转盘",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/safe-tumbler.svg"
+      },
+      {
+        "slug": "safe-access",
+        "label": "保险柜授权",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/safe-access.svg"
+      },
+      {
+        "slug": "safe-keyhole",
+        "label": "保险柜锁孔",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/safe-keyhole.svg"
+      },
+      {
+        "slug": "safe-bars",
+        "label": "多重锁栓",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/safe-bars.svg"
+      },
+      {
+        "slug": "entry-checkpoint",
+        "label": "入口核验",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/entry-checkpoint.svg"
+      },
+      {
+        "slug": "entry-locked",
+        "label": "门禁锁定",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/security/entry-locked.svg"
+      },
+      {
+        "slug": "entry-staff",
+        "label": "员工通道",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/entry-staff.svg"
+      },
+      {
+        "slug": "entry-turnstile",
+        "label": "人行闸机",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/entry-turnstile.svg"
+      },
+      {
+        "slug": "credential-masked",
+        "label": "隐藏密码",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/credential-masked.svg"
+      },
+      {
+        "slug": "credential-token",
+        "label": "密钥登录",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/credential-token.svg"
+      },
+      {
+        "slug": "credential-expired",
+        "label": "凭证失效",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/credential-expired.svg"
+      },
+      {
+        "slug": "credential-prompt",
+        "label": "验证码输入",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/security/credential-prompt.svg"
+      },
+      {
+        "slug": "security-shield-approval-solid",
+        "label": "安全验证",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/security/security-shield-approval-solid.svg"
+      },
+      {
+        "slug": "security-key-vault-solid",
+        "label": "密钥保险箱",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/security/security-key-vault-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "settings",
+    "en": "Settings",
+    "zh": "系统设置",
+    "items": [
+      {
+        "slug": "pref-display",
+        "label": "显示偏好",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/pref-display.svg"
+      },
+      {
+        "slug": "pref-display-solid",
+        "label": "显示偏好",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/settings/pref-display-solid.svg"
+      },
+      {
+        "slug": "pref-volume",
+        "label": "音量设置",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/pref-volume.svg"
+      },
+      {
+        "slug": "pref-volume-solid",
+        "label": "音量设置",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/settings/pref-volume-solid.svg"
+      },
+      {
+        "slug": "pref-brightness",
+        "label": "亮度设置",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/pref-brightness.svg"
+      },
+      {
+        "slug": "pref-brightness-solid",
+        "label": "亮度设置",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/settings/pref-brightness-solid.svg"
+      },
+      {
+        "slug": "pref-network",
+        "label": "网络偏好",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/pref-network.svg"
+      },
+      {
+        "slug": "pref-network-solid",
+        "label": "网络偏好",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/settings/pref-network-solid.svg"
+      },
+      {
+        "slug": "dial-low",
+        "label": "低档位",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/dial-low.svg"
+      },
+      {
+        "slug": "dial-balanced",
+        "label": "中档位",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/dial-balanced.svg"
+      },
+      {
+        "slug": "dial-high",
+        "label": "高档位",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/dial-high.svg"
+      },
+      {
+        "slug": "dial-calibrate",
+        "label": "校准旋钮",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/dial-calibrate.svg"
+      },
+      {
+        "slug": "switch-exclusive",
+        "label": "互斥开关",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/switch-exclusive.svg"
+      },
+      {
+        "slug": "switch-enabled",
+        "label": "全部开启",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/switch-enabled.svg"
+      },
+      {
+        "slug": "switch-disabled",
+        "label": "全部关闭",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/settings/switch-disabled.svg"
+      },
+      {
+        "slug": "switch-priority-lanes",
+        "label": "优先启用",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/settings/switch-priority-lanes.svg"
+      }
+    ]
+  },
+  {
+    "id": "shopping",
+    "en": "Shopping",
+    "zh": "购物与商品",
+    "items": [
+      {
+        "slug": "store-pickup",
+        "label": "门店自提",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/store-pickup.svg"
+      },
+      {
+        "slug": "store-open",
+        "label": "门店营业",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/store-open.svg"
+      },
+      {
+        "slug": "store-closed",
+        "label": "门店打烊",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/store-closed.svg"
+      },
+      {
+        "slug": "store-display",
+        "label": "橱窗展示",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/store-display.svg"
+      },
+      {
+        "slug": "voucher-percent",
+        "label": "折扣券",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/voucher-percent.svg"
+      },
+      {
+        "slug": "voucher-percent-solid",
+        "label": "折扣券",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/shopping/voucher-percent-solid.svg"
+      },
+      {
+        "slug": "voucher-cut",
+        "label": "满减券",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/voucher-cut.svg"
+      },
+      {
+        "slug": "voucher-cut-solid",
+        "label": "满减券",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/shopping/voucher-cut-solid.svg"
+      },
+      {
+        "slug": "voucher-claimed",
+        "label": "已领优惠券",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/voucher-claimed.svg"
+      },
+      {
+        "slug": "voucher-claimed-solid",
+        "label": "已领优惠券",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/shopping/voucher-claimed-solid.svg"
+      },
+      {
+        "slug": "voucher-expiry",
+        "label": "限时优惠券",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/voucher-expiry.svg"
+      },
+      {
+        "slug": "voucher-expiry-solid",
+        "label": "限时优惠券",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/shopping/voucher-expiry-solid.svg"
+      },
+      {
+        "slug": "box-fragile",
+        "label": "易碎品",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/box-fragile.svg"
+      },
+      {
+        "slug": "box-upright",
+        "label": "保持向上",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/box-upright.svg"
+      },
+      {
+        "slug": "box-return",
+        "label": "包裹退回",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/box-return.svg"
+      },
+      {
+        "slug": "box-sealed",
+        "label": "封箱",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/shopping/box-sealed.svg"
+      }
+    ]
+  },
+  {
+    "id": "sports",
+    "en": "Sports",
+    "zh": "运动赛事",
+    "items": [
+      {
+        "slug": "court-football",
+        "label": "足球场地",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/court-football.svg"
+      },
+      {
+        "slug": "court-tennis",
+        "label": "网球场地",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/court-tennis.svg"
+      },
+      {
+        "slug": "court-basketball",
+        "label": "篮球场地",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/court-basketball.svg"
+      },
+      {
+        "slug": "court-volleyball",
+        "label": "排球场地",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/court-volleyball.svg"
+      },
+      {
+        "slug": "cup-winner",
+        "label": "冠军奖杯",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/cup-winner.svg"
+      },
+      {
+        "slug": "cup-best",
+        "label": "最佳表现",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/cup-best.svg"
+      },
+      {
+        "slug": "cup-team",
+        "label": "团体赛奖杯",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/cup-team.svg"
+      },
+      {
+        "slug": "cup-qualified",
+        "label": "晋级奖杯",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/cup-qualified.svg"
+      },
+      {
+        "slug": "track-lanes",
+        "label": "田径跑道",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/track-lanes.svg"
+      },
+      {
+        "slug": "court-whistle",
+        "label": "裁判哨",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/court-whistle.svg"
+      },
+      {
+        "slug": "court-whistle-solid",
+        "label": "裁判哨",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/sports/court-whistle-solid.svg"
+      },
+      {
+        "slug": "basket-hoop",
+        "label": "篮球篮筐",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/basket-hoop.svg"
+      },
+      {
+        "slug": "fitness-rope",
+        "label": "跳绳训练",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/sports/fitness-rope.svg"
+      },
+      {
+        "slug": "sports-finish-flag-solid",
+        "label": "终点旗",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/sports/sports-finish-flag-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "text-formatting",
+    "en": "Text Formatting",
+    "zh": "文字排版",
+    "items": [
+      {
+        "slug": "paragraph-ragged-left",
+        "label": "左对齐段落",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/paragraph-ragged-left.svg"
+      },
+      {
+        "slug": "paragraph-ragged-right",
+        "label": "右对齐段落",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/paragraph-ragged-right.svg"
+      },
+      {
+        "slug": "paragraph-center",
+        "label": "段落居中",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/paragraph-center.svg"
+      },
+      {
+        "slug": "paragraph-first-indent",
+        "label": "首行缩进",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/paragraph-first-indent.svg"
+      },
+      {
+        "slug": "type-baseline",
+        "label": "基线对齐",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-baseline.svg"
+      },
+      {
+        "slug": "type-descender",
+        "label": "下伸字母",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-descender.svg"
+      },
+      {
+        "slug": "type-superscript",
+        "label": "上标指数",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-superscript.svg"
+      },
+      {
+        "slug": "type-caption",
+        "label": "图注样式",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/type-caption.svg"
+      },
+      {
+        "slug": "text-wrap-left",
+        "label": "图片左绕排",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/text-wrap-left.svg"
+      },
+      {
+        "slug": "text-wrap-right",
+        "label": "图片右绕排",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/text-wrap-right.svg"
+      },
+      {
+        "slug": "text-pull-quote",
+        "label": "段落引文",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/text-pull-quote.svg"
+      },
+      {
+        "slug": "text-line-spacing",
+        "label": "行间距调节",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/text-line-spacing.svg"
+      },
+      {
+        "slug": "format-paragraph-hang-solid",
+        "label": "悬挂缩进",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/format-paragraph-hang-solid.svg"
+      },
+      {
+        "slug": "format-highlight-band-solid",
+        "label": "段落高亮",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/format-highlight-band-solid.svg"
+      },
+      {
+        "slug": "format-glyph-cap-solid",
+        "label": "首字下沉",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/text-formatting/format-glyph-cap-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "time",
+    "en": "Time",
+    "zh": "日期与时间",
+    "items": [
+      {
+        "slug": "stopwatch-start",
+        "label": "开始计时",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/stopwatch-start.svg"
+      },
+      {
+        "slug": "stopwatch-hold",
+        "label": "暂停计时",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/stopwatch-hold.svg"
+      },
+      {
+        "slug": "stopwatch-lap",
+        "label": "分段计时",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/stopwatch-lap.svg"
+      },
+      {
+        "slug": "stopwatch-done",
+        "label": "计时完成",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/stopwatch-done.svg"
+      },
+      {
+        "slug": "calendar-range",
+        "label": "选定日期段",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/calendar-range.svg"
+      },
+      {
+        "slug": "calendar-weekend",
+        "label": "周末日程",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/calendar-weekend.svg"
+      },
+      {
+        "slug": "calendar-confirmed",
+        "label": "已约时间",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/calendar-confirmed.svg"
+      },
+      {
+        "slug": "calendar-next",
+        "label": "下个日期",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/calendar-next.svg"
+      },
+      {
+        "slug": "time-window",
+        "label": "可用时段",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/time-window.svg"
+      },
+      {
+        "slug": "time-range-open",
+        "label": "起止时间",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/time-range-open.svg"
+      },
+      {
+        "slug": "time-lapse",
+        "label": "延时拍摄",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/time-lapse.svg"
+      },
+      {
+        "slug": "time-next-alarm",
+        "label": "下次响铃",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/time/time-next-alarm.svg"
+      },
+      {
+        "slug": "time-countdown-dial-solid",
+        "label": "倒计时表盘",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/time/time-countdown-dial-solid.svg"
+      },
+      {
+        "slug": "time-calendar-reminder-solid",
+        "label": "日历计时",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/time/time-calendar-reminder-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "en": "Tools",
+    "zh": "工具与维修",
+    "items": [
+      {
+        "slug": "rule-metric",
+        "label": "公制直尺",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/rule-metric.svg"
+      },
+      {
+        "slug": "spirit-level",
+        "label": "水平仪",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/spirit-level.svg"
+      },
+      {
+        "slug": "angle-guide",
+        "label": "直角靠尺",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/angle-guide.svg"
+      },
+      {
+        "slug": "angle-guide-solid",
+        "label": "直角靠尺",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tools/angle-guide-solid.svg"
+      },
+      {
+        "slug": "drafting-guides",
+        "label": "绘图模板",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/drafting-guides.svg"
+      },
+      {
+        "slug": "paint-roller-wide",
+        "label": "宽滚筒刷",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/paint-roller-wide.svg"
+      },
+      {
+        "slug": "paint-flat-brush",
+        "label": "平头画刷",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/paint-flat-brush.svg"
+      },
+      {
+        "slug": "paint-sample",
+        "label": "色板比对",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/paint-sample.svg"
+      },
+      {
+        "slug": "paint-dropper",
+        "label": "取色滴管",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/paint-dropper.svg"
+      },
+      {
+        "slug": "repair-driver",
+        "label": "维修起子",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/repair-driver.svg"
+      },
+      {
+        "slug": "repair-wrench",
+        "label": "开口扳手",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/repair-wrench.svg"
+      },
+      {
+        "slug": "repair-nut",
+        "label": "六角螺母",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/repair-nut.svg"
+      },
+      {
+        "slug": "repair-nut-solid",
+        "label": "六角螺母",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tools/repair-nut-solid.svg"
+      },
+      {
+        "slug": "repair-ring-key",
+        "label": "套筒工具",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tools/repair-ring-key.svg"
+      }
+    ]
+  },
+  {
+    "id": "ui",
+    "en": "UI",
+    "zh": "界面组件",
+    "items": [
+      {
+        "slug": "view-master-detail",
+        "label": "左右详情布局",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/view-master-detail.svg"
+      },
+      {
+        "slug": "view-status-bar",
+        "label": "底部状态栏",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/view-status-bar.svg"
+      },
+      {
+        "slug": "view-split-rows",
+        "label": "上下分栏",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/view-split-rows.svg"
+      },
+      {
+        "slug": "view-dialog",
+        "label": "弹窗布局",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/view-dialog.svg"
+      },
+      {
+        "slug": "nav-breadcrumb",
+        "label": "路径导航",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/nav-breadcrumb.svg"
+      },
+      {
+        "slug": "nav-pager",
+        "label": "分页导航",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/nav-pager.svg"
+      },
+      {
+        "slug": "nav-tabs-raised",
+        "label": "标签页导航",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/nav-tabs-raised.svg"
+      },
+      {
+        "slug": "nav-drawer",
+        "label": "抽屉菜单",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/nav-drawer.svg"
+      },
+      {
+        "slug": "widget-stepper",
+        "label": "数字步进器",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/widget-stepper.svg"
+      },
+      {
+        "slug": "widget-slider",
+        "label": "范围滑杆",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/widget-slider.svg"
+      },
+      {
+        "slug": "widget-accordion",
+        "label": "折叠面板",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/widget-accordion.svg"
+      },
+      {
+        "slug": "widget-drag",
+        "label": "拖动排序",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/ui/widget-drag.svg"
+      },
+      {
+        "slug": "ui-workspace-grid-solid",
+        "label": "工作区面板",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/ui/ui-workspace-grid-solid.svg"
+      },
+      {
+        "slug": "ui-toggle-checked-solid",
+        "label": "已启用开关",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/ui/ui-toggle-checked-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "users",
+    "en": "Users",
+    "zh": "用户与角色",
+    "items": [
+      {
+        "slug": "profile-tie",
+        "label": "职业头像",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/profile-tie.svg"
+      },
+      {
+        "slug": "profile-headphones",
+        "label": "客服头像",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/profile-headphones.svg"
+      },
+      {
+        "slug": "profile-hat",
+        "label": "毕业生头像",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/profile-hat.svg"
+      },
+      {
+        "slug": "profile-glasses",
+        "label": "眼镜头像",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/profile-glasses.svg"
+      },
+      {
+        "slug": "contact-phone",
+        "label": "电话名片",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/contact-phone.svg"
+      },
+      {
+        "slug": "contact-phone-solid",
+        "label": "电话名片",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/users/contact-phone-solid.svg"
+      },
+      {
+        "slug": "contact-address",
+        "label": "地址名片",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/contact-address.svg"
+      },
+      {
+        "slug": "contact-address-solid",
+        "label": "地址名片",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/users/contact-address-solid.svg"
+      },
+      {
+        "slug": "contact-lines",
+        "label": "详细名片",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/contact-lines.svg"
+      },
+      {
+        "slug": "contact-lines-solid",
+        "label": "详细名片",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/users/contact-lines-solid.svg"
+      },
+      {
+        "slug": "contact-approved",
+        "label": "认证名片",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/users/contact-approved.svg"
+      },
+      {
+        "slug": "contact-approved-solid",
+        "label": "认证名片",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/users/contact-approved-solid.svg"
+      },
+      {
+        "slug": "group-mentoring",
+        "label": "一对一辅导",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/group-mentoring.svg"
+      },
+      {
+        "slug": "group-discussion",
+        "label": "群组讨论",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/group-discussion.svg"
+      },
+      {
+        "slug": "group-handoff",
+        "label": "转交成员",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/group-handoff.svg"
+      },
+      {
+        "slug": "group-lead",
+        "label": "团队负责人",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/users/group-lead.svg"
+      }
+    ]
+  },
+  {
+    "id": "video",
+    "en": "Video",
+    "zh": "视频与播放",
+    "items": [
+      {
+        "slug": "clip-play",
+        "label": "播放片段",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/clip-play.svg"
+      },
+      {
+        "slug": "clip-pause",
+        "label": "暂停片段",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/clip-pause.svg"
+      },
+      {
+        "slug": "clip-end",
+        "label": "结束片段",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/clip-end.svg"
+      },
+      {
+        "slug": "clip-record",
+        "label": "录制片段",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/clip-record.svg"
+      },
+      {
+        "slug": "slate-take",
+        "label": "拍摄场次",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/slate-take.svg"
+      },
+      {
+        "slug": "slate-play",
+        "label": "场记预览",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/slate-play.svg"
+      },
+      {
+        "slug": "slate-audio",
+        "label": "同步录音",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/slate-audio.svg"
+      },
+      {
+        "slug": "slate-approved",
+        "label": "镜头通过",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/video/slate-approved.svg"
+      },
+      {
+        "slug": "timeline-in",
+        "label": "设置入点",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/timeline-in.svg"
+      },
+      {
+        "slug": "timeline-out",
+        "label": "设置出点",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/timeline-out.svg"
+      },
+      {
+        "slug": "timeline-key",
+        "label": "插入关键帧",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/timeline-key.svg"
+      },
+      {
+        "slug": "timeline-trim",
+        "label": "剪辑区间",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/video/timeline-trim.svg"
+      },
+      {
+        "slug": "video-caption-card-solid",
+        "label": "内嵌字幕",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/video/video-caption-card-solid.svg"
+      },
+      {
+        "slug": "video-clip-timeline-solid",
+        "label": "视频片段轨道",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/video/video-clip-timeline-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "weather",
+    "en": "Weather",
+    "zh": "天气气象",
+    "items": [
+      {
+        "slug": "forecast-drizzle",
+        "label": "零星小雨",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/forecast-drizzle.svg"
+      },
+      {
+        "slug": "forecast-showers",
+        "label": "阵雨",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/forecast-showers.svg"
+      },
+      {
+        "slug": "forecast-thunder",
+        "label": "雷雨",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/forecast-thunder.svg"
+      },
+      {
+        "slug": "forecast-fog",
+        "label": "云下薄雾",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/forecast-fog.svg"
+      },
+      {
+        "slug": "sun-horizon",
+        "label": "日照时段",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/sun-horizon.svg"
+      },
+      {
+        "slug": "sun-upward",
+        "label": "日出时间",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/sun-upward.svg"
+      },
+      {
+        "slug": "sun-downward",
+        "label": "日落时间",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/sun-downward.svg"
+      },
+      {
+        "slug": "sun-coast",
+        "label": "海面日照",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/sun-coast.svg"
+      },
+      {
+        "slug": "temp-rising",
+        "label": "升温",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/temp-rising.svg"
+      },
+      {
+        "slug": "temp-falling",
+        "label": "降温",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/temp-falling.svg"
+      },
+      {
+        "slug": "temp-scale",
+        "label": "温度刻度",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/temp-scale.svg"
+      },
+      {
+        "slug": "temp-dew",
+        "label": "露点温度",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/weather/temp-dew.svg"
+      },
+      {
+        "slug": "weather-showers-cloud-solid",
+        "label": "阵雨",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/weather/weather-showers-cloud-solid.svg"
+      },
+      {
+        "slug": "weather-clearing-sun-solid",
+        "label": "晴间多云",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/weather/weather-clearing-sun-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "tables",
+    "en": "Tables & Data",
+    "zh": "表格与数据",
+    "items": [
+      {
+        "slug": "grid-freeze-row",
+        "label": "冻结首行",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-freeze-row.svg"
+      },
+      {
+        "slug": "grid-freeze-row-solid",
+        "label": "冻结首行",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-freeze-row-solid.svg"
+      },
+      {
+        "slug": "grid-freeze-column",
+        "label": "冻结首列",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-freeze-column.svg"
+      },
+      {
+        "slug": "grid-freeze-column-solid",
+        "label": "冻结首列",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-freeze-column-solid.svg"
+      },
+      {
+        "slug": "grid-freeze-cross",
+        "label": "冻结行列",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-freeze-cross.svg"
+      },
+      {
+        "slug": "grid-freeze-cross-solid",
+        "label": "冻结行列",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-freeze-cross-solid.svg"
+      },
+      {
+        "slug": "grid-merge-cells",
+        "label": "合并单元格",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-merge-cells.svg"
+      },
+      {
+        "slug": "grid-merge-cells-solid",
+        "label": "合并单元格",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-merge-cells-solid.svg"
+      },
+      {
+        "slug": "grid-split-cell",
+        "label": "拆分单元格",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-split-cell.svg"
+      },
+      {
+        "slug": "grid-split-cell-solid",
+        "label": "拆分单元格",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-split-cell-solid.svg"
+      },
+      {
+        "slug": "grid-pivot-matrix",
+        "label": "数据透视表",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-pivot-matrix.svg"
+      },
+      {
+        "slug": "grid-pivot-matrix-solid",
+        "label": "数据透视表",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-pivot-matrix-solid.svg"
+      },
+      {
+        "slug": "grid-conditional-format",
+        "label": "条件格式",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-conditional-format.svg"
+      },
+      {
+        "slug": "grid-conditional-format-solid",
+        "label": "条件格式",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-conditional-format-solid.svg"
+      },
+      {
+        "slug": "grid-cell-trend",
+        "label": "单元格趋势",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-cell-trend.svg"
+      },
+      {
+        "slug": "grid-cell-trend-solid",
+        "label": "单元格趋势",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-cell-trend-solid.svg"
+      },
+      {
+        "slug": "grid-column-filter",
+        "label": "列条件筛选",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-column-filter.svg"
+      },
+      {
+        "slug": "grid-column-filter-solid",
+        "label": "列条件筛选",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-column-filter-solid.svg"
+      },
+      {
+        "slug": "grid-sort-ascending",
+        "label": "表格升序",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-sort-ascending.svg"
+      },
+      {
+        "slug": "grid-sort-ascending-solid",
+        "label": "表格升序",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-sort-ascending-solid.svg"
+      },
+      {
+        "slug": "grid-sort-descending",
+        "label": "表格降序",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-sort-descending.svg"
+      },
+      {
+        "slug": "grid-sort-descending-solid",
+        "label": "表格降序",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-sort-descending-solid.svg"
+      },
+      {
+        "slug": "grid-group-rows",
+        "label": "分组行",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-group-rows.svg"
+      },
+      {
+        "slug": "grid-group-rows-solid",
+        "label": "分组行",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-group-rows-solid.svg"
+      },
+      {
+        "slug": "grid-select-range",
+        "label": "选中区域",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-select-range.svg"
+      },
+      {
+        "slug": "grid-select-range-solid",
+        "label": "选中区域",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-select-range-solid.svg"
+      },
+      {
+        "slug": "grid-total-row",
+        "label": "汇总行",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-total-row.svg"
+      },
+      {
+        "slug": "grid-total-row-solid",
+        "label": "汇总行",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-total-row-solid.svg"
+      },
+      {
+        "slug": "grid-add-row",
+        "label": "插入行",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-add-row.svg"
+      },
+      {
+        "slug": "grid-add-row-solid",
+        "label": "插入行",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-add-row-solid.svg"
+      },
+      {
+        "slug": "grid-add-column",
+        "label": "插入列",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-add-column.svg"
+      },
+      {
+        "slug": "grid-add-column-solid",
+        "label": "插入列",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-add-column-solid.svg"
+      },
+      {
+        "slug": "grid-hide-column",
+        "label": "隐藏列",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-hide-column.svg"
+      },
+      {
+        "slug": "grid-hide-column-solid",
+        "label": "隐藏列",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-hide-column-solid.svg"
+      },
+      {
+        "slug": "grid-resize-column",
+        "label": "调整列宽",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-resize-column.svg"
+      },
+      {
+        "slug": "grid-resize-column-solid",
+        "label": "调整列宽",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-resize-column-solid.svg"
+      },
+      {
+        "slug": "grid-banded-rows",
+        "label": "交替行底色",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-banded-rows.svg"
+      },
+      {
+        "slug": "grid-banded-rows-solid",
+        "label": "交替行底色",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-banded-rows-solid.svg"
+      },
+      {
+        "slug": "grid-drop-row",
+        "label": "拖动排序行",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-drop-row.svg"
+      },
+      {
+        "slug": "grid-drop-row-solid",
+        "label": "拖动排序行",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-drop-row-solid.svg"
+      },
+      {
+        "slug": "grid-validate-cell",
+        "label": "单元格校验",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-validate-cell.svg"
+      },
+      {
+        "slug": "grid-validate-cell-solid",
+        "label": "单元格校验",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-validate-cell-solid.svg"
+      },
+      {
+        "slug": "grid-database-relate",
+        "label": "数据表关联",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-database-relate.svg"
+      },
+      {
+        "slug": "grid-database-relate-solid",
+        "label": "数据表关联",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/tables/grid-database-relate-solid.svg"
+      },
+      {
+        "slug": "grid-csv-export",
+        "label": "导出表格 CSV",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/tables/grid-csv-export.svg"
+      },
+      {
+        "slug": "grid-csv-export-solid",
+        "label": "导出表格 CSV",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/tables/grid-csv-export-solid.svg"
+      },
+      {
+        "slug": "grid-csv-import",
+        "label": "导入表格 CSV",
+        "style": "line",
+        "kind": "status",
+        "file": "icons/variants/tables/grid-csv-import.svg"
+      },
+      {
+        "slug": "grid-csv-import-solid",
+        "label": "导入表格 CSV",
+        "style": "solid",
+        "kind": "status",
+        "file": "icons/variants/tables/grid-csv-import-solid.svg"
+      }
+    ]
+  },
+  {
+    "id": "accessibility",
+    "en": "Accessibility",
+    "zh": "无障碍",
+    "items": [
+      {
+        "slug": "access-keyboard-nav",
+        "label": "键盘导航",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-keyboard-nav.svg"
+      },
+      {
+        "slug": "access-keyboard-nav-solid",
+        "label": "键盘导航",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-keyboard-nav-solid.svg"
+      },
+      {
+        "slug": "access-focus-visible",
+        "label": "键盘焦点",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-focus-visible.svg"
+      },
+      {
+        "slug": "access-focus-visible-solid",
+        "label": "键盘焦点",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-focus-visible-solid.svg"
+      },
+      {
+        "slug": "access-contrast",
+        "label": "高对比度",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-contrast.svg"
+      },
+      {
+        "slug": "access-contrast-solid",
+        "label": "高对比度",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-contrast-solid.svg"
+      },
+      {
+        "slug": "access-captioning",
+        "label": "闭合字幕",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-captioning.svg"
+      },
+      {
+        "slug": "access-captioning-solid",
+        "label": "闭合字幕",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-captioning-solid.svg"
+      },
+      {
+        "slug": "access-subtitle-lines",
+        "label": "字幕显示",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-subtitle-lines.svg"
+      },
+      {
+        "slug": "access-subtitle-lines-solid",
+        "label": "字幕显示",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-subtitle-lines-solid.svg"
+      },
+      {
+        "slug": "access-reduced-motion",
+        "label": "减少动态",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-reduced-motion.svg"
+      },
+      {
+        "slug": "access-reduced-motion-solid",
+        "label": "减少动态",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-reduced-motion-solid.svg"
+      },
+      {
+        "slug": "access-screen-reader",
+        "label": "屏幕阅读器",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-screen-reader.svg"
+      },
+      {
+        "slug": "access-screen-reader-solid",
+        "label": "屏幕阅读器",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-screen-reader-solid.svg"
+      },
+      {
+        "slug": "access-audio-description",
+        "label": "音频描述",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-audio-description.svg"
+      },
+      {
+        "slug": "access-audio-description-solid",
+        "label": "音频描述",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-audio-description-solid.svg"
+      },
+      {
+        "slug": "access-text-scale",
+        "label": "放大文字",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-text-scale.svg"
+      },
+      {
+        "slug": "access-text-scale-solid",
+        "label": "放大文字",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-text-scale-solid.svg"
+      },
+      {
+        "slug": "access-zoom-region",
+        "label": "放大焦点区域",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-zoom-region.svg"
+      },
+      {
+        "slug": "access-zoom-region-solid",
+        "label": "放大焦点区域",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-zoom-region-solid.svg"
+      },
+      {
+        "slug": "access-hearing-assist",
+        "label": "听力辅助",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-hearing-assist.svg"
+      },
+      {
+        "slug": "access-hearing-assist-solid",
+        "label": "听力辅助",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-hearing-assist-solid.svg"
+      },
+      {
+        "slug": "access-visual-mode",
+        "label": "视觉模式",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-visual-mode.svg"
+      },
+      {
+        "slug": "access-visual-mode-solid",
+        "label": "视觉模式",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-visual-mode-solid.svg"
+      },
+      {
+        "slug": "access-cognitive-simplify",
+        "label": "简洁显示",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-cognitive-simplify.svg"
+      },
+      {
+        "slug": "access-cognitive-simplify-solid",
+        "label": "简洁显示",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-cognitive-simplify-solid.svg"
+      },
+      {
+        "slug": "access-touch-target",
+        "label": "扩大触控区",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-touch-target.svg"
+      },
+      {
+        "slug": "access-touch-target-solid",
+        "label": "扩大触控区",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-touch-target-solid.svg"
+      },
+      {
+        "slug": "access-keyboard-skip",
+        "label": "键盘跳过",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-keyboard-skip.svg"
+      },
+      {
+        "slug": "access-keyboard-skip-solid",
+        "label": "键盘跳过",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-keyboard-skip-solid.svg"
+      },
+      {
+        "slug": "access-reading-guide",
+        "label": "阅读辅助线",
+        "style": "line",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-reading-guide.svg"
+      },
+      {
+        "slug": "access-reading-guide-solid",
+        "label": "阅读辅助线",
+        "style": "solid",
+        "kind": "plain",
+        "file": "icons/variants/accessibility/access-reading-guide-solid.svg"
+      }
+    ]
+  }
+]

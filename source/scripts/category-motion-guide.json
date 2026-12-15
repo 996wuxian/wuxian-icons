@@ -1,0 +1,520 @@
+{
+ "arrows": [
+  {
+   "base": "arrow-right",
+   "zh": "继续前进",
+   "description": "右箭头轻推，提示进入下一步。",
+   "effect": "nudge"
+  },
+  {
+   "base": "chevrons-up",
+   "zh": "回到顶部",
+   "description": "双箭头向上跳动，提示快速返回页首。",
+   "effect": "lift"
+  }
+ ],
+ "arrows-action": [
+  {
+   "base": "rotate-clockwise",
+   "zh": "顺时针旋转",
+   "description": "示意图片或画布的旋转方向。",
+   "effect": "spin"
+  },
+  {
+   "base": "arrows-maximize",
+   "zh": "展开预览",
+   "description": "四角箭头弹出，提示进入全屏视图。",
+   "effect": "pop"
+  }
+ ],
+ "astronomy": [
+  {
+   "base": "stars",
+   "zh": "星光闪烁",
+   "description": "星群闪亮，提示夜间观星或稀有发现。",
+   "effect": "spark"
+  },
+  {
+   "base": "planet",
+   "zh": "星球探测",
+   "description": "带环行星轻轻倾斜，提示切换天体视角。",
+   "effect": "tilt"
+  }
+ ],
+ "building": [
+  {
+   "base": "building-lighthouse",
+   "zh": "灯塔引航",
+   "description": "灯塔明暗交替，标出导航中的重要地标。",
+   "effect": "blink"
+  },
+  {
+   "base": "hotel-service",
+   "zh": "前台呼叫",
+   "description": "服务铃左右摆动，表示正在呼叫酒店前台。",
+   "effect": "swing"
+  }
+ ],
+ "business": [
+  {
+   "base": "rubber-stamp",
+   "zh": "审批盖章",
+   "description": "印章轻弹，确认审批已通过。",
+   "effect": "pop"
+  },
+  {
+   "base": "chart-line",
+   "zh": "业绩增长",
+   "description": "趋势图上扬，提示本期业绩增长。",
+   "effect": "lift"
+  }
+ ],
+ "call": [
+  {
+   "base": "phone",
+   "zh": "来电响铃",
+   "description": "听筒来回振动，提示接听来电。",
+   "effect": "swing"
+  },
+  {
+   "base": "microphone",
+   "zh": "语音采集",
+   "description": "麦克风规律呼吸，表示正在收音。",
+   "effect": "breathe"
+  }
+ ],
+ "devices": [
+  {
+   "base": "device-gamepad",
+   "zh": "手柄操控",
+   "description": "手柄轻轻倾斜，提示可使用体感操作。",
+   "effect": "tilt"
+  },
+  {
+   "base": "printer",
+   "zh": "正在打印",
+   "description": "打印机节奏分明地跳动，表示正在逐页输出。",
+   "effect": "step"
+  }
+ ],
+ "faces": [
+  {
+   "base": "mood-surprised",
+   "zh": "惊喜表情",
+   "description": "惊讶脸突然弹出，适合意外奖励或新发现。",
+   "effect": "pop"
+  },
+  {
+   "base": "mood-confused",
+   "zh": "歪头疑惑",
+   "description": "表情轻轻歪头，适合无法识别的输入或提问。",
+   "effect": "tilt"
+  }
+ ],
+ "files": [
+  {
+   "base": "file-text",
+   "zh": "文档识别",
+   "description": "扫过文本页，表示正在识别文档内容。",
+   "effect": "scan"
+  },
+  {
+   "base": "file-music",
+   "zh": "音频试听",
+   "description": "音乐文件跟着节奏摇摆，表示正在试听。",
+   "effect": "wave"
+  }
+ ],
+ "folders": [
+  {
+   "base": "folder-open",
+   "zh": "打开目录",
+   "description": "文件夹向上抬起，提示正在展开目录。",
+   "effect": "lift"
+  },
+  {
+   "base": "folders",
+   "zh": "批量整理",
+   "description": "叠放的文件夹分步跳动，表示正在整理多个目录。",
+   "effect": "step"
+  }
+ ],
+ "food": [
+  {
+   "base": "cake",
+   "zh": "生日祝福",
+   "description": "蛋糕闪亮登场，适合生日提醒或纪念日。",
+   "effect": "spark"
+  },
+  {
+   "base": "bubble-tea",
+   "zh": "奶茶摇匀",
+   "description": "饮料杯左右轻摇，提醒饮用前摇匀。",
+   "effect": "swing"
+  }
+ ],
+ "hands": [
+  {
+   "base": "hand-stop",
+   "zh": "挥手欢迎",
+   "description": "张开的手掌轻轻挥动，适合欢迎新用户。",
+   "effect": "wave"
+  },
+  {
+   "base": "fingerprint-scan",
+   "zh": "指纹核验",
+   "description": "扫过指纹纹路，表示正在验证身份。",
+   "effect": "scan"
+  }
+ ],
+ "home": [
+  {
+   "base": "rocking-chair",
+   "zh": "摇椅轻晃",
+   "description": "摇椅来回轻晃，适合休息模式。",
+   "effect": "swing"
+  },
+  {
+   "base": "bulb",
+   "zh": "灯泡点亮",
+   "description": "灯泡闪亮一下，提示开灯成功。",
+   "effect": "spark"
+  }
+ ],
+ "it": [
+  {
+   "base": "terminal",
+   "zh": "终端待命",
+   "description": "终端间歇闪动，提示可以输入命令。",
+   "effect": "blink"
+  },
+  {
+   "base": "bug",
+   "zh": "排查故障",
+   "description": "扫过小虫图标，表示正在检查代码。",
+   "effect": "scan"
+  }
+ ],
+ "like": [
+  {
+   "base": "hearts",
+   "zh": "送出喜欢",
+   "description": "爱心弹起，回应双击点赞。",
+   "effect": "pop"
+  },
+  {
+   "base": "stars",
+   "zh": "星光好评",
+   "description": "星星闪亮，庆祝收到好评。",
+   "effect": "spark"
+  }
+ ],
+ "list": [
+  {
+   "base": "checklist",
+   "zh": "核对清单",
+   "description": "扫过清单，表示正在核对各项。",
+   "effect": "scan"
+  },
+  {
+   "base": "grip-vertical",
+   "zh": "拖动排序",
+   "description": "拖动手柄轻轻上浮，提示可以调整顺序。",
+   "effect": "lift"
+  }
+ ],
+ "map": [
+  {
+   "base": "compass",
+   "zh": "校准方向",
+   "description": "指南针轻转回正，表示正在校准方向。",
+   "effect": "tilt"
+  },
+  {
+   "base": "current-location",
+   "zh": "实时定位",
+   "description": "定位圈缓慢缩放，指示当前位置。",
+   "effect": "breathe"
+  }
+ ],
+ "medicine": [
+  {
+   "base": "lungs",
+   "zh": "呼吸训练",
+   "description": "肺部缓慢扩张和收缩，带着用户调整呼吸。",
+   "effect": "breathe"
+  },
+  {
+   "base": "ambulance",
+   "zh": "救护出发",
+   "description": "救护车向前一动，表示已经出发。",
+   "effect": "nudge"
+  }
+ ],
+ "messages": [
+  {
+   "base": "message-dots",
+   "zh": "正在输入",
+   "description": "气泡轻轻起伏，表示对方正在输入。",
+   "effect": "wave"
+  },
+  {
+   "base": "mail",
+   "zh": "新邮件到达",
+   "description": "信封向上浮起，提示收到新邮件。",
+   "effect": "lift"
+  }
+ ],
+ "money": [
+  {
+   "base": "transfer",
+   "zh": "转账处理中",
+   "description": "转账箭头向前推进，表示资金正在划转。",
+   "effect": "nudge"
+  },
+  {
+   "base": "cash-coin",
+   "zh": "收款到账",
+   "description": "现金和硬币弹起，提示款项到账。",
+   "effect": "pop"
+  }
+ ],
+ "nature": [
+  {
+   "base": "leaf",
+   "zh": "微风拂叶",
+   "description": "叶片迎风轻摆，适合作为自然场景的点缀。",
+   "effect": "swing"
+  },
+  {
+   "base": "seedling",
+   "zh": "幼苗生长",
+   "description": "小苗轻轻向上长，庆祝成长进度更新。",
+   "effect": "lift"
+  }
+ ],
+ "notes": [
+  {
+   "base": "eraser",
+   "zh": "擦除笔迹",
+   "description": "橡皮轻轻滑动，表示正在擦除笔迹。",
+   "effect": "nudge"
+  },
+  {
+   "base": "bookmark",
+   "zh": "书签已存",
+   "description": "书签轻弹一下，确认已保存阅读位置。",
+   "effect": "pop"
+  }
+ ],
+ "notifications": [
+  {
+   "base": "alarm",
+   "zh": "闹钟响起",
+   "description": "闹钟左右摇晃，提示预定时间已到。",
+   "effect": "swing"
+  },
+  {
+   "base": "broadcast",
+   "zh": "实时播报",
+   "description": "信号起伏，提示正在接收实时播报。",
+   "effect": "wave"
+  }
+ ],
+ "parts": [
+  {
+   "base": "settings",
+   "zh": "齿轮运转",
+   "description": "齿轮旋转，表示正在应用设置。",
+   "effect": "spin"
+  },
+  {
+   "base": "hammer",
+   "zh": "敲击安装",
+   "description": "锤子倾斜敲下，表示正在安装组件。",
+   "effect": "tilt"
+  }
+ ],
+ "school": [
+  {
+   "base": "trophy",
+   "zh": "获奖时刻",
+   "description": "奖杯闪亮，庆祝取得学习成就。",
+   "effect": "spark"
+  },
+  {
+   "base": "ball-basketball",
+   "zh": "篮球起跳",
+   "description": "篮球上下弹跳，提示课间运动时间。",
+   "effect": "lift"
+  }
+ ],
+ "search": [
+  {
+   "base": "search",
+   "zh": "巡查线索",
+   "description": "放大镜往返扫过搜索区域，表示正在查找。",
+   "effect": "scan"
+  },
+  {
+   "base": "map-pin",
+   "zh": "定位命中",
+   "description": "定位针轻跳一下，提示找到匹配地点。",
+   "effect": "pop"
+  }
+ ],
+ "security": [
+  {
+   "base": "face-id",
+   "zh": "人脸核验",
+   "description": "识别框反复扫描，等待身份验证。",
+   "effect": "scan"
+  },
+  {
+   "base": "shield-lock",
+   "zh": "防护开启",
+   "description": "带锁盾牌缓缓呼吸，表示防护正在运行。",
+   "effect": "breathe"
+  }
+ ],
+ "settings": [
+  {
+   "base": "settings",
+   "zh": "齿轮运转",
+   "description": "齿轮平稳旋转，表示设置正在生效。",
+   "effect": "spin"
+  },
+  {
+   "base": "toggle-right",
+   "zh": "开关切换",
+   "description": "开关轻推到右侧，强调功能已启用。",
+   "effect": "nudge"
+  }
+ ],
+ "shopping": [
+  {
+   "base": "gift",
+   "zh": "惊喜礼盒",
+   "description": "礼盒左右轻摇，提示有奖励待领取。",
+   "effect": "swing"
+  },
+  {
+   "base": "truck-delivery",
+   "zh": "正在配送",
+   "description": "货车向前轻移，表示订单在路上。",
+   "effect": "nudge"
+  }
+ ],
+ "sports": [
+  {
+   "base": "dumbbell",
+   "zh": "举起哑铃",
+   "description": "哑铃向上举起再放下，提示完成一次训练。",
+   "effect": "lift"
+  },
+  {
+   "base": "medal",
+   "zh": "奖牌闪耀",
+   "description": "奖牌闪光，庆祝达成运动目标。",
+   "effect": "spark"
+  }
+ ],
+ "text-formatting": [
+  {
+   "base": "italic",
+   "zh": "倾斜文字",
+   "description": "字母轻轻倾斜，预览斜体效果。",
+   "effect": "tilt"
+  },
+  {
+   "base": "indent-increase",
+   "zh": "增加缩进",
+   "description": "缩进箭头向右轻推，提示段落右移。",
+   "effect": "nudge"
+  }
+ ],
+ "time": [
+  {
+   "base": "alarm",
+   "zh": "闹钟响起",
+   "description": "闹钟左右摇动，提醒倒计时结束。",
+   "effect": "swing"
+  },
+  {
+   "base": "hourglass",
+   "zh": "沙漏翻转",
+   "description": "沙漏旋转翻面，提示等待下一轮。",
+   "effect": "spin"
+  }
+ ],
+ "tools": [
+  {
+   "base": "wand",
+   "zh": "魔法处理",
+   "description": "魔法棒闪光，提示一键处理。",
+   "effect": "spark"
+  },
+  {
+   "base": "cursor-text",
+   "zh": "等待输入",
+   "description": "文本光标按节奏闪烁，提示可开始输入。",
+   "effect": "blink"
+  }
+ ],
+ "ui": [
+  {
+   "base": "layout-sidebar",
+   "zh": "滑出侧栏",
+   "description": "侧栏图标轻轻平移，提示展开导航。",
+   "effect": "nudge"
+  },
+  {
+   "base": "app-window",
+   "zh": "弹出窗口",
+   "description": "窗口从小到大弹出，提示新面板打开。",
+   "effect": "pop"
+  }
+ ],
+ "users": [
+  {
+   "base": "users",
+   "zh": "加入团队",
+   "description": "群组图标轻弹，提示新成员加入。",
+   "effect": "pop"
+  },
+  {
+   "base": "id-badge",
+   "zh": "工牌轻摇",
+   "description": "工牌像挂绳一样左右轻摆，提示查看身份资料。",
+   "effect": "swing"
+  }
+ ],
+ "video": [
+  {
+   "base": "player-record",
+   "zh": "录制中",
+   "description": "录制标记明暗交替，提示录像正在进行。",
+   "effect": "blink"
+  },
+  {
+   "base": "waveform",
+   "zh": "音轨律动",
+   "description": "波形随节拍起伏，提示音轨正在播放。",
+   "effect": "wave"
+  }
+ ],
+ "weather": [
+  {
+   "base": "sunrise",
+   "zh": "旭日初升",
+   "description": "日出图标缓缓上升，提示即将天亮。",
+   "effect": "lift"
+  },
+  {
+   "base": "snowflake",
+   "zh": "雪花旋转",
+   "description": "雪花轻轻旋转，表示正在降雪。",
+   "effect": "spin"
+  }
+ ]
+}

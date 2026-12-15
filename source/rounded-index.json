@@ -1,0 +1,302 @@
+[
+  {
+    "id": "folder-line",
+    "file": "icons/rounded/folder-line.svg",
+    "zh": "文件夹",
+    "style": "line",
+    "category": "folders",
+    "aliases": [
+      "folder",
+      "directory",
+      "目录"
+    ]
+  },
+  {
+    "id": "folder-solid",
+    "file": "icons/rounded/folder-solid.svg",
+    "zh": "文件夹",
+    "style": "solid",
+    "category": "folders",
+    "aliases": [
+      "folder",
+      "directory",
+      "目录"
+    ]
+  },
+  {
+    "id": "calendar-line",
+    "file": "icons/rounded/calendar-line.svg",
+    "zh": "日历",
+    "style": "line",
+    "category": "time",
+    "aliases": [
+      "calendar",
+      "date",
+      "日期"
+    ]
+  },
+  {
+    "id": "calendar-solid",
+    "file": "icons/rounded/calendar-solid.svg",
+    "zh": "日历",
+    "style": "solid",
+    "category": "time",
+    "aliases": [
+      "calendar",
+      "date",
+      "日期"
+    ]
+  },
+  {
+    "id": "bell-line",
+    "file": "icons/rounded/bell-line.svg",
+    "zh": "通知铃",
+    "style": "line",
+    "category": "notifications",
+    "aliases": [
+      "bell",
+      "notification",
+      "reminder",
+      "提醒",
+      "铃铛"
+    ]
+  },
+  {
+    "id": "bell-solid",
+    "file": "icons/rounded/bell-solid.svg",
+    "zh": "通知铃",
+    "style": "solid",
+    "category": "notifications",
+    "aliases": [
+      "bell",
+      "notification",
+      "reminder",
+      "提醒",
+      "铃铛"
+    ]
+  },
+  {
+    "id": "message-line",
+    "file": "icons/rounded/message-line.svg",
+    "zh": "消息",
+    "style": "line",
+    "category": "messages",
+    "aliases": [
+      "message",
+      "chat",
+      "聊天",
+      "对话"
+    ]
+  },
+  {
+    "id": "message-solid",
+    "file": "icons/rounded/message-solid.svg",
+    "zh": "消息",
+    "style": "solid",
+    "category": "messages",
+    "aliases": [
+      "message",
+      "chat",
+      "聊天",
+      "对话"
+    ]
+  },
+  {
+    "id": "home-line",
+    "file": "icons/rounded/home-line.svg",
+    "zh": "首页",
+    "style": "line",
+    "category": "home",
+    "aliases": [
+      "home",
+      "house",
+      "homepage",
+      "主页"
+    ]
+  },
+  {
+    "id": "home-solid",
+    "file": "icons/rounded/home-solid.svg",
+    "zh": "首页",
+    "style": "solid",
+    "category": "home",
+    "aliases": [
+      "home",
+      "house",
+      "homepage",
+      "主页"
+    ]
+  },
+  {
+    "id": "star-line",
+    "file": "icons/rounded/star-line.svg",
+    "zh": "收藏",
+    "style": "line",
+    "category": "like",
+    "aliases": [
+      "star",
+      "favorite",
+      "星星"
+    ]
+  },
+  {
+    "id": "star-solid",
+    "file": "icons/rounded/star-solid.svg",
+    "zh": "收藏",
+    "style": "solid",
+    "category": "like",
+    "aliases": [
+      "star",
+      "favorite",
+      "星星"
+    ]
+  },
+  {
+    "id": "heart-line",
+    "file": "icons/rounded/heart-line.svg",
+    "zh": "喜欢",
+    "style": "line",
+    "category": "like",
+    "aliases": [
+      "heart",
+      "love",
+      "心形",
+      "爱心"
+    ]
+  },
+  {
+    "id": "heart-solid",
+    "file": "icons/rounded/heart-solid.svg",
+    "zh": "喜欢",
+    "style": "solid",
+    "category": "like",
+    "aliases": [
+      "heart",
+      "love",
+      "心形",
+      "爱心"
+    ]
+  },
+  {
+    "id": "bookmark-line",
+    "file": "icons/rounded/bookmark-line.svg",
+    "zh": "书签",
+    "style": "line",
+    "category": "notes",
+    "aliases": [
+      "bookmark",
+      "save",
+      "标记"
+    ]
+  },
+  {
+    "id": "bookmark-solid",
+    "file": "icons/rounded/bookmark-solid.svg",
+    "zh": "书签",
+    "style": "solid",
+    "category": "notes",
+    "aliases": [
+      "bookmark",
+      "save",
+      "标记"
+    ]
+  },
+  {
+    "id": "lock-line",
+    "file": "icons/rounded/lock-line.svg",
+    "zh": "锁",
+    "style": "line",
+    "category": "security",
+    "aliases": [
+      "lock",
+      "locked",
+      "安全"
+    ]
+  },
+  {
+    "id": "lock-solid",
+    "file": "icons/rounded/lock-solid.svg",
+    "zh": "锁",
+    "style": "solid",
+    "category": "security",
+    "aliases": [
+      "lock",
+      "locked",
+      "安全"
+    ]
+  },
+  {
+    "id": "file-line",
+    "file": "icons/rounded/file-line.svg",
+    "zh": "文件",
+    "style": "line",
+    "category": "files",
+    "aliases": [
+      "file",
+      "document",
+      "文档"
+    ]
+  },
+  {
+    "id": "file-solid",
+    "file": "icons/rounded/file-solid.svg",
+    "zh": "文件",
+    "style": "solid",
+    "category": "files",
+    "aliases": [
+      "file",
+      "document",
+      "文档"
+    ]
+  },
+  {
+    "id": "cloud-line",
+    "file": "icons/rounded/cloud-line.svg",
+    "zh": "云朵",
+    "style": "line",
+    "category": "weather",
+    "aliases": [
+      "cloud",
+      "cloudy",
+      "多云"
+    ]
+  },
+  {
+    "id": "cloud-solid",
+    "file": "icons/rounded/cloud-solid.svg",
+    "zh": "云朵",
+    "style": "solid",
+    "category": "weather",
+    "aliases": [
+      "cloud",
+      "cloudy",
+      "多云"
+    ]
+  },
+  {
+    "id": "smile-line",
+    "file": "icons/rounded/smile-line.svg",
+    "zh": "笑脸",
+    "style": "line",
+    "category": "faces",
+    "aliases": [
+      "smile",
+      "mood",
+      "happy",
+      "表情"
+    ]
+  },
+  {
+    "id": "smile-solid",
+    "file": "icons/rounded/smile-solid.svg",
+    "zh": "笑脸",
+    "style": "solid",
+    "category": "faces",
+    "aliases": [
+      "smile",
+      "mood",
+      "happy",
+      "表情"
+    ]
+  }
+]

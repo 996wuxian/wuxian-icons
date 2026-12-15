@@ -1,0 +1,826 @@
+{
+  "loader": {
+    "category": "ui",
+    "key": "ui/loader-plain",
+    "file": "icons/expansion/ui/loader-plain.svg",
+    "title": "加载",
+    "style": "line",
+    "extra": false
+  },
+  "refresh": {
+    "category": "arrows-action",
+    "key": "arrows-action/refresh-plain",
+    "file": "icons/expansion/arrows-action/refresh-plain.svg",
+    "title": "刷新",
+    "style": "line",
+    "extra": false
+  },
+  "sync": {
+    "category": "arrows-action",
+    "key": "switch-horizontal",
+    "file": "icons/switch-horizontal.svg",
+    "title": "双向交换",
+    "style": "line",
+    "extra": true
+  },
+  "bell": {
+    "category": "notifications",
+    "key": "refined/notifications/bell-plain",
+    "file": "icons/refined/notifications/bell-plain.svg",
+    "title": "通知",
+    "style": "line",
+    "extra": false
+  },
+  "downloading": {
+    "category": "arrows-action",
+    "key": "arrows-action/download-plain",
+    "file": "icons/expansion/arrows-action/download-plain.svg",
+    "title": "下载",
+    "style": "line",
+    "extra": false
+  },
+  "uploading": {
+    "category": "arrows-action",
+    "key": "arrows-action/upload-plain",
+    "file": "icons/expansion/arrows-action/upload-plain.svg",
+    "title": "上传",
+    "style": "line",
+    "extra": false
+  },
+  "live-dot": {
+    "category": "video",
+    "key": "video/player-record-plain",
+    "file": "icons/expansion/video/player-record-plain.svg",
+    "title": "player record",
+    "style": "line",
+    "extra": false
+  },
+  "checking": {
+    "category": "security",
+    "key": "shield-check",
+    "file": "icons/shield-check.svg",
+    "title": "shield-check",
+    "style": "line",
+    "extra": true
+  },
+  "check-success": {
+    "category": "ui",
+    "key": "circle-check",
+    "file": "icons/circle-check.svg",
+    "title": "确认成功",
+    "style": "line",
+    "extra": true
+  },
+  "error-nudge": {
+    "category": "ui",
+    "key": "alert-triangle",
+    "file": "icons/alert-triangle.svg",
+    "title": "警告",
+    "style": "line",
+    "extra": true
+  },
+  "retry": {
+    "category": "arrows-action",
+    "key": "arrows-action/reload-plain",
+    "file": "icons/expansion/arrows-action/reload-plain.svg",
+    "title": "重载",
+    "style": "line",
+    "extra": false
+  },
+  "connecting": {
+    "category": "devices",
+    "key": "wifi",
+    "file": "icons/wifi.svg",
+    "title": "无线网络",
+    "style": "line",
+    "extra": true
+  },
+  "search-focus": {
+    "category": "search",
+    "key": "families/search/search-outline-joined-plain",
+    "file": "icons/families/search/search-outline-joined-plain.svg",
+    "title": "基础放大镜",
+    "style": "line",
+    "extra": false
+  },
+  "favorite-pop": {
+    "category": "like",
+    "key": "refined/like/heart-plain",
+    "file": "icons/refined/like/heart-plain.svg",
+    "title": "喜欢",
+    "style": "line",
+    "extra": false
+  },
+  "folder-peek": {
+    "category": "folders",
+    "key": "refined/folders/folder-open-plain",
+    "file": "icons/refined/folders/folder-open-plain.svg",
+    "title": "folder open",
+    "style": "line",
+    "extra": false
+  },
+  "eye-blink": {
+    "category": "ui",
+    "key": "eye",
+    "file": "icons/eye.svg",
+    "title": "查看",
+    "style": "line",
+    "extra": true
+  },
+  "play-pulse": {
+    "category": "video",
+    "key": "player-play",
+    "file": "icons/player-play.svg",
+    "title": "player-play",
+    "style": "line",
+    "extra": true
+  },
+  "trash-flip": {
+    "category": "ui",
+    "key": "ui/trash-plain",
+    "file": "icons/expansion/ui/trash-plain.svg",
+    "title": "删除",
+    "style": "line",
+    "extra": false
+  },
+  "cart-drop": {
+    "category": "shopping",
+    "key": "shopping/shopping-cart-plain",
+    "file": "icons/expansion/shopping/shopping-cart-plain.svg",
+    "title": "购物车",
+    "style": "line",
+    "extra": false
+  },
+  "pencil-write": {
+    "category": "notes",
+    "key": "refined/notes/pencil-plain",
+    "file": "icons/refined/notes/pencil-plain.svg",
+    "title": "编辑",
+    "style": "line",
+    "extra": false
+  },
+  "pin-hop": {
+    "category": "map",
+    "key": "map/map-pin-plain",
+    "file": "icons/expansion/map/map-pin-plain.svg",
+    "title": "定位",
+    "style": "line",
+    "extra": false
+  },
+  "plane-send": {
+    "category": "messages",
+    "key": "refined/messages/send-plain",
+    "file": "icons/refined/messages/send-plain.svg",
+    "title": "发送",
+    "style": "line",
+    "extra": false
+  },
+  "expand-corners": {
+    "category": "arrows-action",
+    "key": "arrows-action/arrows-maximize-plain",
+    "file": "icons/expansion/arrows-action/arrows-maximize-plain.svg",
+    "title": "arrows maximize",
+    "style": "line",
+    "extra": false
+  },
+  "copy-stack": {
+    "category": "files",
+    "key": "copy",
+    "file": "icons/copy.svg",
+    "title": "复制",
+    "style": "line",
+    "extra": true
+  },
+  "arrows-arrow-right-nudge": {
+    "category": "arrows",
+    "key": "arrows/arrow-right-plain",
+    "file": "icons/expansion/arrows/arrow-right-plain.svg",
+    "title": "右箭头",
+    "style": "line",
+    "extra": false
+  },
+  "arrows-chevrons-up-lift": {
+    "category": "arrows",
+    "key": "arrows/chevrons-up-plain",
+    "file": "icons/expansion/arrows/chevrons-up-plain.svg",
+    "title": "chevrons up",
+    "style": "line",
+    "extra": false
+  },
+  "arrows-action-rotate-clockwise-spin": {
+    "category": "arrows-action",
+    "key": "arrows-action/rotate-clockwise-plain",
+    "file": "icons/expansion/arrows-action/rotate-clockwise-plain.svg",
+    "title": "rotate clockwise",
+    "style": "line",
+    "extra": false
+  },
+  "arrows-action-arrows-maximize-pop": {
+    "category": "arrows-action",
+    "key": "arrows-action/arrows-maximize-plain",
+    "file": "icons/expansion/arrows-action/arrows-maximize-plain.svg",
+    "title": "arrows maximize",
+    "style": "line",
+    "extra": false
+  },
+  "astronomy-stars-spark": {
+    "category": "astronomy",
+    "key": "astronomy/stars-plain",
+    "file": "icons/expansion/astronomy/stars-plain.svg",
+    "title": "stars",
+    "style": "line",
+    "extra": false
+  },
+  "astronomy-planet-tilt": {
+    "category": "astronomy",
+    "key": "astronomy/planet-plain",
+    "file": "icons/expansion/astronomy/planet-plain.svg",
+    "title": "planet",
+    "style": "line",
+    "extra": false
+  },
+  "building-building-lighthouse-blink": {
+    "category": "building",
+    "key": "building/building-lighthouse-plain",
+    "file": "icons/expansion/building/building-lighthouse-plain.svg",
+    "title": "building lighthouse",
+    "style": "line",
+    "extra": false
+  },
+  "building-hotel-service-swing": {
+    "category": "building",
+    "key": "building/hotel-service-plain",
+    "file": "icons/expansion/building/hotel-service-plain.svg",
+    "title": "hotel service",
+    "style": "line",
+    "extra": false
+  },
+  "business-rubber-stamp-pop": {
+    "category": "business",
+    "key": "business/rubber-stamp-plain",
+    "file": "icons/expansion/business/rubber-stamp-plain.svg",
+    "title": "rubber stamp",
+    "style": "line",
+    "extra": false
+  },
+  "business-chart-line-lift": {
+    "category": "business",
+    "key": "business/chart-line-plain",
+    "file": "icons/expansion/business/chart-line-plain.svg",
+    "title": "折线图",
+    "style": "line",
+    "extra": false
+  },
+  "call-phone-swing": {
+    "category": "call",
+    "key": "refined/call/phone-plain",
+    "file": "icons/refined/call/phone-plain.svg",
+    "title": "通话",
+    "style": "line",
+    "extra": false
+  },
+  "call-microphone-breathe": {
+    "category": "call",
+    "key": "refined/call/microphone-plain",
+    "file": "icons/refined/call/microphone-plain.svg",
+    "title": "通话麦克风",
+    "style": "line",
+    "extra": false
+  },
+  "devices-device-gamepad-tilt": {
+    "category": "devices",
+    "key": "devices/device-gamepad-plain",
+    "file": "icons/expansion/devices/device-gamepad-plain.svg",
+    "title": "device gamepad",
+    "style": "line",
+    "extra": false
+  },
+  "devices-printer-step": {
+    "category": "devices",
+    "key": "devices/printer-plain",
+    "file": "icons/expansion/devices/printer-plain.svg",
+    "title": "打印",
+    "style": "line",
+    "extra": false
+  },
+  "faces-mood-surprised-pop": {
+    "category": "faces",
+    "key": "faces/mood-surprised-plain",
+    "file": "icons/expansion/faces/mood-surprised-plain.svg",
+    "title": "mood surprised",
+    "style": "line",
+    "extra": false
+  },
+  "faces-mood-confused-tilt": {
+    "category": "faces",
+    "key": "faces/mood-confused-plain",
+    "file": "icons/expansion/faces/mood-confused-plain.svg",
+    "title": "mood confused",
+    "style": "line",
+    "extra": false
+  },
+  "files-file-text-scan": {
+    "category": "files",
+    "key": "refined/files/file-text-plain",
+    "file": "icons/refined/files/file-text-plain.svg",
+    "title": "文档",
+    "style": "line",
+    "extra": false
+  },
+  "files-file-music-wave": {
+    "category": "files",
+    "key": "refined/files/file-music-plain",
+    "file": "icons/refined/files/file-music-plain.svg",
+    "title": "file music",
+    "style": "line",
+    "extra": false
+  },
+  "folders-folder-open-lift": {
+    "category": "folders",
+    "key": "refined/folders/folder-open-plain",
+    "file": "icons/refined/folders/folder-open-plain.svg",
+    "title": "folder open",
+    "style": "line",
+    "extra": false
+  },
+  "folders-folders-step": {
+    "category": "folders",
+    "key": "refined/folders/folders-plain",
+    "file": "icons/refined/folders/folders-plain.svg",
+    "title": "folders",
+    "style": "line",
+    "extra": false
+  },
+  "food-cake-spark": {
+    "category": "food",
+    "key": "food/cake-plain",
+    "file": "icons/expansion/food/cake-plain.svg",
+    "title": "蛋糕",
+    "style": "line",
+    "extra": false
+  },
+  "food-bubble-tea-swing": {
+    "category": "food",
+    "key": "food/bubble-tea-plain",
+    "file": "icons/expansion/food/bubble-tea-plain.svg",
+    "title": "bubble tea",
+    "style": "line",
+    "extra": false
+  },
+  "hands-hand-stop-wave": {
+    "category": "hands",
+    "key": "hands/hand-stop-plain",
+    "file": "icons/expansion/hands/hand-stop-plain.svg",
+    "title": "hand stop",
+    "style": "line",
+    "extra": false
+  },
+  "hands-fingerprint-scan-scan": {
+    "category": "hands",
+    "key": "hands/fingerprint-scan-plain",
+    "file": "icons/expansion/hands/fingerprint-scan-plain.svg",
+    "title": "fingerprint scan",
+    "style": "line",
+    "extra": false
+  },
+  "home-rocking-chair-swing": {
+    "category": "home",
+    "key": "home/rocking-chair-plain",
+    "file": "icons/expansion/home/rocking-chair-plain.svg",
+    "title": "rocking chair",
+    "style": "line",
+    "extra": false
+  },
+  "home-bulb-spark": {
+    "category": "home",
+    "key": "home/bulb-plain",
+    "file": "icons/expansion/home/bulb-plain.svg",
+    "title": "bulb",
+    "style": "line",
+    "extra": false
+  },
+  "it-terminal-blink": {
+    "category": "it",
+    "key": "it/terminal-plain",
+    "file": "icons/expansion/it/terminal-plain.svg",
+    "title": "命令行",
+    "style": "line",
+    "extra": false
+  },
+  "it-bug-scan": {
+    "category": "it",
+    "key": "it/bug-plain",
+    "file": "icons/expansion/it/bug-plain.svg",
+    "title": "错误",
+    "style": "line",
+    "extra": false
+  },
+  "like-hearts-pop": {
+    "category": "like",
+    "key": "refined/like/hearts-plain",
+    "file": "icons/refined/like/hearts-plain.svg",
+    "title": "hearts",
+    "style": "line",
+    "extra": false
+  },
+  "like-stars-spark": {
+    "category": "like",
+    "key": "stars",
+    "file": "icons/stars.svg",
+    "title": "stars",
+    "style": "line",
+    "extra": true
+  },
+  "list-checklist-scan": {
+    "category": "list",
+    "key": "refined/list/checklist-plain",
+    "file": "icons/refined/list/checklist-plain.svg",
+    "title": "清单",
+    "style": "line",
+    "extra": false
+  },
+  "list-grip-vertical-lift": {
+    "category": "list",
+    "key": "grip-vertical",
+    "file": "icons/grip-vertical.svg",
+    "title": "grip-vertical",
+    "style": "line",
+    "extra": true
+  },
+  "map-compass-tilt": {
+    "category": "map",
+    "key": "map/compass-plain",
+    "file": "icons/expansion/map/compass-plain.svg",
+    "title": "指南针",
+    "style": "line",
+    "extra": false
+  },
+  "map-current-location-breathe": {
+    "category": "map",
+    "key": "map/current-location-plain",
+    "file": "icons/expansion/map/current-location-plain.svg",
+    "title": "current location",
+    "style": "line",
+    "extra": false
+  },
+  "medicine-lungs-breathe": {
+    "category": "medicine",
+    "key": "medicine/lungs-plain",
+    "file": "icons/expansion/medicine/lungs-plain.svg",
+    "title": "肺",
+    "style": "line",
+    "extra": false
+  },
+  "medicine-ambulance-nudge": {
+    "category": "medicine",
+    "key": "medicine/ambulance-plain",
+    "file": "icons/expansion/medicine/ambulance-plain.svg",
+    "title": "救护车",
+    "style": "line",
+    "extra": false
+  },
+  "messages-message-dots-wave": {
+    "category": "messages",
+    "key": "variants/messages/dialog-typing",
+    "file": "icons/variants/messages/dialog-typing.svg",
+    "title": "对方输入中",
+    "style": "line",
+    "extra": false
+  },
+  "messages-mail-lift": {
+    "category": "messages",
+    "key": "refined/messages/mail-plain",
+    "file": "icons/refined/messages/mail-plain.svg",
+    "title": "邮件",
+    "style": "line",
+    "extra": false
+  },
+  "money-transfer-nudge": {
+    "category": "money",
+    "key": "money/transfer-plain",
+    "file": "icons/expansion/money/transfer-plain.svg",
+    "title": "transfer",
+    "style": "line",
+    "extra": false
+  },
+  "money-cash-coin-pop": {
+    "category": "money",
+    "key": "money/cash-coin-plain",
+    "file": "icons/expansion/money/cash-coin-plain.svg",
+    "title": "cash coin",
+    "style": "line",
+    "extra": false
+  },
+  "nature-leaf-swing": {
+    "category": "nature",
+    "key": "nature/leaf-plain",
+    "file": "icons/expansion/nature/leaf-plain.svg",
+    "title": "叶子",
+    "style": "line",
+    "extra": false
+  },
+  "nature-seedling-lift": {
+    "category": "nature",
+    "key": "nature/seedling-plain",
+    "file": "icons/expansion/nature/seedling-plain.svg",
+    "title": "seedling",
+    "style": "line",
+    "extra": false
+  },
+  "notes-eraser-nudge": {
+    "category": "notes",
+    "key": "refined/notes/eraser-plain",
+    "file": "icons/refined/notes/eraser-plain.svg",
+    "title": "橡皮",
+    "style": "line",
+    "extra": false
+  },
+  "notes-bookmark-pop": {
+    "category": "notes",
+    "key": "refined/notes/bookmark-plain",
+    "file": "icons/refined/notes/bookmark-plain.svg",
+    "title": "书签",
+    "style": "line",
+    "extra": false
+  },
+  "notifications-alarm-swing": {
+    "category": "notifications",
+    "key": "alarm",
+    "file": "icons/alarm.svg",
+    "title": "alarm",
+    "style": "line",
+    "extra": true
+  },
+  "notifications-broadcast-wave": {
+    "category": "notifications",
+    "key": "broadcast",
+    "file": "icons/broadcast.svg",
+    "title": "broadcast",
+    "style": "line",
+    "extra": true
+  },
+  "parts-settings-spin": {
+    "category": "parts",
+    "key": "parts/settings-plain",
+    "file": "icons/expansion/parts/settings-plain.svg",
+    "title": "设置",
+    "style": "line",
+    "extra": false
+  },
+  "parts-hammer-tilt": {
+    "category": "parts",
+    "key": "parts/hammer-plain",
+    "file": "icons/expansion/parts/hammer-plain.svg",
+    "title": "锤子",
+    "style": "line",
+    "extra": false
+  },
+  "school-trophy-spark": {
+    "category": "school",
+    "key": "school/trophy-plain",
+    "file": "icons/expansion/school/trophy-plain.svg",
+    "title": "奖杯",
+    "style": "line",
+    "extra": false
+  },
+  "school-ball-basketball-lift": {
+    "category": "school",
+    "key": "school/ball-basketball-plain",
+    "file": "icons/expansion/school/ball-basketball-plain.svg",
+    "title": "ball basketball",
+    "style": "line",
+    "extra": false
+  },
+  "search-search-scan": {
+    "category": "search",
+    "key": "families/search/search-outline-joined-plain",
+    "file": "icons/families/search/search-outline-joined-plain.svg",
+    "title": "基础放大镜",
+    "style": "line",
+    "extra": false
+  },
+  "search-map-pin-pop": {
+    "category": "search",
+    "key": "refined/search/map-pin-plain",
+    "file": "icons/refined/search/map-pin-plain.svg",
+    "title": "搜索地点",
+    "style": "line",
+    "extra": false
+  },
+  "security-face-id-scan": {
+    "category": "security",
+    "key": "security/face-id-plain",
+    "file": "icons/expansion/security/face-id-plain.svg",
+    "title": "face id",
+    "style": "line",
+    "extra": false
+  },
+  "security-shield-lock-breathe": {
+    "category": "security",
+    "key": "security/shield-lock-plain",
+    "file": "icons/expansion/security/shield-lock-plain.svg",
+    "title": "shield lock",
+    "style": "line",
+    "extra": false
+  },
+  "settings-settings-spin": {
+    "category": "settings",
+    "key": "refined/settings/settings-plain",
+    "file": "icons/refined/settings/settings-plain.svg",
+    "title": "设置",
+    "style": "line",
+    "extra": false
+  },
+  "settings-toggle-right-nudge": {
+    "category": "settings",
+    "key": "toggle-right",
+    "file": "icons/toggle-right.svg",
+    "title": "toggle-right",
+    "style": "line",
+    "extra": true
+  },
+  "shopping-gift-swing": {
+    "category": "shopping",
+    "key": "shopping/gift-plain",
+    "file": "icons/expansion/shopping/gift-plain.svg",
+    "title": "礼物",
+    "style": "line",
+    "extra": false
+  },
+  "shopping-truck-delivery-nudge": {
+    "category": "shopping",
+    "key": "shopping/truck-delivery-plain",
+    "file": "icons/expansion/shopping/truck-delivery-plain.svg",
+    "title": "truck delivery",
+    "style": "line",
+    "extra": false
+  },
+  "sports-dumbbell-lift": {
+    "category": "sports",
+    "key": "sports/dumbbell-plain",
+    "file": "icons/expansion/sports/dumbbell-plain.svg",
+    "title": "哑铃",
+    "style": "line",
+    "extra": false
+  },
+  "sports-medal-spark": {
+    "category": "sports",
+    "key": "sports/medal-plain",
+    "file": "icons/expansion/sports/medal-plain.svg",
+    "title": "奖牌",
+    "style": "line",
+    "extra": false
+  },
+  "text-formatting-italic-tilt": {
+    "category": "text-formatting",
+    "key": "text-formatting/italic-plain",
+    "file": "icons/expansion/text-formatting/italic-plain.svg",
+    "title": "斜体",
+    "style": "line",
+    "extra": false
+  },
+  "text-formatting-indent-increase-nudge": {
+    "category": "text-formatting",
+    "key": "text-formatting/indent-increase-plain",
+    "file": "icons/expansion/text-formatting/indent-increase-plain.svg",
+    "title": "indent increase",
+    "style": "line",
+    "extra": false
+  },
+  "time-alarm-swing": {
+    "category": "time",
+    "key": "time/alarm-plain",
+    "file": "icons/expansion/time/alarm-plain.svg",
+    "title": "闹钟",
+    "style": "line",
+    "extra": false
+  },
+  "time-hourglass-spin": {
+    "category": "time",
+    "key": "time/hourglass-plain",
+    "file": "icons/expansion/time/hourglass-plain.svg",
+    "title": "沙漏",
+    "style": "line",
+    "extra": false
+  },
+  "tools-wand-spark": {
+    "category": "tools",
+    "key": "tools/wand-plain",
+    "file": "icons/expansion/tools/wand-plain.svg",
+    "title": "魔法棒",
+    "style": "line",
+    "extra": false
+  },
+  "tools-cursor-text-blink": {
+    "category": "tools",
+    "key": "tools/cursor-text-plain",
+    "file": "icons/expansion/tools/cursor-text-plain.svg",
+    "title": "cursor text",
+    "style": "line",
+    "extra": false
+  },
+  "ui-layout-sidebar-nudge": {
+    "category": "ui",
+    "key": "ui/layout-sidebar-plain",
+    "file": "icons/expansion/ui/layout-sidebar-plain.svg",
+    "title": "layout sidebar",
+    "style": "line",
+    "extra": false
+  },
+  "ui-app-window-pop": {
+    "category": "ui",
+    "key": "ui/app-window-plain",
+    "file": "icons/expansion/ui/app-window-plain.svg",
+    "title": "app window",
+    "style": "line",
+    "extra": false
+  },
+  "users-users-pop": {
+    "category": "users",
+    "key": "refined/users/users-plain",
+    "file": "icons/refined/users/users-plain.svg",
+    "title": "用户组",
+    "style": "line",
+    "extra": false
+  },
+  "users-id-badge-swing": {
+    "category": "users",
+    "key": "id-badge",
+    "file": "icons/id-badge.svg",
+    "title": "id-badge",
+    "style": "line",
+    "extra": true
+  },
+  "video-player-record-blink": {
+    "category": "video",
+    "key": "video/player-record-plain",
+    "file": "icons/expansion/video/player-record-plain.svg",
+    "title": "player record",
+    "style": "line",
+    "extra": false
+  },
+  "video-waveform-wave": {
+    "category": "video",
+    "key": "video/waveform-plain",
+    "file": "icons/expansion/video/waveform-plain.svg",
+    "title": "waveform",
+    "style": "line",
+    "extra": false
+  },
+  "weather-sunrise-lift": {
+    "category": "weather",
+    "key": "weather/sunrise-plain",
+    "file": "icons/expansion/weather/sunrise-plain.svg",
+    "title": "sunrise",
+    "style": "line",
+    "extra": false
+  },
+  "weather-snowflake-spin": {
+    "category": "weather",
+    "key": "weather/snowflake-plain",
+    "file": "icons/expansion/weather/snowflake-plain.svg",
+    "title": "snowflake",
+    "style": "line",
+    "extra": false
+  },
+  "messages-dialog-voice-wave": {
+    "category": "messages",
+    "key": "variants/messages/dialog-voice",
+    "file": "icons/variants/messages/dialog-voice.svg",
+    "title": "语音消息",
+    "style": "line",
+    "extra": false
+  },
+  "messages-dialog-voice-wave-solid": {
+    "category": "messages",
+    "key": "variants/messages/dialog-voice-solid",
+    "file": "icons/variants/messages/dialog-voice-solid.svg",
+    "title": "语音消息",
+    "style": "solid",
+    "extra": false
+  },
+  "messages-message-dots-wave-solid": {
+    "category": "messages",
+    "key": "variants/messages/dialog-typing-solid",
+    "file": "icons/variants/messages/dialog-typing-solid.svg",
+    "title": "对方输入中",
+    "style": "solid",
+    "extra": false
+  },
+  "messages-unread-dot-pulse": {
+    "category": "messages",
+    "key": "variants/messages/message-unread-dot-gap",
+    "file": "icons/variants/messages/message-unread-dot-gap.svg",
+    "title": "未读消息",
+    "style": "line",
+    "extra": false
+  },
+  "messages-unread-dot-pulse-solid": {
+    "category": "messages",
+    "key": "variants/messages/message-unread-dot-gap-solid",
+    "file": "icons/variants/messages/message-unread-dot-gap-solid.svg",
+    "title": "未读消息",
+    "style": "solid",
+    "extra": false
+  }
+}

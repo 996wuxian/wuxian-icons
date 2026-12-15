@@ -1,0 +1,3207 @@
+{
+  "arrows": {
+    "subjects": [
+      "arrow-right",
+      "arrow-left",
+      "arrow-up",
+      "arrow-down",
+      "arrow-up-right",
+      "arrow-down-left",
+      "chevron-left",
+      "chevron-right",
+      "chevron-up",
+      "chevron-down",
+      "circle-arrow-right",
+      "circle-arrow-left",
+      "circle-arrow-up",
+      "circle-arrow-down"
+    ],
+    "actions": [
+      "step",
+      "back",
+      "incoming",
+      "outgoing",
+      "disabled"
+    ],
+    "exceptions": {
+      "arrow-right": [
+        "step",
+        "outgoing",
+        "disabled"
+      ],
+      "arrow-left": [
+        "back",
+        "incoming",
+        "disabled"
+      ],
+      "arrow-up": [
+        "outgoing",
+        "sort",
+        "disabled"
+      ],
+      "arrow-down": [
+        "incoming",
+        "sort",
+        "disabled"
+      ],
+      "arrow-up-right": [
+        "outgoing",
+        "target"
+      ],
+      "arrow-down-left": [
+        "incoming",
+        "target"
+      ],
+      "chevron-left": [
+        "back",
+        "disabled"
+      ],
+      "chevron-right": [
+        "step",
+        "disabled"
+      ],
+      "chevron-up": [
+        "sort",
+        "disabled"
+      ],
+      "chevron-down": [
+        "sort",
+        "disabled"
+      ],
+      "circle-arrow-right": [
+        "step",
+        "disabled"
+      ],
+      "circle-arrow-left": [
+        "back",
+        "disabled"
+      ],
+      "circle-arrow-up": [
+        "outgoing",
+        "disabled"
+      ],
+      "circle-arrow-down": [
+        "incoming",
+        "disabled"
+      ]
+    }
+  },
+  "arrows-action": {
+    "subjects": [
+      "upload",
+      "download",
+      "refresh",
+      "reload",
+      "arrows-exchange",
+      "arrows-sort",
+      "arrows-shuffle",
+      "arrows-move",
+      "loop",
+      "arrow-merge",
+      "arrow-fork"
+    ],
+    "actions": [
+      "check",
+      "cancel",
+      "warn",
+      "history",
+      "schedule"
+    ],
+    "exceptions": {
+      "reload": [
+        "warn",
+        "check",
+        "history"
+      ],
+      "arrows-exchange": [
+        "check",
+        "cancel",
+        "history"
+      ],
+      "arrows-sort": [
+        "reset",
+        "filter"
+      ],
+      "arrows-shuffle": [
+        "reset"
+      ],
+      "arrows-move": [
+        "target",
+        "reset"
+      ],
+      "loop": [
+        "schedule",
+        "cancel"
+      ],
+      "arrow-merge": [
+        "check",
+        "cancel",
+        "warn"
+      ],
+      "arrow-fork": [
+        "add",
+        "remove"
+      ]
+    }
+  },
+  "astronomy": {
+    "subjects": [
+      "sun",
+      "moon",
+      "star",
+      "comet",
+      "meteor",
+      "planet",
+      "satellite",
+      "rocket",
+      "telescope",
+      "galaxy",
+      "world"
+    ],
+    "actions": [
+      "view",
+      "info",
+      "target",
+      "schedule"
+    ],
+    "exceptions": {
+      "sun": [
+        "bright",
+        "info",
+        "alert",
+        "schedule"
+      ],
+      "moon": [
+        "info",
+        "schedule",
+        "alert",
+        "history"
+      ],
+      "star": [
+        "target",
+        "info",
+        "favorite"
+      ],
+      "comet": [
+        "view",
+        "target",
+        "info"
+      ],
+      "meteor": [
+        "view",
+        "target",
+        "alert"
+      ],
+      "satellite": [
+        "target",
+        "scan",
+        "info",
+        "alert"
+      ],
+      "rocket": [
+        "info",
+        "schedule",
+        "alert"
+      ],
+      "telescope": [
+        "target",
+        "scan",
+        "view"
+      ],
+      "galaxy": [
+        "view",
+        "info",
+        "favorite"
+      ],
+      "world": [
+        "view",
+        "target",
+        "info",
+        "scan"
+      ]
+    }
+  },
+  "building": {
+    "subjects": [
+      "building",
+      "building-store",
+      "building-bank",
+      "building-community",
+      "building-cottage",
+      "building-hospital",
+      "building-factory",
+      "building-warehouse",
+      "home",
+      "building-garage",
+      "building-airport",
+      "school",
+      "tent"
+    ],
+    "actions": [
+      "target",
+      "favorite",
+      "info",
+      "share"
+    ],
+    "exceptions": {
+      "building-bank": [
+        "target",
+        "info",
+        "schedule"
+      ],
+      "building-hospital": [
+        "target",
+        "info",
+        "share"
+      ],
+      "building-factory": [
+        "target",
+        "info"
+      ],
+      "building-warehouse": [
+        "target",
+        "info",
+        "lock"
+      ],
+      "home": [
+        "target",
+        "favorite",
+        "share"
+      ],
+      "building-garage": [
+        "target",
+        "info"
+      ],
+      "school": [
+        "target",
+        "info",
+        "share"
+      ],
+      "tent": [
+        "target",
+        "favorite",
+        "share"
+      ]
+    }
+  },
+  "business": {
+    "subjects": [
+      "briefcase",
+      "businessplan",
+      "presentation",
+      "chart-bar",
+      "chart-line",
+      "report",
+      "invoice",
+      "receipt",
+      "contract",
+      "certificate",
+      "clipboard-list",
+      "wallet",
+      "credit-card",
+      "users-group"
+    ],
+    "actions": [
+      "add",
+      "edit",
+      "share",
+      "archive"
+    ],
+    "exceptions": {
+      "briefcase": [
+        "add",
+        "remove",
+        "check",
+        "search",
+        "lock"
+      ],
+      "chart-bar": [
+        "share",
+        "stats",
+        "settings"
+      ],
+      "chart-line": [
+        "share",
+        "stats",
+        "history"
+      ],
+      "report": [
+        "add",
+        "check",
+        "edit",
+        "search",
+        "share",
+        "archive"
+      ],
+      "invoice": [
+        "add",
+        "check",
+        "cancel",
+        "search",
+        "archive"
+      ],
+      "receipt": [
+        "add",
+        "edit",
+        "archive"
+      ],
+      "contract": [
+        "add",
+        "check",
+        "lock",
+        "edit",
+        "archive"
+      ],
+      "certificate": [
+        "check",
+        "info",
+        "archive"
+      ],
+      "clipboard-list": [
+        "add",
+        "check",
+        "edit",
+        "priority"
+      ],
+      "wallet": [
+        "lock",
+        "history",
+        "stats"
+      ],
+      "credit-card": [
+        "lock",
+        "add",
+        "remove"
+      ],
+      "users-group": [
+        "add",
+        "remove",
+        "settings"
+      ]
+    }
+  },
+  "call": {
+    "subjects": [
+      "phone-call",
+      "device-landline-phone",
+      "dialpad",
+      "headset",
+      "microphone",
+      "volume",
+      "video",
+      "video-conference",
+      "address-book",
+      "record-mail",
+      "voice",
+      "headphones"
+    ],
+    "actions": [
+      "incoming",
+      "outgoing",
+      "mute",
+      "history"
+    ],
+    "exceptions": {
+      "phone-call": [
+        "incoming",
+        "outgoing",
+        "record",
+        "mute",
+        "message",
+        "history"
+      ],
+      "dialpad": [
+        "incoming",
+        "outgoing",
+        "history"
+      ],
+      "headset": [
+        "sound",
+        "mute",
+        "link"
+      ],
+      "microphone": [
+        "sound",
+        "mute",
+        "record"
+      ],
+      "volume": [
+        "sound",
+        "mute"
+      ],
+      "video": [
+        "incoming",
+        "outgoing",
+        "record",
+        "offline"
+      ],
+      "video-conference": [
+        "schedule",
+        "incoming",
+        "outgoing",
+        "record",
+        "mute"
+      ],
+      "address-book": [
+        "add",
+        "remove",
+        "search",
+        "sync"
+      ],
+      "record-mail": [
+        "incoming",
+        "outgoing",
+        "alert",
+        "history"
+      ],
+      "voice": [
+        "record",
+        "incoming",
+        "outgoing"
+      ],
+      "headphones": [
+        "sound",
+        "mute",
+        "link"
+      ]
+    }
+  },
+  "devices": {
+    "subjects": [
+      "device-mobile",
+      "device-laptop",
+      "device-desktop",
+      "device-tablet",
+      "device-watch",
+      "device-tv",
+      "devices",
+      "device-speaker",
+      "device-cctv",
+      "device-usb",
+      "keyboard",
+      "mouse",
+      "printer",
+      "router",
+      "server"
+    ],
+    "actions": [
+      "link",
+      "unlink",
+      "settings",
+      "offline"
+    ],
+    "exceptions": {
+      "device-mobile": [
+        "link",
+        "unlink",
+        "sync",
+        "lock",
+        "target",
+        "offline",
+        "settings"
+      ],
+      "device-watch": [
+        "link",
+        "sync",
+        "offline",
+        "settings"
+      ],
+      "devices": [
+        "add",
+        "remove",
+        "sync",
+        "settings"
+      ],
+      "device-cctv": [
+        "link",
+        "offline",
+        "settings",
+        "record"
+      ],
+      "device-usb": [
+        "link",
+        "unlink",
+        "scan"
+      ],
+      "keyboard": [
+        "link",
+        "settings"
+      ],
+      "mouse": [
+        "link",
+        "settings"
+      ],
+      "printer": [
+        "link",
+        "offline",
+        "warn",
+        "settings"
+      ],
+      "router": [
+        "settings",
+        "offline",
+        "warn",
+        "stats"
+      ],
+      "server": [
+        "settings",
+        "sync",
+        "offline",
+        "warn",
+        "stats"
+      ]
+    }
+  },
+  "faces": {
+    "subjects": [
+      "mood-smile",
+      "mood-happy",
+      "mood-wink",
+      "mood-xd",
+      "mood-tongue",
+      "mood-surprised",
+      "mood-nerd",
+      "mood-neutral",
+      "mood-confused",
+      "mood-sick",
+      "mood-sad",
+      "mood-cry",
+      "mood-angry"
+    ],
+    "actions": [
+      "add",
+      "favorite",
+      "share",
+      "copy"
+    ],
+    "exceptions": {
+      "mood-smile": [
+        "heart",
+        "add",
+        "favorite",
+        "share",
+        "copy"
+      ],
+      "mood-happy": [
+        "heart",
+        "favorite",
+        "share"
+      ],
+      "mood-neutral": [
+        "add",
+        "share"
+      ],
+      "mood-confused": [
+        "add",
+        "share"
+      ],
+      "mood-sick": [
+        "add",
+        "share"
+      ],
+      "mood-wink": [
+        "add",
+        "favorite",
+        "share"
+      ],
+      "mood-xd": [
+        "add",
+        "favorite",
+        "share"
+      ],
+      "mood-tongue": [
+        "add",
+        "favorite",
+        "share"
+      ],
+      "mood-surprised": [
+        "add",
+        "favorite",
+        "share"
+      ],
+      "mood-nerd": [
+        "add",
+        "favorite",
+        "share"
+      ],
+      "mood-sad": [
+        "add",
+        "favorite",
+        "share"
+      ],
+      "mood-cry": [
+        "add",
+        "favorite",
+        "share"
+      ],
+      "mood-angry": [
+        "add",
+        "favorite",
+        "share"
+      ]
+    }
+  },
+  "files": {
+    "subjects": [
+      "file-text",
+      "files",
+      "file-stack",
+      "file-zip",
+      "file-code",
+      "file-chart",
+      "file-spreadsheet",
+      "file-cv",
+      "file-invoice",
+      "file-music",
+      "file-vector",
+      "file-database"
+    ],
+    "actions": [
+      "edit",
+      "download",
+      "share",
+      "upload"
+    ],
+    "exceptions": {
+      "file-text": [
+        "add",
+        "remove",
+        "check",
+        "search",
+        "edit",
+        "copy",
+        "download",
+        "share"
+      ],
+      "files": [
+        "add",
+        "remove",
+        "search",
+        "upload",
+        "download",
+        "sync",
+        "archive"
+      ],
+      "file-stack": [
+        "search",
+        "sort",
+        "archive"
+      ],
+      "file-zip": [
+        "lock",
+        "upload",
+        "download",
+        "share"
+      ],
+      "file-code": [
+        "edit",
+        "copy",
+        "download"
+      ],
+      "file-spreadsheet": [
+        "edit",
+        "share",
+        "print",
+        "download"
+      ],
+      "file-cv": [
+        "edit",
+        "download",
+        "share",
+        "print"
+      ],
+      "file-invoice": [
+        "download",
+        "share",
+        "print",
+        "archive"
+      ],
+      "file-music": [
+        "upload",
+        "download",
+        "share"
+      ],
+      "file-vector": [
+        "edit",
+        "upload",
+        "download"
+      ],
+      "file-database": [
+        "lock",
+        "sync",
+        "download",
+        "restore"
+      ],
+      "file-chart": [
+        "edit",
+        "download",
+        "share"
+      ]
+    }
+  },
+  "folders": {
+    "subjects": [
+      "folder-open",
+      "folders",
+      "folder-root",
+      "photo",
+      "music",
+      "video",
+      "file-text",
+      "file-zip",
+      "archive"
+    ],
+    "actions": [
+      "search",
+      "download",
+      "share",
+      "favorite"
+    ],
+    "exceptions": {
+      "folder-open": [
+        "add",
+        "remove",
+        "search",
+        "favorite",
+        "lock",
+        "upload",
+        "download",
+        "share"
+      ],
+      "folders": [
+        "add",
+        "remove",
+        "search",
+        "filter",
+        "sort",
+        "sync",
+        "archive"
+      ],
+      "folder-root": [
+        "info",
+        "lock",
+        "sync"
+      ],
+      "photo": [
+        "favorite",
+        "upload",
+        "download",
+        "share"
+      ],
+      "file-text": [
+        "search",
+        "edit",
+        "share"
+      ],
+      "file-zip": [
+        "lock",
+        "download",
+        "share"
+      ],
+      "archive": [
+        "search",
+        "restore",
+        "download"
+      ],
+      "music": [
+        "search",
+        "download",
+        "share"
+      ],
+      "video": [
+        "search",
+        "download",
+        "share"
+      ]
+    }
+  },
+  "food": {
+    "subjects": [
+      "coffee",
+      "bubble-tea",
+      "burger",
+      "pizza",
+      "salad",
+      "bowl",
+      "cake",
+      "apple",
+      "bread",
+      "egg",
+      "fish",
+      "ice-cream",
+      "milk"
+    ],
+    "actions": [
+      "favorite",
+      "cart",
+      "price",
+      "add"
+    ],
+    "exceptions": {
+      "coffee": [
+        "favorite",
+        "cart",
+        "price",
+        "pay"
+      ],
+      "bubble-tea": [
+        "favorite",
+        "cart",
+        "price",
+        "gift"
+      ],
+      "bowl": [
+        "favorite",
+        "price"
+      ],
+      "cake": [
+        "favorite",
+        "cart",
+        "price",
+        "gift"
+      ],
+      "egg": [
+        "cart",
+        "price"
+      ],
+      "fish": [
+        "cart",
+        "price"
+      ],
+      "burger": [
+        "favorite",
+        "cart",
+        "price"
+      ],
+      "pizza": [
+        "favorite",
+        "cart",
+        "price"
+      ],
+      "salad": [
+        "favorite",
+        "cart",
+        "price"
+      ],
+      "apple": [
+        "favorite",
+        "cart",
+        "price"
+      ],
+      "bread": [
+        "favorite",
+        "cart",
+        "price"
+      ],
+      "ice-cream": [
+        "favorite",
+        "cart",
+        "price"
+      ],
+      "milk": [
+        "favorite",
+        "cart",
+        "price"
+      ]
+    }
+  },
+  "hands": {
+    "subjects": [
+      "hand-click",
+      "hand-finger",
+      "hand-finger-left",
+      "hand-finger-right",
+      "hand-grab",
+      "hand-move",
+      "hand-stop",
+      "thumb-up",
+      "thumb-down",
+      "writing",
+      "fingerprint",
+      "swipe",
+      "pointer",
+      "drag-drop"
+    ],
+    "actions": [
+      "check",
+      "cancel",
+      "target",
+      "reset"
+    ],
+    "exceptions": {
+      "hand-click": [
+        "target",
+        "check",
+        "cancel",
+        "help"
+      ],
+      "hand-finger": [
+        "target",
+        "step",
+        "back"
+      ],
+      "hand-finger-left": [
+        "back",
+        "target"
+      ],
+      "hand-finger-right": [
+        "step",
+        "target"
+      ],
+      "hand-grab": [
+        "target",
+        "check",
+        "cancel"
+      ],
+      "hand-move": [
+        "target",
+        "reset"
+      ],
+      "hand-stop": [
+        "warn",
+        "stop"
+      ],
+      "thumb-up": [
+        "check",
+        "add"
+      ],
+      "thumb-down": [
+        "cancel",
+        "remove"
+      ],
+      "writing": [
+        "check",
+        "cancel",
+        "reset"
+      ],
+      "fingerprint": [
+        "check",
+        "warn",
+        "reset"
+      ],
+      "swipe": [
+        "step",
+        "back",
+        "reset"
+      ],
+      "pointer": [
+        "target",
+        "reset",
+        "help"
+      ],
+      "drag-drop": [
+        "target",
+        "check",
+        "cancel"
+      ]
+    }
+  },
+  "home": {
+    "subjects": [
+      "sofa",
+      "bed",
+      "lamp",
+      "fridge",
+      "faucet",
+      "air-conditioning",
+      "bulb",
+      "wash-machine",
+      "vacuum-cleaner",
+      "key",
+      "lock",
+      "plant",
+      "cooker",
+      "alarm-smoke"
+    ],
+    "actions": [
+      "settings",
+      "schedule",
+      "alert",
+      "offline"
+    ],
+    "exceptions": {
+      "sofa": [
+        "favorite",
+        "info"
+      ],
+      "bed": [
+        "schedule",
+        "alert"
+      ],
+      "lamp": [
+        "bright",
+        "settings",
+        "schedule",
+        "offline"
+      ],
+      "faucet": [
+        "warn",
+        "stats"
+      ],
+      "air-conditioning": [
+        "settings",
+        "schedule",
+        "offline",
+        "stats"
+      ],
+      "bulb": [
+        "bright",
+        "settings",
+        "schedule"
+      ],
+      "key": [
+        "add",
+        "remove",
+        "share"
+      ],
+      "lock": [
+        "lock",
+        "unlock",
+        "alert",
+        "history"
+      ],
+      "plant": [
+        "schedule",
+        "alert"
+      ],
+      "cooker": [
+        "schedule",
+        "warn",
+        "settings"
+      ],
+      "alarm-smoke": [
+        "alert",
+        "settings",
+        "offline"
+      ]
+    }
+  },
+  "it": {
+    "subjects": [
+      "code",
+      "terminal",
+      "database",
+      "api",
+      "bug",
+      "network",
+      "git-branch",
+      "cloud-computing",
+      "webhook",
+      "pipeline",
+      "script",
+      "package",
+      "git-pull-request",
+      "browser",
+      "ai-agent"
+    ],
+    "actions": [
+      "check",
+      "warn",
+      "settings",
+      "history"
+    ],
+    "exceptions": {
+      "code": [
+        "search",
+        "edit",
+        "copy",
+        "check",
+        "history"
+      ],
+      "terminal": [
+        "settings",
+        "copy",
+        "history"
+      ],
+      "database": [
+        "add",
+        "remove",
+        "lock",
+        "search",
+        "sync",
+        "settings"
+      ],
+      "bug": [
+        "add",
+        "check",
+        "priority",
+        "search"
+      ],
+      "network": [
+        "settings",
+        "warn",
+        "offline",
+        "stats"
+      ],
+      "git-branch": [
+        "add",
+        "remove",
+        "link",
+        "sync",
+        "history"
+      ],
+      "cloud-computing": [
+        "sync",
+        "settings",
+        "offline"
+      ],
+      "webhook": [
+        "add",
+        "settings",
+        "check",
+        "warn"
+      ],
+      "pipeline": [
+        "play",
+        "stop",
+        "check",
+        "warn",
+        "history"
+      ],
+      "script": [
+        "edit",
+        "copy",
+        "play",
+        "stop"
+      ],
+      "package": [
+        "add",
+        "remove",
+        "sync"
+      ],
+      "git-pull-request": [
+        "check",
+        "cancel",
+        "history"
+      ],
+      "browser": [
+        "settings",
+        "refresh",
+        "history"
+      ],
+      "ai-agent": [
+        "add",
+        "settings",
+        "play",
+        "stop"
+      ]
+    }
+  },
+  "like": {
+    "subjects": [
+      "thumb-up",
+      "hearts",
+      "star",
+      "hand-love-you",
+      "sparkles",
+      "confetti",
+      "trophy",
+      "award",
+      "crown",
+      "gift",
+      "flower",
+      "flame",
+      "mood-happy",
+      "mood-smile-beam"
+    ],
+    "actions": [
+      "add",
+      "remove",
+      "share",
+      "favorite"
+    ],
+    "exceptions": {
+      "thumb-up": [
+        "add",
+        "remove",
+        "stats"
+      ],
+      "hearts": [
+        "heart",
+        "unheart",
+        "add",
+        "remove",
+        "stats"
+      ],
+      "star": [
+        "add",
+        "remove",
+        "pin"
+      ],
+      "hand-love-you": [
+        "share",
+        "heart"
+      ],
+      "sparkles": [
+        "add",
+        "share"
+      ],
+      "confetti": [
+        "add",
+        "share"
+      ],
+      "trophy": [
+        "share",
+        "stats"
+      ],
+      "award": [
+        "favorite",
+        "share"
+      ],
+      "crown": [
+        "favorite",
+        "share"
+      ],
+      "gift": [
+        "share",
+        "heart"
+      ],
+      "flower": [
+        "add",
+        "share"
+      ],
+      "flame": [
+        "add",
+        "share",
+        "stats"
+      ],
+      "mood-happy": [
+        "add",
+        "favorite",
+        "share"
+      ],
+      "mood-smile-beam": [
+        "add",
+        "share"
+      ]
+    }
+  },
+  "list": {
+    "subjects": [
+      "checklist",
+      "list-numbers",
+      "list-details",
+      "list-tree",
+      "clipboard-list",
+      "layout-list",
+      "subtask",
+      "layout-kanban",
+      "layout-grid",
+      "table",
+      "table-row",
+      "table-column",
+      "menu"
+    ],
+    "actions": [
+      "add",
+      "remove",
+      "edit",
+      "sort"
+    ],
+    "exceptions": {
+      "checklist": [
+        "add",
+        "remove",
+        "check",
+        "edit",
+        "search",
+        "share"
+      ],
+      "list-tree": [
+        "add",
+        "remove",
+        "search",
+        "edit"
+      ],
+      "clipboard-list": [
+        "add",
+        "check",
+        "share",
+        "print"
+      ],
+      "layout-list": [
+        "add",
+        "search",
+        "filter",
+        "sort"
+      ],
+      "subtask": [
+        "add",
+        "remove",
+        "check",
+        "edit"
+      ],
+      "layout-kanban": [
+        "add",
+        "edit",
+        "filter",
+        "share"
+      ],
+      "layout-grid": [
+        "filter",
+        "sort"
+      ],
+      "table": [
+        "add",
+        "edit",
+        "search",
+        "filter",
+        "sort",
+        "print"
+      ],
+      "table-row": [
+        "add",
+        "remove",
+        "copy"
+      ],
+      "table-column": [
+        "add",
+        "remove",
+        "sort"
+      ],
+      "menu": [
+        "add",
+        "remove",
+        "edit"
+      ]
+    }
+  },
+  "map": {
+    "subjects": [
+      "map",
+      "map-pin",
+      "location",
+      "navigation",
+      "current-location",
+      "gps",
+      "route",
+      "map-pins",
+      "world-map",
+      "flag",
+      "parking",
+      "gas-station",
+      "bus-stop",
+      "car"
+    ],
+    "actions": [
+      "target",
+      "favorite",
+      "info",
+      "share"
+    ],
+    "exceptions": {
+      "map": [
+        "target",
+        "search",
+        "download",
+        "share"
+      ],
+      "map-pin": [
+        "add",
+        "remove",
+        "favorite",
+        "share"
+      ],
+      "location": [
+        "target",
+        "favorite",
+        "share",
+        "history"
+      ],
+      "navigation": [
+        "target",
+        "search",
+        "share"
+      ],
+      "current-location": [
+        "target",
+        "share"
+      ],
+      "gps": [
+        "target",
+        "info",
+        "warn"
+      ],
+      "route": [
+        "target",
+        "edit",
+        "favorite",
+        "share"
+      ],
+      "map-pins": [
+        "add",
+        "remove",
+        "search"
+      ],
+      "world-map": [
+        "search",
+        "view",
+        "download"
+      ],
+      "flag": [
+        "add",
+        "remove",
+        "share"
+      ],
+      "parking": [
+        "target",
+        "info",
+        "favorite"
+      ],
+      "gas-station": [
+        "target",
+        "info"
+      ],
+      "bus-stop": [
+        "target",
+        "info"
+      ],
+      "car": [
+        "target",
+        "share"
+      ]
+    }
+  },
+  "medicine": {
+    "subjects": [
+      "first-aid-kit",
+      "stethoscope",
+      "pill",
+      "prescription",
+      "vaccine",
+      "thermometer",
+      "hospital",
+      "ambulance",
+      "heartbeat",
+      "checkup-list",
+      "report-medical",
+      "face-mask"
+    ],
+    "actions": [
+      "schedule",
+      "check",
+      "history",
+      "stats"
+    ],
+    "exceptions": {
+      "first-aid-kit": [
+        "add",
+        "warn",
+        "info"
+      ],
+      "stethoscope": [
+        "schedule",
+        "history"
+      ],
+      "pill": [
+        "add",
+        "schedule",
+        "check",
+        "warn",
+        "history"
+      ],
+      "prescription": [
+        "add",
+        "edit",
+        "search",
+        "share",
+        "archive"
+      ],
+      "thermometer": [
+        "warn",
+        "stats",
+        "history"
+      ],
+      "hospital": [
+        "info",
+        "search",
+        "schedule"
+      ],
+      "ambulance": [
+        "info",
+        "warn"
+      ],
+      "heartbeat": [
+        "history",
+        "stats",
+        "warn"
+      ],
+      "checkup-list": [
+        "add",
+        "check",
+        "edit",
+        "history"
+      ],
+      "report-medical": [
+        "add",
+        "search",
+        "share",
+        "archive"
+      ],
+      "face-mask": [
+        "info",
+        "warn"
+      ],
+      "vaccine": [
+        "schedule",
+        "check",
+        "history"
+      ]
+    }
+  },
+  "messages": {
+    "subjects": [
+      "message",
+      "messages",
+      "message-dots",
+      "mail",
+      "mail-opened",
+      "mailbox",
+      "send",
+      "inbox",
+      "message-chatbot",
+      "address-book",
+      "voice",
+      "at"
+    ],
+    "actions": [
+      "incoming",
+      "outgoing",
+      "history",
+      "search"
+    ],
+    "exceptions": {
+      "message": [
+        "add",
+        "remove",
+        "check",
+        "search",
+        "pin",
+        "mute"
+      ],
+      "messages": [
+        "add",
+        "remove",
+        "search",
+        "mute",
+        "sync"
+      ],
+      "message-dots": [
+        "incoming",
+        "outgoing",
+        "mute"
+      ],
+      "mail": [
+        "incoming",
+        "outgoing",
+        "check",
+        "search",
+        "favorite",
+        "sync"
+      ],
+      "mail-opened": [
+        "share",
+        "remove"
+      ],
+      "mailbox": [
+        "incoming",
+        "outgoing",
+        "sync"
+      ],
+      "send": [
+        "check",
+        "cancel",
+        "schedule"
+      ],
+      "inbox": [
+        "incoming",
+        "search",
+        "sync"
+      ],
+      "message-chatbot": [
+        "add",
+        "mute",
+        "offline"
+      ],
+      "address-book": [
+        "add",
+        "search",
+        "share"
+      ],
+      "voice": [
+        "record",
+        "incoming",
+        "outgoing"
+      ],
+      "at": [
+        "alert",
+        "mute"
+      ]
+    }
+  },
+  "money": {
+    "subjects": [
+      "cash-register",
+      "currency-yuan",
+      "currency-euro",
+      "transfer",
+      "exchange",
+      "transfer-in",
+      "transfer-out",
+      "transaction-yuan",
+      "tax",
+      "vault",
+      "file-invoice",
+      "chart-candle",
+      "gift-card"
+    ],
+    "actions": [
+      "add",
+      "check",
+      "history",
+      "stats"
+    ],
+    "exceptions": {
+      "cash-register": [
+        "pay",
+        "history",
+        "stats"
+      ],
+      "transfer": [
+        "check",
+        "cancel",
+        "history"
+      ],
+      "exchange": [
+        "price",
+        "history",
+        "compare"
+      ],
+      "transfer-in": [
+        "check",
+        "history",
+        "stats"
+      ],
+      "transfer-out": [
+        "check",
+        "history",
+        "stats"
+      ],
+      "transaction-yuan": [
+        "check",
+        "cancel",
+        "history"
+      ],
+      "tax": [
+        "add",
+        "pay",
+        "history"
+      ],
+      "vault": [
+        "lock",
+        "history"
+      ],
+      "file-invoice": [
+        "add",
+        "pay",
+        "share",
+        "archive"
+      ],
+      "chart-candle": [
+        "compare",
+        "history",
+        "stats"
+      ],
+      "gift-card": [
+        "pay",
+        "gift",
+        "info"
+      ]
+    }
+  },
+  "nature": {
+    "subjects": [
+      "leaf",
+      "seedling",
+      "flower",
+      "tree",
+      "mountain",
+      "butterfly",
+      "paw",
+      "plant-2",
+      "cactus",
+      "deer",
+      "dog",
+      "cat",
+      "beach"
+    ],
+    "actions": [
+      "info",
+      "favorite",
+      "scan",
+      "view"
+    ],
+    "exceptions": {
+      "seedling": [
+        "info",
+        "note",
+        "schedule"
+      ],
+      "mountain": [
+        "view",
+        "target",
+        "info"
+      ],
+      "paw": [
+        "search",
+        "info",
+        "note"
+      ],
+      "plant-2": [
+        "info",
+        "note",
+        "schedule"
+      ],
+      "deer": [
+        "info",
+        "scan"
+      ],
+      "dog": [
+        "info",
+        "note",
+        "favorite",
+        "target"
+      ],
+      "cat": [
+        "info",
+        "note",
+        "favorite",
+        "target"
+      ],
+      "beach": [
+        "info",
+        "favorite",
+        "target"
+      ],
+      "leaf": [
+        "info",
+        "favorite",
+        "scan"
+      ],
+      "flower": [
+        "info",
+        "favorite",
+        "scan"
+      ],
+      "tree": [
+        "info",
+        "favorite",
+        "scan"
+      ],
+      "butterfly": [
+        "info",
+        "favorite",
+        "scan"
+      ],
+      "cactus": [
+        "info",
+        "favorite",
+        "scan"
+      ]
+    }
+  },
+  "notes": {
+    "subjects": [
+      "notes",
+      "notebook",
+      "pencil",
+      "writing",
+      "clipboard-text",
+      "file-text",
+      "book",
+      "bookmark",
+      "clipboard",
+      "bookmarks",
+      "library",
+      "article",
+      "report",
+      "quote"
+    ],
+    "actions": [
+      "add",
+      "edit",
+      "search",
+      "share"
+    ],
+    "exceptions": {
+      "notes": [
+        "add",
+        "remove",
+        "search",
+        "edit",
+        "pin",
+        "share",
+        "lock",
+        "archive"
+      ],
+      "notebook": [
+        "add",
+        "edit",
+        "favorite",
+        "search",
+        "sync",
+        "share"
+      ],
+      "pencil": [
+        "add",
+        "edit"
+      ],
+      "writing": [
+        "add",
+        "edit",
+        "check"
+      ],
+      "clipboard-text": [
+        "copy",
+        "edit",
+        "share"
+      ],
+      "file-text": [
+        "edit",
+        "copy",
+        "share",
+        "print"
+      ],
+      "book": [
+        "search",
+        "favorite",
+        "note"
+      ],
+      "bookmark": [
+        "add",
+        "remove",
+        "edit"
+      ],
+      "clipboard": [
+        "copy",
+        "check"
+      ],
+      "bookmarks": [
+        "add",
+        "remove",
+        "search"
+      ],
+      "library": [
+        "add",
+        "search",
+        "sync"
+      ],
+      "article": [
+        "edit",
+        "share",
+        "archive"
+      ],
+      "report": [
+        "edit",
+        "print",
+        "share"
+      ],
+      "quote": [
+        "copy",
+        "favorite",
+        "share"
+      ]
+    }
+  },
+  "notifications": {
+    "subjects": [
+      "notification",
+      "bell-ringing",
+      "alarm",
+      "speakerphone",
+      "broadcast",
+      "inbox",
+      "urgent",
+      "clock",
+      "calendar-event",
+      "mail",
+      "message",
+      "phone-ringing",
+      "volume",
+      "rss"
+    ],
+    "actions": [
+      "alert",
+      "mute",
+      "schedule",
+      "history"
+    ],
+    "exceptions": {
+      "notification": [
+        "add",
+        "remove",
+        "check",
+        "mute",
+        "history"
+      ],
+      "bell-ringing": [
+        "sound",
+        "mute",
+        "schedule"
+      ],
+      "alarm": [
+        "add",
+        "remove",
+        "check",
+        "schedule",
+        "sound",
+        "mute"
+      ],
+      "speakerphone": [
+        "sound",
+        "mute"
+      ],
+      "broadcast": [
+        "sound",
+        "mute"
+      ],
+      "inbox": [
+        "alert",
+        "mute",
+        "check"
+      ],
+      "urgent": [
+        "priority",
+        "alert",
+        "check"
+      ],
+      "calendar-event": [
+        "alert",
+        "schedule"
+      ],
+      "message": [
+        "alert",
+        "mute",
+        "priority"
+      ],
+      "phone-ringing": [
+        "sound",
+        "mute"
+      ],
+      "volume": [
+        "sound",
+        "mute"
+      ],
+      "rss": [
+        "alert",
+        "mute",
+        "sync"
+      ],
+      "clock": [
+        "alert",
+        "mute",
+        "schedule"
+      ],
+      "mail": [
+        "alert",
+        "mute",
+        "schedule"
+      ]
+    }
+  },
+  "parts": {
+    "subjects": [
+      "components",
+      "puzzle",
+      "settings",
+      "tool",
+      "engine",
+      "wheel",
+      "battery-automotive",
+      "gauge",
+      "plug-connected",
+      "switch",
+      "antenna",
+      "circuit-motor"
+    ],
+    "actions": [
+      "settings",
+      "check",
+      "warn",
+      "info"
+    ],
+    "exceptions": {
+      "components": [
+        "add",
+        "remove",
+        "settings"
+      ],
+      "puzzle": [
+        "add",
+        "remove",
+        "link"
+      ],
+      "settings": [
+        "settings",
+        "disabled"
+      ],
+      "tool": [
+        "settings",
+        "info"
+      ],
+      "engine": [
+        "settings",
+        "warn",
+        "stats"
+      ],
+      "wheel": [
+        "check",
+        "warn"
+      ],
+      "battery-automotive": [
+        "check",
+        "warn",
+        "stats"
+      ],
+      "gauge": [
+        "measure",
+        "warn"
+      ],
+      "plug-connected": [
+        "link",
+        "unlink",
+        "warn"
+      ],
+      "switch": [
+        "link",
+        "settings",
+        "disabled"
+      ],
+      "antenna": [
+        "link",
+        "offline",
+        "settings"
+      ],
+      "circuit-motor": [
+        "settings",
+        "warn",
+        "stop"
+      ]
+    }
+  },
+  "school": {
+    "subjects": [
+      "school-bell",
+      "chalkboard",
+      "chalkboard-teacher",
+      "book",
+      "books",
+      "notebook",
+      "backpack",
+      "library",
+      "pencil",
+      "trophy",
+      "language",
+      "vocabulary",
+      "calendar-week",
+      "file-certificate",
+      "file-text"
+    ],
+    "actions": [
+      "add",
+      "search",
+      "favorite",
+      "share"
+    ],
+    "exceptions": {
+      "school-bell": [
+        "schedule",
+        "alert"
+      ],
+      "chalkboard": [
+        "edit",
+        "share"
+      ],
+      "chalkboard-teacher": [
+        "info",
+        "schedule"
+      ],
+      "book": [
+        "favorite",
+        "search",
+        "note",
+        "share"
+      ],
+      "books": [
+        "add",
+        "search",
+        "favorite"
+      ],
+      "notebook": [
+        "add",
+        "edit",
+        "note",
+        "share"
+      ],
+      "backpack": [
+        "info",
+        "schedule"
+      ],
+      "library": [
+        "search",
+        "favorite",
+        "history"
+      ],
+      "pencil": [
+        "add",
+        "edit"
+      ],
+      "trophy": [
+        "verified",
+        "share"
+      ],
+      "language": [
+        "search",
+        "favorite"
+      ],
+      "vocabulary": [
+        "add",
+        "search",
+        "favorite",
+        "note"
+      ],
+      "calendar-week": [
+        "schedule",
+        "alert",
+        "share"
+      ],
+      "file-certificate": [
+        "verified",
+        "share",
+        "print"
+      ],
+      "file-text": [
+        "edit",
+        "share",
+        "print"
+      ]
+    }
+  },
+  "search": {
+    "subjects": [
+      "user",
+      "file",
+      "folder",
+      "photo",
+      "mail",
+      "message",
+      "map-pin",
+      "calendar",
+      "shopping-bag",
+      "book",
+      "world",
+      "video",
+      "music",
+      "database",
+      "cloud"
+    ],
+    "actions": [
+      "filter",
+      "sort",
+      "history",
+      "view"
+    ],
+    "exceptions": {
+      "user": [
+        "filter",
+        "history"
+      ],
+      "file": [
+        "filter",
+        "sort",
+        "history",
+        "view"
+      ],
+      "folder": [
+        "filter",
+        "sort",
+        "history"
+      ],
+      "photo": [
+        "filter",
+        "sort",
+        "view",
+        "scan"
+      ],
+      "mail": [
+        "filter",
+        "sort",
+        "history"
+      ],
+      "message": [
+        "filter",
+        "history"
+      ],
+      "map-pin": [
+        "target",
+        "history"
+      ],
+      "calendar": [
+        "filter",
+        "history"
+      ],
+      "shopping-bag": [
+        "filter",
+        "sort",
+        "compare"
+      ],
+      "book": [
+        "filter",
+        "sort",
+        "view"
+      ],
+      "world": [
+        "history",
+        "refresh"
+      ],
+      "video": [
+        "filter",
+        "sort",
+        "view"
+      ],
+      "music": [
+        "filter",
+        "sort",
+        "history"
+      ],
+      "database": [
+        "filter",
+        "sort",
+        "refresh"
+      ],
+      "cloud": [
+        "refresh",
+        "offline"
+      ]
+    }
+  },
+  "security": {
+    "subjects": [
+      "shield",
+      "password",
+      "face-id",
+      "scan-eye",
+      "lock-open",
+      "id",
+      "login",
+      "logout",
+      "password-fingerprint",
+      "password-user",
+      "lock-square",
+      "scan"
+    ],
+    "actions": [
+      "check",
+      "warn",
+      "settings",
+      "history"
+    ],
+    "exceptions": {
+      "shield": [
+        "check",
+        "warn",
+        "verified",
+        "settings",
+        "history"
+      ],
+      "password": [
+        "edit",
+        "hide",
+        "view",
+        "history"
+      ],
+      "face-id": [
+        "scan",
+        "verified",
+        "disabled",
+        "settings"
+      ],
+      "scan-eye": [
+        "scan",
+        "verified",
+        "disabled"
+      ],
+      "lock-open": [
+        "lock",
+        "unlock"
+      ],
+      "id": [
+        "verified",
+        "scan"
+      ],
+      "login": [
+        "check",
+        "warn",
+        "history"
+      ],
+      "logout": [
+        "check",
+        "history"
+      ],
+      "password-fingerprint": [
+        "verified",
+        "scan",
+        "disabled"
+      ],
+      "password-user": [
+        "edit",
+        "lock",
+        "unlock"
+      ],
+      "lock-square": [
+        "lock",
+        "unlock",
+        "settings"
+      ],
+      "scan": [
+        "check",
+        "warn",
+        "history"
+      ]
+    }
+  },
+  "settings": {
+    "subjects": [
+      "adjustments",
+      "adjustments-horizontal",
+      "filter",
+      "palette",
+      "brightness",
+      "volume",
+      "microphone",
+      "camera",
+      "bell",
+      "language",
+      "wifi",
+      "bluetooth",
+      "network",
+      "devices"
+    ],
+    "actions": [
+      "settings",
+      "check",
+      "lock",
+      "edit"
+    ],
+    "exceptions": {
+      "adjustments": [
+        "settings",
+        "edit",
+        "check"
+      ],
+      "adjustments-horizontal": [
+        "settings",
+        "edit",
+        "lock"
+      ],
+      "filter": [
+        "add",
+        "remove",
+        "edit"
+      ],
+      "palette": [
+        "settings",
+        "edit"
+      ],
+      "brightness": [
+        "settings",
+        "edit"
+      ],
+      "volume": [
+        "settings",
+        "lock"
+      ],
+      "microphone": [
+        "settings",
+        "lock"
+      ],
+      "camera": [
+        "settings",
+        "lock"
+      ],
+      "bell": [
+        "settings",
+        "priority"
+      ],
+      "language": [
+        "settings",
+        "search"
+      ],
+      "wifi": [
+        "settings",
+        "warn",
+        "lock"
+      ],
+      "bluetooth": [
+        "settings",
+        "link",
+        "warn"
+      ],
+      "network": [
+        "settings",
+        "stats",
+        "warn"
+      ],
+      "devices": [
+        "add",
+        "remove",
+        "settings"
+      ]
+    }
+  },
+  "shopping": {
+    "subjects": [
+      "shopping-cart",
+      "shopping-bag",
+      "basket",
+      "tag",
+      "gift",
+      "discount",
+      "barcode",
+      "qrcode",
+      "truck-delivery",
+      "heart",
+      "shirt",
+      "shoe",
+      "ticket"
+    ],
+    "actions": [
+      "favorite",
+      "cart",
+      "price",
+      "pay"
+    ],
+    "exceptions": {
+      "shopping-cart": [
+        "add",
+        "remove",
+        "check",
+        "pay"
+      ],
+      "shopping-bag": [
+        "add",
+        "remove",
+        "check",
+        "pay"
+      ],
+      "basket": [
+        "add",
+        "remove",
+        "price",
+        "pay"
+      ],
+      "tag": [
+        "add",
+        "remove",
+        "price"
+      ],
+      "gift": [
+        "favorite",
+        "cart",
+        "gift"
+      ],
+      "discount": [
+        "price",
+        "info"
+      ],
+      "barcode": [
+        "search",
+        "price"
+      ],
+      "qrcode": [
+        "search",
+        "pay"
+      ],
+      "truck-delivery": [
+        "info",
+        "schedule",
+        "check"
+      ],
+      "heart": [
+        "add",
+        "remove",
+        "share"
+      ],
+      "ticket": [
+        "price",
+        "pay",
+        "gift"
+      ],
+      "shirt": [
+        "favorite",
+        "cart",
+        "price"
+      ],
+      "shoe": [
+        "favorite",
+        "cart",
+        "price"
+      ]
+    }
+  },
+  "sports": {
+    "subjects": [
+      "run",
+      "dumbbell",
+      "yoga",
+      "bike",
+      "medal",
+      "walk",
+      "play-football",
+      "play-basketball",
+      "treadmill",
+      "stretching",
+      "jump-rope",
+      "trekking",
+      "pool"
+    ],
+    "actions": [
+      "schedule",
+      "check",
+      "stats",
+      "history"
+    ],
+    "exceptions": {
+      "run": [
+        "schedule",
+        "check",
+        "history",
+        "stats"
+      ],
+      "medal": [
+        "verified",
+        "share",
+        "stats"
+      ],
+      "walk": [
+        "check",
+        "history",
+        "stats"
+      ],
+      "stretching": [
+        "schedule",
+        "check"
+      ],
+      "jump-rope": [
+        "check",
+        "stats"
+      ],
+      "trekking": [
+        "schedule",
+        "note",
+        "share"
+      ],
+      "pool": [
+        "schedule",
+        "info"
+      ],
+      "dumbbell": [
+        "schedule",
+        "check",
+        "stats"
+      ],
+      "yoga": [
+        "schedule",
+        "check",
+        "stats"
+      ],
+      "bike": [
+        "schedule",
+        "check",
+        "stats"
+      ],
+      "play-football": [
+        "schedule",
+        "check",
+        "stats"
+      ],
+      "play-basketball": [
+        "schedule",
+        "check",
+        "stats"
+      ],
+      "treadmill": [
+        "schedule",
+        "check",
+        "stats"
+      ]
+    }
+  },
+  "text-formatting": {
+    "subjects": [
+      "bold",
+      "italic",
+      "underline",
+      "strikethrough",
+      "highlight",
+      "text-color",
+      "typography",
+      "heading",
+      "list",
+      "link",
+      "blockquote",
+      "text-size",
+      "text-wrap"
+    ],
+    "actions": [
+      "view",
+      "edit",
+      "reset",
+      "copy"
+    ],
+    "exceptions": {
+      "bold": [
+        "add",
+        "remove",
+        "reset"
+      ],
+      "italic": [
+        "add",
+        "remove",
+        "reset"
+      ],
+      "underline": [
+        "add",
+        "remove",
+        "reset"
+      ],
+      "strikethrough": [
+        "add",
+        "remove",
+        "reset"
+      ],
+      "highlight": [
+        "add",
+        "remove",
+        "reset"
+      ],
+      "text-color": [
+        "view",
+        "edit",
+        "reset"
+      ],
+      "typography": [
+        "view",
+        "edit",
+        "favorite"
+      ],
+      "heading": [
+        "add",
+        "remove",
+        "edit"
+      ],
+      "list": [
+        "add",
+        "remove",
+        "edit"
+      ],
+      "link": [
+        "add",
+        "remove",
+        "edit",
+        "copy"
+      ],
+      "blockquote": [
+        "add",
+        "remove",
+        "copy"
+      ],
+      "text-size": [
+        "edit",
+        "reset"
+      ],
+      "text-wrap": [
+        "view",
+        "reset"
+      ]
+    }
+  },
+  "time": {
+    "subjects": [
+      "alarm",
+      "calendar",
+      "hourglass",
+      "stopwatch",
+      "history",
+      "timezone",
+      "timeline",
+      "calendar-month",
+      "timeline-event",
+      "bell-ringing",
+      "time-duration-5"
+    ],
+    "actions": [
+      "add",
+      "schedule",
+      "alert",
+      "history"
+    ],
+    "exceptions": {
+      "alarm": [
+        "add",
+        "remove",
+        "schedule",
+        "alert",
+        "pause",
+        "settings"
+      ],
+      "calendar": [
+        "add",
+        "remove",
+        "check",
+        "search",
+        "edit",
+        "sync",
+        "share"
+      ],
+      "hourglass": [
+        "pause",
+        "stop",
+        "reset"
+      ],
+      "stopwatch": [
+        "pause",
+        "stop",
+        "reset",
+        "history"
+      ],
+      "history": [
+        "search",
+        "remove",
+        "sync"
+      ],
+      "timezone": [
+        "settings",
+        "sync"
+      ],
+      "timeline": [
+        "add",
+        "edit",
+        "share"
+      ],
+      "calendar-month": [
+        "search",
+        "share"
+      ],
+      "timeline-event": [
+        "add",
+        "edit",
+        "alert",
+        "share"
+      ],
+      "bell-ringing": [
+        "alert",
+        "settings"
+      ],
+      "time-duration-5": [
+        "pause",
+        "reset"
+      ]
+    }
+  },
+  "tools": {
+    "subjects": [
+      "ruler-measure",
+      "scissors",
+      "paint",
+      "color-picker",
+      "color-swatch",
+      "camera",
+      "crop",
+      "transform",
+      "shape",
+      "artboard",
+      "vector",
+      "wand"
+    ],
+    "actions": [
+      "settings",
+      "check",
+      "info",
+      "edit"
+    ],
+    "exceptions": {
+      "ruler-measure": [
+        "settings",
+        "history"
+      ],
+      "scissors": [
+        "check",
+        "cancel"
+      ],
+      "paint": [
+        "settings",
+        "edit"
+      ],
+      "color-picker": [
+        "copy",
+        "settings"
+      ],
+      "color-swatch": [
+        "add",
+        "remove",
+        "edit",
+        "copy"
+      ],
+      "camera": [
+        "settings",
+        "offline"
+      ],
+      "crop": [
+        "check",
+        "cancel",
+        "settings"
+      ],
+      "transform": [
+        "check",
+        "cancel",
+        "history"
+      ],
+      "shape": [
+        "add",
+        "remove",
+        "edit"
+      ],
+      "artboard": [
+        "add",
+        "remove",
+        "settings"
+      ],
+      "vector": [
+        "add",
+        "edit",
+        "copy"
+      ],
+      "wand": [
+        "play",
+        "stop",
+        "settings"
+      ]
+    }
+  },
+  "ui": {
+    "subjects": [
+      "layout-dashboard",
+      "menu",
+      "layout-grid",
+      "layout-list",
+      "layout-sidebar",
+      "tabs",
+      "app-window",
+      "filter",
+      "bookmark",
+      "trash",
+      "checkbox",
+      "forms",
+      "table"
+    ],
+    "actions": [
+      "add",
+      "remove",
+      "edit",
+      "settings"
+    ],
+    "exceptions": {
+      "layout-dashboard": [
+        "edit",
+        "settings",
+        "share"
+      ],
+      "menu": [
+        "edit",
+        "settings"
+      ],
+      "layout-grid": [
+        "settings",
+        "edit"
+      ],
+      "layout-list": [
+        "settings",
+        "edit"
+      ],
+      "layout-sidebar": [
+        "hide",
+        "settings"
+      ],
+      "tabs": [
+        "add",
+        "remove",
+        "pin"
+      ],
+      "app-window": [
+        "add",
+        "remove",
+        "lock"
+      ],
+      "filter": [
+        "add",
+        "remove",
+        "edit"
+      ],
+      "bookmark": [
+        "add",
+        "remove",
+        "pin"
+      ],
+      "trash": [
+        "check",
+        "cancel",
+        "history"
+      ],
+      "checkbox": [
+        "check",
+        "cancel"
+      ],
+      "forms": [
+        "add",
+        "edit",
+        "check",
+        "share"
+      ],
+      "table": [
+        "filter",
+        "sort",
+        "edit",
+        "share"
+      ]
+    }
+  },
+  "users": {
+    "subjects": [
+      "users",
+      "users-group",
+      "friends",
+      "user-circle",
+      "user-square",
+      "id-badge",
+      "id",
+      "address-book",
+      "user-screen"
+    ],
+    "actions": [
+      "add",
+      "remove",
+      "search",
+      "edit"
+    ],
+    "exceptions": {
+      "users": [
+        "add",
+        "remove",
+        "verified",
+        "lock",
+        "unlock",
+        "edit",
+        "search"
+      ],
+      "users-group": [
+        "add",
+        "remove",
+        "search",
+        "share",
+        "assign"
+      ],
+      "friends": [
+        "add",
+        "remove",
+        "search",
+        "favorite",
+        "mute"
+      ],
+      "user-circle": [
+        "edit",
+        "verified",
+        "lock"
+      ],
+      "user-square": [
+        "edit",
+        "verified"
+      ],
+      "id-badge": [
+        "verified",
+        "edit"
+      ],
+      "id": [
+        "verified",
+        "edit",
+        "copy"
+      ],
+      "address-book": [
+        "add",
+        "remove",
+        "search",
+        "share"
+      ],
+      "user-screen": [
+        "view",
+        "share"
+      ]
+    }
+  },
+  "video": {
+    "subjects": [
+      "video",
+      "movie",
+      "player-record",
+      "capture",
+      "cast",
+      "screen-share",
+      "subtitles",
+      "volume",
+      "microphone",
+      "playlist",
+      "keyframe"
+    ],
+    "actions": [
+      "play",
+      "pause",
+      "favorite",
+      "share"
+    ],
+    "exceptions": {
+      "video": [
+        "play",
+        "pause",
+        "record",
+        "upload",
+        "download",
+        "share"
+      ],
+      "movie": [
+        "play",
+        "pause",
+        "favorite",
+        "download",
+        "share"
+      ],
+      "player-record": [
+        "stop",
+        "pause",
+        "schedule"
+      ],
+      "capture": [
+        "edit",
+        "upload",
+        "share"
+      ],
+      "cast": [
+        "play",
+        "stop"
+      ],
+      "screen-share": [
+        "record",
+        "stop"
+      ],
+      "subtitles": [
+        "add",
+        "edit",
+        "download"
+      ],
+      "volume": [
+        "sound",
+        "mute"
+      ],
+      "microphone": [
+        "record",
+        "mute"
+      ],
+      "playlist": [
+        "add",
+        "remove",
+        "play",
+        "favorite",
+        "share"
+      ],
+      "keyframe": [
+        "add",
+        "remove",
+        "edit"
+      ]
+    }
+  },
+  "weather": {
+    "subjects": [
+      "temperature",
+      "umbrella",
+      "flood",
+      "cloud-bolt",
+      "temperature-celsius",
+      "temperature-snow",
+      "uv-index",
+      "whirl",
+      "windsock",
+      "umbrella-closed",
+      "cloud-flame"
+    ],
+    "actions": [
+      "info",
+      "alert",
+      "history",
+      "warn"
+    ],
+    "exceptions": {
+      "temperature": [
+        "info",
+        "alert",
+        "history",
+        "stats"
+      ],
+      "umbrella": [
+        "alert",
+        "info"
+      ],
+      "flood": [
+        "warn",
+        "alert",
+        "target"
+      ],
+      "cloud-bolt": [
+        "warn",
+        "alert",
+        "target"
+      ],
+      "temperature-celsius": [
+        "info",
+        "history"
+      ],
+      "temperature-snow": [
+        "alert",
+        "history"
+      ],
+      "uv-index": [
+        "info",
+        "warn",
+        "alert"
+      ],
+      "whirl": [
+        "info",
+        "warn",
+        "target"
+      ],
+      "windsock": [
+        "info",
+        "measure",
+        "warn"
+      ],
+      "umbrella-closed": [
+        "info",
+        "alert"
+      ],
+      "cloud-flame": [
+        "warn",
+        "alert",
+        "info"
+      ]
+    }
+  }
+}

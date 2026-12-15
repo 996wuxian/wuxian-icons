@@ -1,0 +1,37 @@
+arrows|Arrows|箭头方向|Arrows||nav
+arrows-action|Arrows Action|动作箭头|Arrows||flow
+astronomy|Astronomy|天文星空|Nature,Weather,Science||observe
+building|Building|建筑场所|Buildings||place
+business|Business|商务办公|System,Charts,Document||manage
+call|Call|电话通话|Communication,Devices|phone|voice
+devices|Devices|电子设备|Devices,Computers,Electrical||connect
+faces|Faces|表情脸谱|Mood||reaction
+files|Files|文件附件|Document,Extensions|file|document
+folders|Folders|文件夹|Document,Computers|folder|archive
+food|Food|餐饮美食|Food||menu
+hands|Hands|手势与操作|Gestures,Sport||gesture
+home|Home|家居生活|Buildings,Laundry,Devices||home
+it|IT|开发与技术|Computers,Development,Database,Version control,Logic||engineer
+like|Like|喜爱与反馈|Mood,Gestures,System|heart|reaction
+list|List|列表与清单|Document,Text,System|list|document
+map|Map|地图与定位|Map||place
+medicine|Medicine|医疗健康|Health||manage
+messages|Messages|消息沟通|Communication|message-circle|voice
+money|Money|资金与账务|Currencies,E-commerce,Charts||finance
+nature|Nature|动植物与自然|Nature,Animals||observe
+notes|Notes|笔记创作|Document,Text,Design|note|document
+notifications|Notifications|通知提醒|Communication,System|bell|voice
+parts|Parts|零件与部件|Electrical,Vehicles,Computers||connect
+school|School|学校与学习|Math,Document,Science||study
+search|Search|搜索与查找|System,Document,Map|search|find
+security|Security|安全权限|System,Development||protect
+settings|Settings|系统设置|System,Devices,Electrical|settings|manage
+shopping|Shopping|购物与商品|E-commerce,Food||menu
+sports|Sports|运动赛事|Sport||study
+text-formatting|Text Formatting|文字排版|Text,Design||format
+time|Time|日期与时间|System,Weather||schedule
+tools|Tools|工具与维修|Design,Electrical,System||engineer
+ui|UI|界面组件|System,Design||manage
+users|Users|用户与角色|Gender,Gestures,System|user|identity
+video|Video|视频与播放|Media,Photography||media
+weather|Weather|天气气象|Weather||observe
