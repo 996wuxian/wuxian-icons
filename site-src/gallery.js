@@ -676,8 +676,8 @@ function updateLens(center){
  const [cx,cy,wide]=origin,radius=wide*2.4;
  const dark=root.dataset.theme==='dark';
  const near=new Map();
- const base=dark?[241,241,238]:[20,20,19];
- const accent=dark?[56,168,235]:[0,104,168];
+ const base=dark?[244,245,247]:[36,31,27];
+ const accent=dark?[242,130,90]:[200,90,50];
  for(const [tile,[x,y]] of cells){
   if(tile===center)continue;
   const f=1-Math.hypot(x-cx,y-cy)/radius;
@@ -898,7 +898,7 @@ function styledSvg(raw,preview=false,overrideSize=null,inheritColor=false){
  s.setAttribute('height',String(+(h*scale).toFixed(3)));
  if(appearance.stroke!==null)applyStrokeToDoc(s,appearance.stroke);
  if(!inheritColor&&(appearance.color||preview)){
-  const defaultInk=appearance.background==='dark'||(appearance.background==='grid'&&root.dataset.theme==='dark')?'#f1f1ee':'#141413';
+  const defaultInk=appearance.background==='dark'||(appearance.background==='grid'&&root.dataset.theme==='dark')?'#f4f5f7':'#241f1b';
   s.setAttribute('color',appearance.color??defaultInk);
  }
  if(appearance.turns||appearance.flipX||appearance.flipY){
